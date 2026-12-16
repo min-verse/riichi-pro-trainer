@@ -4,6 +4,7 @@ import { fetchWaitDrill, type WaitDrill as Drill, type WaitKind } from "@/lib/ap
 import { parseTiles, tileName } from "@/lib/tiles";
 import { gradeWaits, sortTiles, waitDigits } from "@/lib/train";
 import { Hand } from "./Hand";
+import { Tile } from "./Tile";
 import { TilePicker, type PickState } from "./TilePicker";
 import { useSession } from "./useSession";
 
@@ -13,7 +14,19 @@ const KINDS: { id: WaitKind; label: string }[] = [
   { id: "chinitsu", label: "Chinitsu (one suit)" },
 ];
 const ALL = ["m", "p", "s"].flatMap((s) => [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `${n}${s}`)).concat([1, 2, 3, 4, 5, 6, 7].map((n) => `${n}z`));
-const names = (codes: string[]) => codes.map((c) => tileName(parseTiles(c)[0])).join(", ");
+/** One bullet per tile: the tile picture, then its name ("1 of characters"). */
+function TileList({ codes }: { codes: string[] }) {
+  return (
+    <ul className="tile-list">
+      {sortTiles(codes).map((c) => (
+        <li key={c}>
+          <Tile tile={c} size="sm" decorative />
+          <span>{tileName(parseTiles(c)[0])}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 /** Wait reading: pick every tile that completes the 13-tile hand. */
 export function WaitDrill() {
@@ -82,14 +95,20 @@ export function WaitDrill() {
             {grade ? (
               <>
                 {grade.correct ? <p className="ok"><strong>Correct.</strong></p> : (
-                  <p className="bad"><strong>Not quite.</strong>
-                    {grade.missed.length ? ` You missed ${names(grade.missed)}.` : ""}
-                    {grade.wrong.length ? ` ${names(grade.wrong)} ${grade.wrong.length === 1 ? "does" : "do"} not complete the hand.` : ""}</p>
+                  <>
+                    <p className="bad"><strong>Not quite.</strong></p>
+                    {grade.missed.length ? <><p>You missed:</p><TileList codes={grade.missed} /></> : null}
+                    {grade.wrong.length ? <><p>{grade.wrong.length === 1 ? "This tile does" : "These tiles do"} not complete the hand:</p><TileList codes={grade.wrong} /></> : null}
+                  </>
                 )}
-                <p>The waits are {names(drill.waits)} ({sortTiles(drill.waits).join(" ")}).</p>
+                <p>The waits are:</p>
+                <TileList codes={drill.waits} />
                 {drill.kind === "chinitsu" ? <p>In the exam you write these as ascending digits: <strong>{waitDigits(drill.waits)}</strong>.</p> : null}
                 {drill.four_copy.length ? (
-                  <p>Watch out: {names(drill.four_copy)} would fit the shape, but you already hold all four copies, so there is none left to win on. It is not a wait.</p>
+                  <>
+                    <p>Watch out: {drill.four_copy.length === 1 ? "this tile fits" : "these tiles fit"} the shape, but you already hold all four copies, so there is none left to win on. {drill.four_copy.length === 1 ? "It is" : "They are"} not a wait:</p>
+                    <TileList codes={drill.four_copy} />
+                  </>
                 ) : null}
               </>
             ) : null}

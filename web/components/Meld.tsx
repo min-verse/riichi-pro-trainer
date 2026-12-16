@@ -1,6 +1,15 @@
 import { Tile, type TileSize } from "./Tile";
 import { parseTiles, tileName, type MeldData } from "@/lib/tiles";
 
+/** Short text shown under the tiles. */
+const SHORT: Record<MeldData["type"], string> = {
+  chi: "Chi",
+  pon: "Pon",
+  minkan: "Kan",
+  ankan: "Closed kan",
+  shouminkan: "Kan",
+};
+
 const KIND: Record<MeldData["type"], string> = {
   chi: "Chi (called sequence)",
   pon: "Pon (called triplet)",
@@ -51,8 +60,12 @@ export function Meld({ meld, size = "md" }: { meld: MeldData; size?: TileSize })
   });
 
   return (
-    <ul className="tile-row meld" role="list" aria-label={label}>
-      {cells}
-    </ul>
+    <div className="meld-group">
+      <ul className="tile-row meld" role="list" aria-label={label}>
+        {cells}
+      </ul>
+      {/* The list above already has a full accessible name, so the visible label is hidden from screen readers. */}
+      <span className="meld-label" aria-hidden="true">{SHORT[meld.type]}</span>
+    </div>
   );
 }

@@ -18,7 +18,7 @@ function TopicTable({ stats, caption }: { stats: TopicStat[]; caption: string })
   return (
     <div className="table-scroll" tabIndex={0} role="region" aria-label={`${caption} (scrolls sideways)`}>
       <table className="data">
-        <caption className="muted">{caption}</caption>
+        <caption className="table-title">{caption}</caption>
         <thead><tr><th scope="col">Topic</th><th scope="col">Questions tried</th><th scope="col">Attempts</th><th scope="col">Accuracy</th><th scope="col">Status</th></tr></thead>
         <tbody>
           {stats.map((s) => (

@@ -4,6 +4,7 @@ import { MainNav } from "@/components/MainNav";
 import { ProgressProvider } from "@/components/ProgressProvider";
 import { Logo } from "@/components/Logo";
 import { ThemePicker } from "@/components/ThemePicker";
+import { HeaderMenu } from "@/components/HeaderMenu";
 import "@fontsource-variable/nunito/wght.css";
 import "./globals.css";
 
@@ -26,8 +27,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a className="skip-link" href="#main">Skip to content</a>
         <header className="site-header">
           <Link className="brand" href="/"><Logo />Riichi Pro Trainer</Link>
-          <MainNav />
-          <ThemePicker />
+          <HeaderMenu>
+            <MainNav />
+            <ThemePicker />
+          </HeaderMenu>
         </header>
         <ProgressProvider>
           <main id="main" tabIndex={-1}>{children}</main>
