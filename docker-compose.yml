@@ -1,0 +1,34 @@
+# Run everything:  docker compose up --build   then open http://localhost:3000
+services:
+  api:
+    build:
+      context: .
+      dockerfile: api/Dockerfile
+    environment:
+      # Where progress is kept: file (ephemeral JSON file inside this container,
+      # gone when the container is removed), memory, or off (browser only).
+      # Override per run:  PROGRESS_STORE=off docker compose up
+      PROGRESS_STORE: ${PROGRESS_STORE:-file}
+      PROGRESS_FILE: /tmp/progress.json
+      # DATABASE_URL: postgres://...   # for the postgres stub, see docs/STORAGE.md
+    ports:
+      - "8080:8080" # optional: lets you call the API directly, e.g. /api/health
+    # The image has no shell or curl, so the server checks itself (see -healthcheck).
+    healthcheck:
+      test: ["CMD", "/server", "-healthcheck"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  web:
+    build:
+      context: web
+      args:
+        API_URL: http://api:8080
+    ports:
+      - "3000:3000"
+    environment:
+      API_URL: http://api:8080 # used by server-rendered pages at runtime
+    depends_on:
+      api:
+        condition: service_healthy

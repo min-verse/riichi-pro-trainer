@@ -1,0 +1,61 @@
+{
+  "id": "learn-6-7-yakuman-and-liability",
+  "topic": "learn.6",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §9.1.1, §11.2.1–11.2.2 Liability; docs/RULES.md §2, §5",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Yakuman and liability",
+  "order": 26,
+  "unlocks_after": "learn-6-6-from-han-fu-to-payments",
+  "introduces_terms": [
+    "yakuman",
+    "liability"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "A **yakuman** is a hand worth a base of 8,000: 32,000 for a non-dealer ron and 48,000 for a dealer ron. Special hands such as thirteen orphans and four concealed triplets are yakuman. Different yakuman stack: two yakuman is 16,000 base."
+    },
+    {
+      "type": "text",
+      "markdown": "Counting 13 or more han (yonbaiman) is worth the same 8,000 base, but it never adds to a yakuman."
+    },
+    {
+      "type": "text",
+      "markdown": "**Liability** (pao): a player who feeds the last group of Big Dragons, Big Winds or Four Quads with a discard is liable. If that hand wins by tsumo, the liable player pays all of it. If it wins by ron, the liable player and the discarder split it equally."
+    },
+    {
+      "type": "tiles",
+      "hand": "123p88s",
+      "melds": [
+        {
+          "type": "pon",
+          "tiles": "666z",
+          "called_from": "left"
+        },
+        {
+          "type": "pon",
+          "tiles": "777z",
+          "called_from": "across"
+        },
+        {
+          "type": "pon",
+          "tiles": "555z",
+          "called_from": "right"
+        }
+      ],
+      "caption": "Big Dragons: triplets of all three dragons. The dealer wins by tsumo. The player who fed the last dragon pays everything."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-7-liable-tsumo"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-7-ron-split"
+    }
+  ]
+}

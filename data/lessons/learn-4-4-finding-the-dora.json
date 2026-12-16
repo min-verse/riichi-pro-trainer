@@ -1,0 +1,71 @@
+{
+  "id": "learn-4-4-finding-the-dora",
+  "topic": "learn.4",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §8.13 Dead wall, Replacement tiles and Dora indicators, §11.4 Dora; docs/RULES.md §8",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Finding the dora",
+  "order": 14,
+  "unlocks_after": "learn-4-3-dora-is-not-a-yaku",
+  "introduces_terms": [
+    "kan-dora",
+    "ura-dora"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "The dora is the tile **after** the indicator. In a suit, count up by one: indicator 4p, dora 5p. After 9 comes 1 again."
+    },
+    {
+      "type": "tiles",
+      "hand": "9p1p",
+      "highlight": "1p",
+      "caption": "Indicator 9p (left) points to dora 1p (right)."
+    },
+    {
+      "type": "text",
+      "markdown": "Winds go East → South → West → North → East. Dragons go Green → Red → White → Green. In this app's code the dragons are 5z White, 6z Green and 7z Red."
+    },
+    {
+      "type": "tiles",
+      "hand": "4z1z",
+      "highlight": "1z",
+      "caption": "Indicator North wind (4z) points to dora East wind (1z)."
+    },
+    {
+      "type": "tiles",
+      "hand": "7z5z",
+      "highlight": "5z",
+      "caption": "Indicator Red dragon (7z) points to dora White dragon (5z)."
+    },
+    {
+      "type": "text",
+      "markdown": "Each dora tile in your hand is worth 1 han. If two indicators point to the same tile, that tile counts once for each indicator."
+    },
+    {
+      "type": "tiles",
+      "hand": "888p",
+      "highlight": "888p",
+      "caption": "Two indicators of 7p make 8p the dora twice: each 8p is worth 2 han, so 888p is 6 han."
+    },
+    {
+      "type": "text",
+      "markdown": "More indicators exist: every quad turns up a **kan dora** indicator. A player who wins after declaring riichi (module 5) also gets **ura dora**: extra indicators hidden under the first ones. Module 6 counts them."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-4-4-wrap"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-4-4-dragon"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-4-4-two-indicators"
+    }
+  ]
+}

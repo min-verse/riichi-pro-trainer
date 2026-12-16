@@ -1,0 +1,47 @@
+{
+  "id": "learn-7-2-renchan-and-honba",
+  "topic": "learn.7",
+  "source": {
+    "kind": "rules-doc",
+    "citation": "docs/RULES.md §6 Honba, §7 Riichi and riichi sticks, §11 Renchan and seat rotation (WRC Rules 2025 §9.4–9.5, §9.1–9.2)",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Renchan and honba",
+  "order": 28,
+  "unlocks_after": "learn-7-1-seats-dealer-and-rounds",
+  "introduces_terms": [
+    "renchan",
+    "honba"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "**Renchan** means the dealer stays dealer: the seats do not rotate. This happens when the dealer wins, or when nobody wins (an exhaustive draw) and the dealer is tenpai. If another player wins, or the dealer is noten at a draw, the seats rotate."
+    },
+    {
+      "type": "text",
+      "markdown": "**Honba** (continuance counters) count repeated hands. One honba is added each time the dealer wins or a hand ends in any exhaustive draw, even when the dealer is noten and the seats rotate. All honba are removed when a non-dealer wins."
+    },
+    {
+      "type": "text",
+      "markdown": "Each honba is worth 300 points to the winner. On a ron the discarder pays all of it. On a tsumo each of the three payers adds 100."
+    },
+    {
+      "type": "text",
+      "markdown": "Riichi sticks on the table go to the winner of the next hand, together with the winner's own deposit. After an exhaustive draw they stay on the table. Sticks still on the table at the end of the game go to no one."
+    },
+    {
+      "type": "text",
+      "markdown": "Example. East 2, 1 honba. A non-dealer wins by ron with a hand worth 2,000. The discarder pays 2,000 plus 300 for the honba: 2,300. If two riichi sticks are on the table, the winner also collects 2,000: 4,300 in all."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-7-2-honba-ron"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-7-2-noten-draw"
+    }
+  ]
+}

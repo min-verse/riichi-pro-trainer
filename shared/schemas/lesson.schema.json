@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://riichi-pro-trainer.local/schemas/lesson.schema.json",
+  "title": "Lesson",
+  "description": "One lesson in data/lessons/*.json. Lessons unlock in order; each step is text, an interactive tile display, or a short check.",
+  "type": "object",
+  "required": ["id", "topic", "source", "needs_review", "title", "order", "steps"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "topic": { "$ref": "common.schema.json#/$defs/topic" },
+    "source": { "$ref": "common.schema.json#/$defs/source" },
+    "needs_review": { "$ref": "common.schema.json#/$defs/needs_review" },
+    "title": { "type": "string", "minLength": 1 },
+    "order": { "type": "integer", "minimum": 1, "description": "Position in the unlock sequence." },
+    "unlocks_after": {
+      "oneOf": [{ "$ref": "common.schema.json#/$defs/id" }, { "type": "null" }],
+      "description": "Lesson id that must be completed first; null for the first lesson."
+    },
+    "introduces_terms": {
+      "type": "array",
+      "items": { "$ref": "common.schema.json#/$defs/id" },
+      "uniqueItems": true,
+      "description": "Glossary term ids defined in this lesson."
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": ["type", "markdown"],
+            "additionalProperties": false,
+            "properties": {
+              "type": { "const": "text" },
+              "markdown": { "type": "string", "minLength": 1 }
+            }
+          },
+          {
+            "type": "object",
+            "required": ["type", "caption"],
+            "additionalProperties": false,
+            "properties": {
+              "type": { "const": "tiles" },
+              "hand": { "$ref": "common.schema.json#/$defs/tiles" },
+              "melds": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/meld" } },
+              "discards": { "$ref": "common.schema.json#/$defs/tiles" },
+              "highlight": { "$ref": "common.schema.json#/$defs/tiles", "description": "Tiles to emphasize." },
+              "interactive": { "type": "boolean", "default": false, "description": "If true the learner can tap tiles." },
+              "caption": { "type": "string", "minLength": 1, "description": "Also used as the accessible description." }
+            }
+          },
+          {
+            "type": "object",
+            "required": ["type", "question_id"],
+            "additionalProperties": false,
+            "properties": {
+              "type": { "const": "check" },
+              "question_id": { "$ref": "common.schema.json#/$defs/id", "description": "Id of a quiz question." }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

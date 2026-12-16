@@ -1,0 +1,24 @@
+{
+  "id": "state-example-0001",
+  "topic": "train.t5",
+  "source": { "kind": "unverified", "citation": "Example only; not checked against docs/RULES.md (R1 not done)." },
+  "needs_review": true,
+  "difficulty": "advanced",
+  "ruleset": "wrc-default",
+  "settings": {
+    "starting_points": 30000,
+    "return_points": 30000,
+    "uma": { "type": "fixed", "values": [0, 0, 0, 0] }
+  },
+  "state": {
+    "round_wind": "south",
+    "round_number": 4,
+    "dealer": "p4",
+    "scores": { "p1": 31000, "p2": 24000, "p3": 27000, "p4": 38000 },
+    "honba": 1,
+    "riichi_sticks": 1,
+    "riichi_declared": []
+  },
+  "hero": "p2",
+  "goal": { "kind": "reach-placement", "target_placement": 2 }
+}

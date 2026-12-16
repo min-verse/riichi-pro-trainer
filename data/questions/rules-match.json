@@ -1,0 +1,1942 @@
+[
+  {
+    "id": "q-rules-001",
+    "topic": "train.t4.honba",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §6"
+    },
+    "needs_review": false,
+    "prompt": "When is a honba added to the table?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "After a dealer win, or after any exhaustive draw"
+      },
+      {
+        "id": "b",
+        "text": "Only after a dealer win"
+      },
+      {
+        "id": "c",
+        "text": "After every hand"
+      },
+      {
+        "id": "d",
+        "text": "Only after an exhaustive draw in which the dealer is tenpai"
+      }
+    ],
+    "correct": "a",
+    "explanation": "A honba is added each time East wins or the hand ends in a draw, whether or not East is tenpai.",
+    "difficulty": "beginner",
+    "tags": [
+      "static",
+      "honba"
+    ],
+    "glossary_refs": [
+      "honba",
+      "exhaustive-draw"
+    ]
+  },
+  {
+    "id": "q-rules-002",
+    "topic": "train.t4.honba",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §6"
+    },
+    "needs_review": false,
+    "prompt": "When are all the honba removed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When someone collects the riichi sticks"
+      },
+      {
+        "id": "b",
+        "text": "When the dealer is noten at an exhaustive draw"
+      },
+      {
+        "id": "c",
+        "text": "When a player other than the dealer wins"
+      },
+      {
+        "id": "d",
+        "text": "At the start of the South round"
+      }
+    ],
+    "correct": "c",
+    "explanation": "All honba are removed when a player other than East wins.",
+    "difficulty": "beginner",
+    "tags": [
+      "static",
+      "honba"
+    ],
+    "glossary_refs": [
+      "honba"
+    ]
+  },
+  {
+    "id": "q-rules-003",
+    "topic": "train.t4.honba",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §6, §10"
+    },
+    "needs_review": false,
+    "prompt": "Do honba change the payments between noten and tenpai players at an exhaustive draw?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes, 100 per honba from each noten player"
+      },
+      {
+        "id": "b",
+        "text": "Yes, 300 per honba from each noten player"
+      },
+      {
+        "id": "c",
+        "text": "No"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Honba do not affect noten payments. They only add to a win.",
+    "difficulty": "intermediate",
+    "tags": [
+      "static",
+      "honba"
+    ],
+    "glossary_refs": [
+      "honba",
+      "tenpai-payment"
+    ]
+  },
+  {
+    "id": "q-rules-004",
+    "topic": "train.t4.honba",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §6, §11"
+    },
+    "needs_review": false,
+    "prompt": "A hand ends in an exhaustive draw and the dealer is noten. What happens to the seats and to the honba?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The seats rotate and a honba is added"
+      },
+      {
+        "id": "b",
+        "text": "The dealer stays and a honba is added"
+      },
+      {
+        "id": "c",
+        "text": "The dealer stays and the honba are removed"
+      },
+      {
+        "id": "d",
+        "text": "The seats rotate and the honba are removed"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The dealer stays only when tenpai, so the seats rotate. But every exhaustive draw adds a honba, even with the dealer noten.",
+    "difficulty": "intermediate",
+    "tags": [
+      "static",
+      "honba"
+    ],
+    "glossary_refs": [
+      "honba",
+      "renchan"
+    ]
+  },
+  {
+    "id": "q-rules-005",
+    "topic": "train.t4.honba",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §6"
+    },
+    "needs_review": false,
+    "prompt": "Is there a two-han minimum when five or more honba are on the table?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes, a win needs at least 2 han"
+      },
+      {
+        "id": "b",
+        "text": "No"
+      },
+      {
+        "id": "c",
+        "text": "Yes, but dora count toward it"
+      },
+      {
+        "id": "d",
+        "text": "Yes, but only for the dealer"
+      }
+    ],
+    "correct": "b",
+    "explanation": "There is no two-han minimum at 5+ honba in WRC; it appears only as an optional rule.",
+    "difficulty": "intermediate",
+    "tags": [
+      "static",
+      "honba"
+    ],
+    "glossary_refs": [
+      "honba"
+    ]
+  },
+  {
+    "id": "q-rules-006",
+    "topic": "train.t4.honba",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §6, §5; value computed with api/engine Pay"
+    },
+    "needs_review": false,
+    "prompt": "A non-dealer wins by ron with 3 han 30 fu. Two honba are on the table and there are no riichi sticks. How many points does the discarder pay in total?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "4,500"
+      },
+      {
+        "id": "b",
+        "text": "3,900"
+      },
+      {
+        "id": "c",
+        "text": "4,800"
+      },
+      {
+        "id": "d",
+        "text": "4,100"
+      }
+    ],
+    "correct": "a",
+    "explanation": "3 han 30 fu is 3,900 points by ron. Each honba adds 300 on a ron: 3,900 + 2 × 300 = 4,500.",
+    "difficulty": "intermediate",
+    "tags": [
+      "honba-ron",
+      "han:3",
+      "fu:30",
+      "honba:2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "ron"
+    ]
+  },
+  {
+    "id": "q-rules-007",
+    "topic": "train.t4.honba",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §6, §5; value computed with api/engine Pay"
+    },
+    "needs_review": false,
+    "prompt": "A non-dealer wins by tsumo with 3 han 30 fu. Three honba are on the table. What does each player pay?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1,300 from each non-dealer and 2,300 from the dealer"
+      },
+      {
+        "id": "b",
+        "text": "1,900 from each non-dealer and 2,900 from the dealer"
+      },
+      {
+        "id": "c",
+        "text": "1,300 from each non-dealer and 2,000 from the dealer"
+      },
+      {
+        "id": "d",
+        "text": "1,000 from each non-dealer and 2,000 from the dealer"
+      }
+    ],
+    "correct": "a",
+    "explanation": "3 han 30 fu by tsumo is 1,000/2,000. On a tsumo each payer adds 100 per honba: +300 each, giving 1,300 and 2,300.",
+    "difficulty": "intermediate",
+    "tags": [
+      "honba-tsumo",
+      "han:3",
+      "fu:30",
+      "honba:3"
+    ],
+    "glossary_refs": [
+      "honba",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-rules-008",
+    "topic": "train.t4.renchan",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §11"
+    },
+    "needs_review": false,
+    "prompt": "When does the dealer stay as dealer (renchan)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When the dealer wins, or nobody wins and the dealer is tenpai"
+      },
+      {
+        "id": "b",
+        "text": "Whenever the hand ends in an exhaustive draw"
+      },
+      {
+        "id": "c",
+        "text": "When the dealer is the leader"
+      },
+      {
+        "id": "d",
+        "text": "Only when the dealer wins"
+      }
+    ],
+    "correct": "a",
+    "explanation": "East keeps the deal if East wins, or if nobody wins and East is tenpai.",
+    "difficulty": "beginner",
+    "tags": [
+      "static",
+      "renchan"
+    ],
+    "glossary_refs": [
+      "renchan",
+      "tenpai"
+    ]
+  },
+  {
+    "id": "q-rules-009",
+    "topic": "train.t4.renchan",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §11"
+    },
+    "needs_review": false,
+    "prompt": "When do the seats rotate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When another player wins, or nobody wins and the dealer is noten"
+      },
+      {
+        "id": "b",
+        "text": "Only when another player wins"
+      },
+      {
+        "id": "c",
+        "text": "When the dealer loses more than 3,000 points"
+      },
+      {
+        "id": "d",
+        "text": "After every hand"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The seats rotate when a non-dealer wins, or when a draw ends with the dealer noten.",
+    "difficulty": "beginner",
+    "tags": [
+      "static",
+      "renchan"
+    ],
+    "glossary_refs": [
+      "renchan",
+      "noten"
+    ]
+  },
+  {
+    "id": "q-rules-010",
+    "topic": "train.t4.renchan",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §11"
+    },
+    "needs_review": false,
+    "prompt": "When the seats rotate, who becomes the new East?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The player who won the hand"
+      },
+      {
+        "id": "b",
+        "text": "The South player"
+      },
+      {
+        "id": "c",
+        "text": "The player with the most points"
+      },
+      {
+        "id": "d",
+        "text": "The North player"
+      }
+    ],
+    "correct": "b",
+    "explanation": "South becomes East, and the other players become South, West and North in turn.",
+    "difficulty": "beginner",
+    "tags": [
+      "static",
+      "renchan"
+    ],
+    "glossary_refs": [
+      "dealer",
+      "seat-wind"
+    ]
+  },
+  {
+    "id": "q-rules-011",
+    "topic": "train.t4.renchan",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §11"
+    },
+    "needs_review": false,
+    "prompt": "When does a round end?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "After four hands, whatever happens"
+      },
+      {
+        "id": "b",
+        "text": "When one player reaches 40,000 points"
+      },
+      {
+        "id": "c",
+        "text": "When the player who was East at its start becomes East again"
+      },
+      {
+        "id": "d",
+        "text": "After eight hands"
+      }
+    ],
+    "correct": "c",
+    "explanation": "A round ends when the initial East player becomes East again. Honba are tracked separately and do not end or start a round.",
+    "difficulty": "intermediate",
+    "tags": [
+      "static",
+      "renchan"
+    ],
+    "glossary_refs": [
+      "round",
+      "renchan"
+    ]
+  },
+  {
+    "id": "q-rules-012",
+    "topic": "train.t4.seat-selection",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §12"
+    },
+    "needs_review": false,
+    "prompt": "Which tiles are used in the traditional seat draw?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The four winds and the three dragons"
+      },
+      {
+        "id": "b",
+        "text": "One of each wind plus an odd and an even number tile (usually the 1 and 2 of circles)"
+      },
+      {
+        "id": "c",
+        "text": "Only the four wind tiles"
+      },
+      {
+        "id": "d",
+        "text": "Two of each wind"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The six tiles are the four winds plus one odd and one even number tile.",
+    "difficulty": "intermediate",
+    "tags": [
+      "static",
+      "seat-selection"
+    ],
+    "glossary_refs": [
+      "temporary-east"
+    ]
+  },
+  {
+    "id": "q-rules-013",
+    "topic": "train.t4.seat-selection",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §12"
+    },
+    "needs_review": false,
+    "prompt": "In the traditional draw, who rolls the dice to find the temporary East seat?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The player on the shuffler's left"
+      },
+      {
+        "id": "b",
+        "text": "The organizer"
+      },
+      {
+        "id": "c",
+        "text": "The player opposite the one who shuffled the tiles"
+      },
+      {
+        "id": "d",
+        "text": "The player who shuffled the tiles"
+      }
+    ],
+    "correct": "c",
+    "explanation": "One player shuffles the six tiles face down; the player opposite rolls two dice and counts off as for breaking the wall.",
+    "difficulty": "intermediate",
+    "tags": [
+      "static",
+      "seat-selection"
+    ],
+    "glossary_refs": [
+      "temporary-east"
+    ]
+  },
+  {
+    "id": "q-rules-014",
+    "topic": "train.t4.seat-selection",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §12"
+    },
+    "needs_review": false,
+    "prompt": "In the traditional draw the dice roll was odd. From which end of the row are the winds dealt?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "From the right end"
+      },
+      {
+        "id": "b",
+        "text": "From the left end"
+      },
+      {
+        "id": "c",
+        "text": "From the end with the odd number tile"
+      },
+      {
+        "id": "d",
+        "text": "From the end with the even number tile"
+      }
+    ],
+    "correct": "c",
+    "explanation": "If the roll was even, deal from the even end; if odd, from the odd end.",
+    "difficulty": "intermediate",
+    "tags": [
+      "static",
+      "seat-selection"
+    ],
+    "glossary_refs": [
+      "temporary-east"
+    ]
+  },
+  {
+    "id": "q-rules-015",
+    "topic": "train.t4.seat-selection",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §12"
+    },
+    "needs_review": false,
+    "prompt": "After everyone has moved to the seat of their wind, how is the first East player found?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Temporary East rolls two dice again and counts counter-clockwise"
+      },
+      {
+        "id": "b",
+        "text": "The player opposite temporary East becomes East"
+      },
+      {
+        "id": "c",
+        "text": "The tiles are drawn again"
+      },
+      {
+        "id": "d",
+        "text": "The player with the East tile stays East"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Temporary East rolls the dice once more and counts counter-clockwise to find the first East player.",
+    "difficulty": "intermediate",
+    "tags": [
+      "static",
+      "seat-selection"
+    ],
+    "glossary_refs": [
+      "temporary-east"
+    ]
+  },
+  {
+    "id": "q-rules-016",
+    "topic": "train.t4.seat-selection",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §12"
+    },
+    "needs_review": false,
+    "prompt": "In the direct draw, who picks a wind tile last?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The player who will be East"
+      },
+      {
+        "id": "b",
+        "text": "The oldest player"
+      },
+      {
+        "id": "c",
+        "text": "The player with the highest rating"
+      },
+      {
+        "id": "d",
+        "text": "The player who shuffled the tiles"
+      }
+    ],
+    "correct": "d",
+    "explanation": "The four wind tiles are shuffled face down; each player picks one, with the shuffler picking last.",
+    "difficulty": "beginner",
+    "tags": [
+      "static",
+      "seat-selection"
+    ],
+    "glossary_refs": [
+      "temporary-east"
+    ]
+  },
+  {
+    "id": "q-rules-017",
+    "topic": "train.t4.seat-selection",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §12"
+    },
+    "needs_review": false,
+    "prompt": "After the seats are drawn, where do the other winds sit relative to East?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "South on East's right, West across, North on East's left"
+      },
+      {
+        "id": "b",
+        "text": "In any order the players choose"
+      },
+      {
+        "id": "c",
+        "text": "South across, West on East's right, North on East's left"
+      },
+      {
+        "id": "d",
+        "text": "South on East's left, West across, North on East's right"
+      }
+    ],
+    "correct": "a",
+    "explanation": "After the draw, South sits on East's right, West across and North on East's left.",
+    "difficulty": "beginner",
+    "tags": [
+      "static",
+      "seat-selection"
+    ],
+    "glossary_refs": [
+      "seat-wind"
+    ]
+  },
+  {
+    "id": "q-rules-018",
+    "topic": "train.t4.uma",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §14"
+    },
+    "needs_review": false,
+    "prompt": "What is the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+30P, +10P, -10P and -30P"
+      },
+      {
+        "id": "b",
+        "text": "+12P, +4P, -4P and -12P"
+      },
+      {
+        "id": "c",
+        "text": "+15P, +5P, -5P and -15P for 1st to 4th"
+      },
+      {
+        "id": "d",
+        "text": "+20P, +10P, -10P and -20P"
+      }
+    ],
+    "correct": "c",
+    "explanation": "WRC uses a fixed uma of +15P / +5P / -5P / -15P, where 1P is 1,000 points.",
+    "difficulty": "beginner",
+    "tags": [
+      "static",
+      "uma"
+    ],
+    "glossary_refs": [
+      "uma"
+    ]
+  },
+  {
+    "id": "q-rules-019",
+    "topic": "train.t4.uma",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §14, §15; value computed with api/engine Standings"
+    },
+    "needs_review": false,
+    "prompt": "The final scores are 36,000, 33,500, 24,000 and 26,500. What is the hanchan score of the player in 3rd, with the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "-5.0P"
+      },
+      {
+        "id": "b",
+        "text": "-8.5P"
+      },
+      {
+        "id": "c",
+        "text": "+1.5P"
+      },
+      {
+        "id": "d",
+        "text": "-3.5P"
+      }
+    ],
+    "correct": "b",
+    "explanation": "(26,500 − 30,000) ÷ 1,000 = -3.5, plus uma -5.0P = -8.5P.",
+    "difficulty": "intermediate",
+    "tags": [
+      "hanchan",
+      "scores:36000,33500,24000,26500",
+      "player:3"
+    ],
+    "glossary_refs": [
+      "hanchan-score",
+      "uma"
+    ]
+  },
+  {
+    "id": "q-rules-020",
+    "topic": "train.t4.uma",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §14, §15; value computed with api/engine Standings"
+    },
+    "needs_review": false,
+    "prompt": "The final scores are 36,000, 33,500, 24,000 and 26,500. What is the hanchan score of the player in 2nd, with the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+8.5P"
+      },
+      {
+        "id": "b",
+        "text": "+5.0P"
+      },
+      {
+        "id": "c",
+        "text": "+18.5P"
+      },
+      {
+        "id": "d",
+        "text": "+3.5P"
+      }
+    ],
+    "correct": "a",
+    "explanation": "(33,500 − 30,000) ÷ 1,000 = +3.5, plus uma +5.0P = +8.5P.",
+    "difficulty": "intermediate",
+    "tags": [
+      "hanchan",
+      "scores:36000,33500,24000,26500",
+      "player:1"
+    ],
+    "glossary_refs": [
+      "hanchan-score",
+      "uma"
+    ]
+  },
+  {
+    "id": "q-rules-021",
+    "topic": "train.t4.uma",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §15, §14; value computed with api/engine Standings"
+    },
+    "needs_review": false,
+    "prompt": "Two players tie for 1st with 35,000 each; the others have 30,000 and 20,000. How much uma does each tied player get?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+10.0P"
+      },
+      {
+        "id": "b",
+        "text": "+15.0P"
+      },
+      {
+        "id": "c",
+        "text": "+20.0P"
+      },
+      {
+        "id": "d",
+        "text": "+5.0P"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Tied players split the uma of the ranks they share, with no seat priority. Each gets +10.0P.",
+    "difficulty": "advanced",
+    "tags": [
+      "uma-split",
+      "scores:35000,35000,30000,20000",
+      "player:0"
+    ],
+    "glossary_refs": [
+      "uma",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-rules-022",
+    "topic": "train.t4.uma",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §15, §14; value computed with api/engine Standings"
+    },
+    "needs_review": false,
+    "prompt": "Two players tie for 3rd with 20,000 each; the first two have 42,000 and 38,000. How much uma does each tied player get?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "-5.0P"
+      },
+      {
+        "id": "b",
+        "text": "-15.0P"
+      },
+      {
+        "id": "c",
+        "text": "+0.0P"
+      },
+      {
+        "id": "d",
+        "text": "-10.0P"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Tied players split the uma of the ranks they share, with no seat priority. Each gets -10.0P.",
+    "difficulty": "advanced",
+    "tags": [
+      "uma-split",
+      "scores:42000,38000,20000,20000",
+      "player:2"
+    ],
+    "glossary_refs": [
+      "uma",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-rules-023",
+    "topic": "train.t4.uma",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §15, §14; value computed with api/engine Standings"
+    },
+    "needs_review": true,
+    "prompt": "Three players tie for 2nd with 28,000 each; the first has 36,000. How much uma does each tied player get?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "-10.0P"
+      },
+      {
+        "id": "b",
+        "text": "+0.0P"
+      },
+      {
+        "id": "c",
+        "text": "-5.0P"
+      },
+      {
+        "id": "d",
+        "text": "+5.0P"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Tied players split the uma of the ranks they share, with no seat priority. Each gets -5.0P. RULES.md only shows a two-way tie; averaging for three players is the engine's generalization (needs review).",
+    "difficulty": "advanced",
+    "tags": [
+      "uma-split",
+      "scores:36000,28000,28000,28000",
+      "player:1"
+    ],
+    "glossary_refs": [
+      "uma",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-rules-024",
+    "topic": "train.t4.oka",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §14"
+    },
+    "needs_review": false,
+    "prompt": "How much oka does WRC use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "5P to 1st"
+      },
+      {
+        "id": "b",
+        "text": "10P to 1st"
+      },
+      {
+        "id": "c",
+        "text": "None: the oka is 0"
+      },
+      {
+        "id": "d",
+        "text": "20P to 1st"
+      }
+    ],
+    "correct": "c",
+    "explanation": "WRC starts at 30,000 and returns at 30,000, so there is no oka.",
+    "difficulty": "beginner",
+    "tags": [
+      "static",
+      "oka"
+    ],
+    "glossary_refs": [
+      "oka",
+      "starting-points",
+      "return-points"
+    ]
+  },
+  {
+    "id": "q-rules-025",
+    "topic": "train.t4.oka",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §16"
+    },
+    "needs_review": false,
+    "prompt": "In the optional oka rule (start 25,000, goal 30,000), who receives the oka?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The dealer of the last hand"
+      },
+      {
+        "id": "b",
+        "text": "The player with the most points at the half-way mark"
+      },
+      {
+        "id": "c",
+        "text": "Every player in proportion to their score"
+      },
+      {
+        "id": "d",
+        "text": "The final winner; tied winners split it"
+      }
+    ],
+    "correct": "d",
+    "explanation": "The optional rule gives the 20P oka to the player who finishes first; if first place is tied, they split it.",
+    "difficulty": "advanced",
+    "tags": [
+      "static",
+      "oka"
+    ],
+    "glossary_refs": [
+      "oka"
+    ]
+  },
+  {
+    "id": "q-rules-026",
+    "topic": "train.t4.oka",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §16, §23; value computed with api/engine OkaP"
+    },
+    "needs_review": false,
+    "prompt": "A ruleset has everyone start at 25,000 points and return 30,000. How much oka is that, in P?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "10P"
+      },
+      {
+        "id": "b",
+        "text": "30P"
+      },
+      {
+        "id": "c",
+        "text": "5P"
+      },
+      {
+        "id": "d",
+        "text": "20P"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Each player returns 5,000 more than they started with: 4 × 5,000 = 20,000 points, which is 20P, paid to 1st.",
+    "difficulty": "advanced",
+    "tags": [
+      "oka",
+      "start:25000",
+      "return:30000"
+    ],
+    "glossary_refs": [
+      "oka",
+      "return-points",
+      "starting-points"
+    ]
+  },
+  {
+    "id": "q-rules-027",
+    "topic": "train.t4.oka",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §16, §14; value computed with api/engine Standings"
+    },
+    "needs_review": false,
+    "prompt": "Optional rules: start 25,000, return 30,000, a 20P oka for 1st, uma +15P / +5P / -5P / -15P. The final scores are 40,000, 30,000, 20,000 and 10,000. What is the hanchan score of the player in 1st?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+45.0P"
+      },
+      {
+        "id": "b",
+        "text": "+25.0P"
+      },
+      {
+        "id": "c",
+        "text": "+55.0P"
+      },
+      {
+        "id": "d",
+        "text": "+30.0P"
+      }
+    ],
+    "correct": "a",
+    "explanation": "(40,000 − 30,000) ÷ 1,000 = +10.0, plus uma +15P, plus oka +20P = +45.0P.",
+    "difficulty": "advanced",
+    "tags": [
+      "oka-hanchan",
+      "start:25000",
+      "return:30000",
+      "scores:40000,30000,20000,10000",
+      "player:0"
+    ],
+    "glossary_refs": [
+      "oka",
+      "uma",
+      "hanchan-score"
+    ]
+  },
+  {
+    "id": "q-rules-028",
+    "topic": "train.t4.floating-uma",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §17, §14"
+    },
+    "needs_review": false,
+    "prompt": "Does WRC use a floating uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No: its uma is fixed and depends only on rank"
+      },
+      {
+        "id": "b",
+        "text": "Yes, it depends on how many players are above 30,000"
+      },
+      {
+        "id": "c",
+        "text": "Only for tied players"
+      },
+      {
+        "id": "d",
+        "text": "Yes, but only in the South round"
+      }
+    ],
+    "correct": "a",
+    "explanation": "WRC has no floating uma. Its uma is fixed by rank.",
+    "difficulty": "intermediate",
+    "tags": [
+      "static",
+      "floating-uma"
+    ],
+    "glossary_refs": [
+      "floating-uma",
+      "uma"
+    ]
+  },
+  {
+    "id": "q-rules-029",
+    "topic": "train.t4.floating-uma",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §17"
+    },
+    "needs_review": true,
+    "prompt": "What does a floating uma depend on?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The dealer's final score"
+      },
+      {
+        "id": "b",
+        "text": "How many players finish above the return points"
+      },
+      {
+        "id": "c",
+        "text": "Only the placement of each player"
+      },
+      {
+        "id": "d",
+        "text": "How many honba were played"
+      }
+    ],
+    "correct": "b",
+    "explanation": "In a floating uma the uma depends on how many players finish above the return points (the base, usually 30,000). RULES.md takes this definition from informal sources.",
+    "difficulty": "advanced",
+    "tags": [
+      "static",
+      "floating-uma"
+    ],
+    "glossary_refs": [
+      "floating-uma"
+    ]
+  },
+  {
+    "id": "q-rules-030",
+    "topic": "train.t4.floating-uma",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §17"
+    },
+    "needs_review": true,
+    "prompt": "An informal floating-uma table lists +15,000 / -3,000 / -5,000 / -7,000 when exactly one player is above the base. What does 1st place get in that row?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+15P"
+      },
+      {
+        "id": "b",
+        "text": "+10P"
+      },
+      {
+        "id": "c",
+        "text": "+7P"
+      },
+      {
+        "id": "d",
+        "text": "+5P"
+      }
+    ],
+    "correct": "a",
+    "explanation": "With one player above the base, the table gives 1st +15,000. The table comes from an informal page, so it is not a rule.",
+    "difficulty": "advanced",
+    "tags": [
+      "static",
+      "floating-uma"
+    ],
+    "glossary_refs": [
+      "floating-uma"
+    ]
+  },
+  {
+    "id": "q-rules-031",
+    "topic": "train.t4.floating-uma",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §17"
+    },
+    "needs_review": true,
+    "prompt": "In the same informal table, with exactly two players above the base, how much uma does 2nd place get?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+10P"
+      },
+      {
+        "id": "b",
+        "text": "+5P"
+      },
+      {
+        "id": "c",
+        "text": "-5P"
+      },
+      {
+        "id": "d",
+        "text": "+3P"
+      }
+    ],
+    "correct": "b",
+    "explanation": "With two players above the base the row is +10,000 / +5,000 / -5,000 / -10,000. Informal source: needs review.",
+    "difficulty": "advanced",
+    "tags": [
+      "static",
+      "floating-uma"
+    ],
+    "glossary_refs": [
+      "floating-uma"
+    ]
+  },
+  {
+    "id": "q-rules-032",
+    "topic": "train.t4.floating-uma",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §17"
+    },
+    "needs_review": true,
+    "prompt": "In the same informal table, with exactly three players above the base, how much uma does 4th place get?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "-7P"
+      },
+      {
+        "id": "b",
+        "text": "-5P"
+      },
+      {
+        "id": "c",
+        "text": "-10P"
+      },
+      {
+        "id": "d",
+        "text": "-15P"
+      }
+    ],
+    "correct": "d",
+    "explanation": "With three players above the base the row is +7,000 / +5,000 / +3,000 / -15,000. Informal source: needs review.",
+    "difficulty": "advanced",
+    "tags": [
+      "static",
+      "floating-uma"
+    ],
+    "glossary_refs": [
+      "floating-uma"
+    ]
+  },
+  {
+    "id": "q-rules-033",
+    "topic": "train.t4.game-length",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §13"
+    },
+    "needs_review": false,
+    "prompt": "The dealer wins the last hand of the South round while leading. What happens?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The game ends at once"
+      },
+      {
+        "id": "b",
+        "text": "Play continues and the dealer stays dealer"
+      },
+      {
+        "id": "c",
+        "text": "The dealer must give up the deal and the game ends"
+      },
+      {
+        "id": "d",
+        "text": "The game ends only if the dealer leads by 10,000 or more"
+      }
+    ],
+    "correct": "b",
+    "explanation": "WRC has no agari yame: a winning dealer cannot stop the game, so play continues as renchan.",
+    "difficulty": "intermediate",
+    "tags": [
+      "static",
+      "game-length"
+    ],
+    "glossary_refs": [
+      "agari-yame",
+      "renchan"
+    ]
+  },
+  {
+    "id": "q-rules-034",
+    "topic": "train.t4.game-length",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §13"
+    },
+    "needs_review": false,
+    "prompt": "Which rounds make up a hanchan in WRC?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An East round and a South round, with no West round"
+      },
+      {
+        "id": "b",
+        "text": "East, South and West rounds"
+      },
+      {
+        "id": "c",
+        "text": "East and South rounds, plus a West round if scores are close"
+      },
+      {
+        "id": "d",
+        "text": "An East round only"
+      }
+    ],
+    "correct": "a",
+    "explanation": "A hanchan is the East round plus the South round. There is no West round.",
+    "difficulty": "beginner",
+    "tags": [
+      "static",
+      "game-length"
+    ],
+    "glossary_refs": [
+      "hanchan"
+    ]
+  },
+  {
+    "id": "q-rules-035",
+    "topic": "train.t4.game-length",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §13"
+    },
+    "needs_review": false,
+    "prompt": "The time-limit gong sounds in the middle of a hand. How many more hands are played after it?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Two more hands after the current one"
+      },
+      {
+        "id": "b",
+        "text": "The current hand is canceled"
+      },
+      {
+        "id": "c",
+        "text": "The current hand is finished, then one more"
+      },
+      {
+        "id": "d",
+        "text": "The current hand is finished and the game ends"
+      }
+    ],
+    "correct": "c",
+    "explanation": "When the gong sounds, finish the current hand, then play one more.",
+    "difficulty": "intermediate",
+    "tags": [
+      "static",
+      "game-length"
+    ],
+    "glossary_refs": [
+      "hanchan"
+    ]
+  },
+  {
+    "id": "q-rules-036",
+    "topic": "train.t4.game-length",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §13"
+    },
+    "needs_review": false,
+    "prompt": "The time-limit gong sounds just after a hand has ended (and the South round is not over). How many more hands are played?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Four more"
+      },
+      {
+        "id": "b",
+        "text": "One more"
+      },
+      {
+        "id": "c",
+        "text": "Two more"
+      },
+      {
+        "id": "d",
+        "text": "None: the game ends"
+      }
+    ],
+    "correct": "c",
+    "explanation": "If a hand has just ended, two more hands are played.",
+    "difficulty": "intermediate",
+    "tags": [
+      "static",
+      "game-length"
+    ],
+    "glossary_refs": [
+      "hanchan"
+    ]
+  },
+  {
+    "id": "q-rules-037",
+    "topic": "train.t4.game-length",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §13"
+    },
+    "needs_review": false,
+    "prompt": "A player's score drops below zero. What happens?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Nothing special: play continues with negative scores"
+      },
+      {
+        "id": "b",
+        "text": "The game ends at once"
+      },
+      {
+        "id": "c",
+        "text": "The player must stop declaring riichi for the rest of the game"
+      },
+      {
+        "id": "d",
+        "text": "The player is out and the others continue"
+      }
+    ],
+    "correct": "a",
+    "explanation": "WRC has no bankruptcy. Play continues, and the referee lends sticks and records the debt.",
+    "difficulty": "intermediate",
+    "tags": [
+      "static",
+      "game-length"
+    ],
+    "glossary_refs": [
+      "bankruptcy"
+    ]
+  },
+  {
+    "id": "q-rules-038",
+    "topic": "train.t4.game-length",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §13"
+    },
+    "needs_review": false,
+    "prompt": "A time limit is used and the gong has sounded. Hands after the gong are played only if...",
+    "choices": [
+      {
+        "id": "a",
+        "text": "the dealer is not the leader"
+      },
+      {
+        "id": "b",
+        "text": "the South round is not yet over"
+      },
+      {
+        "id": "c",
+        "text": "the players agree"
+      },
+      {
+        "id": "d",
+        "text": "a player is still below 30,000"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Hands after the gong are played only if the South round isn't over.",
+    "difficulty": "advanced",
+    "tags": [
+      "static",
+      "game-length"
+    ],
+    "glossary_refs": [
+      "hanchan"
+    ]
+  },
+  {
+    "id": "q-rules-039",
+    "topic": "train.t4.tie-break",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §15"
+    },
+    "needs_review": false,
+    "prompt": "The recommended first tie-breaker for tournament rankings is...",
+    "choices": [
+      {
+        "id": "a",
+        "text": "the fewest fourth places"
+      },
+      {
+        "id": "b",
+        "text": "the most first places"
+      },
+      {
+        "id": "c",
+        "text": "a coin toss"
+      },
+      {
+        "id": "d",
+        "text": "the highest-scoring hanchan"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The recommended order: most first places, fewest fourth places, highest-scoring hanchan, then a coin toss.",
+    "difficulty": "advanced",
+    "tags": [
+      "static",
+      "tie-break"
+    ],
+    "glossary_refs": [
+      "placement"
+    ]
+  },
+  {
+    "id": "q-rules-040",
+    "topic": "train.t6.rules",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §3"
+    },
+    "needs_review": false,
+    "prompt": "How many fu is the pair of a double wind (the seat wind that is also the round wind) worth in WRC?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "0 fu"
+      },
+      {
+        "id": "b",
+        "text": "4 fu"
+      },
+      {
+        "id": "c",
+        "text": "2 fu"
+      },
+      {
+        "id": "d",
+        "text": "6 fu"
+      }
+    ],
+    "correct": "c",
+    "explanation": "A value-honor pair is 2 fu, and a double-wind pair is also 2 fu, not 4.",
+    "difficulty": "exam",
+    "tags": [
+      "static",
+      "exam"
+    ],
+    "glossary_refs": [
+      "double-wind",
+      "fu"
+    ]
+  },
+  {
+    "id": "q-rules-041",
+    "topic": "train.t6.rules",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §1, §10"
+    },
+    "needs_review": false,
+    "prompt": "Which abortive draws are used in WRC?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Four riichi and four quads"
+      },
+      {
+        "id": "b",
+        "text": "Four winds only"
+      },
+      {
+        "id": "c",
+        "text": "Nine terminals only"
+      },
+      {
+        "id": "d",
+        "text": "None"
+      }
+    ],
+    "correct": "d",
+    "explanation": "WRC has no abortive draws. A hand ends with a win or an exhaustive draw.",
+    "difficulty": "exam",
+    "tags": [
+      "static",
+      "exam"
+    ],
+    "glossary_refs": [
+      "abortive-draw"
+    ]
+  },
+  {
+    "id": "q-rules-042",
+    "topic": "train.t6.rules",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §1, §9"
+    },
+    "needs_review": false,
+    "prompt": "A player is tenpai for thirteen orphans and another player declares a concealed quad. Can the thirteen orphans player win by robbing it?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes, but only if they are the dealer"
+      },
+      {
+        "id": "b",
+        "text": "No"
+      },
+      {
+        "id": "c",
+        "text": "Yes, thirteen orphans is the one exception"
+      },
+      {
+        "id": "d",
+        "text": "Only if they are in riichi"
+      }
+    ],
+    "correct": "b",
+    "explanation": "A concealed quad cannot be robbed, even for thirteen orphans.",
+    "difficulty": "exam",
+    "tags": [
+      "static",
+      "exam"
+    ],
+    "glossary_refs": [
+      "kokushi",
+      "ron"
+    ]
+  },
+  {
+    "id": "q-rules-043",
+    "topic": "train.t6.rules",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §7"
+    },
+    "needs_review": false,
+    "prompt": "After declaring riichi, when may a player declare a concealed quad?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Never"
+      },
+      {
+        "id": "b",
+        "text": "With any four identical tiles in the hand"
+      },
+      {
+        "id": "c",
+        "text": "Only with the tile just drawn, if it changes neither the hand structure nor the wait"
+      },
+      {
+        "id": "d",
+        "text": "Only if it does not change the yaku"
+      }
+    ],
+    "correct": "c",
+    "explanation": "After riichi, a concealed quad is allowed only if it uses the drawn tile and changes neither the structure nor the wait. Changing the yaku is allowed.",
+    "difficulty": "exam",
+    "tags": [
+      "static",
+      "exam"
+    ],
+    "glossary_refs": [
+      "riichi",
+      "quad"
+    ]
+  },
+  {
+    "id": "q-rules-044",
+    "topic": "train.t6.rules",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §7"
+    },
+    "needs_review": false,
+    "prompt": "A player has fewer than 1,000 points. May they declare riichi?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No, they need at least 1,000 points"
+      },
+      {
+        "id": "b",
+        "text": "Only in the South round"
+      },
+      {
+        "id": "c",
+        "text": "Yes, and their score goes negative"
+      },
+      {
+        "id": "d",
+        "text": "Only as the dealer"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Riichi is allowed below 1,000 points; the score becomes negative after the deposit.",
+    "difficulty": "exam",
+    "tags": [
+      "static",
+      "exam"
+    ],
+    "glossary_refs": [
+      "riichi",
+      "riichi-deposit"
+    ]
+  },
+  {
+    "id": "q-rules-045",
+    "topic": "train.t6.rules",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §7"
+    },
+    "needs_review": false,
+    "prompt": "May a furiten player declare riichi?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "Only if the furiten is temporary"
+      },
+      {
+        "id": "c",
+        "text": "No"
+      },
+      {
+        "id": "d",
+        "text": "Only in the East round"
+      }
+    ],
+    "correct": "a",
+    "explanation": "WRC allows riichi while furiten.",
+    "difficulty": "exam",
+    "tags": [
+      "static",
+      "exam"
+    ],
+    "glossary_refs": [
+      "riichi",
+      "furiten"
+    ]
+  },
+  {
+    "id": "q-rules-046",
+    "topic": "train.t6.rules",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §7, §1"
+    },
+    "needs_review": false,
+    "prompt": "No tiles are left in the live wall. May a player still declare riichi?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only with exactly one tile left"
+      },
+      {
+        "id": "b",
+        "text": "Only the dealer"
+      },
+      {
+        "id": "c",
+        "text": "No, never with fewer than four tiles left"
+      },
+      {
+        "id": "d",
+        "text": "Yes, even with no tiles left (the 2025 clarification)"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Riichi is allowed with fewer than four tiles in the live wall, including none, per the clarification.",
+    "difficulty": "exam",
+    "tags": [
+      "static",
+      "exam"
+    ],
+    "glossary_refs": [
+      "riichi",
+      "live-wall"
+    ]
+  },
+  {
+    "id": "q-rules-047",
+    "topic": "train.t6.rules",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §7"
+    },
+    "needs_review": false,
+    "prompt": "A player's riichi discard is called by another player for a win. What happens to that riichi?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It stands and the deposit is returned"
+      },
+      {
+        "id": "b",
+        "text": "It is void and the deposit is returned"
+      },
+      {
+        "id": "c",
+        "text": "It stands and the deposit goes to the winner"
+      },
+      {
+        "id": "d",
+        "text": "The deposit stays on the table for the next hand"
+      }
+    ],
+    "correct": "b",
+    "explanation": "If the riichi discard is ronned the riichi is void and the deposit is returned.",
+    "difficulty": "exam",
+    "tags": [
+      "static",
+      "exam"
+    ],
+    "glossary_refs": [
+      "riichi",
+      "riichi-deposit"
+    ]
+  },
+  {
+    "id": "q-rules-048",
+    "topic": "train.t6.rules",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §7"
+    },
+    "needs_review": false,
+    "prompt": "A player's riichi discard is called by another player to make a group. What happens to that riichi?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It stands, and they do not discard sideways again"
+      },
+      {
+        "id": "b",
+        "text": "It is void and the deposit stays on the table"
+      },
+      {
+        "id": "c",
+        "text": "It is void and the deposit is returned"
+      },
+      {
+        "id": "d",
+        "text": "It stands, and their next discard goes sideways"
+      }
+    ],
+    "correct": "d",
+    "explanation": "If the riichi discard is called for a group, the riichi stands and the next discard goes sideways.",
+    "difficulty": "exam",
+    "tags": [
+      "static",
+      "exam"
+    ],
+    "glossary_refs": [
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-rules-049",
+    "topic": "train.t6.rules",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §7"
+    },
+    "needs_review": false,
+    "prompt": "Riichi sticks are still on the table when the hanchan ends. Who gets them?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No one"
+      },
+      {
+        "id": "b",
+        "text": "The dealer of the last hand"
+      },
+      {
+        "id": "c",
+        "text": "The last winner"
+      },
+      {
+        "id": "d",
+        "text": "The player in 1st place"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Leftover deposits at the end go to no one; they are recorded but not added to any score.",
+    "difficulty": "exam",
+    "tags": [
+      "static",
+      "exam"
+    ],
+    "glossary_refs": [
+      "riichi-deposit"
+    ]
+  },
+  {
+    "id": "q-rules-050",
+    "topic": "train.t6.rules",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §4; value computed with api/engine BaseValue and Pay"
+    },
+    "needs_review": false,
+    "prompt": "A non-dealer wins by ron with 4 han 30 fu. How many points does the discarder pay in WRC?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "8,000"
+      },
+      {
+        "id": "b",
+        "text": "7,700"
+      },
+      {
+        "id": "c",
+        "text": "12,000"
+      },
+      {
+        "id": "d",
+        "text": "7,800"
+      }
+    ],
+    "correct": "a",
+    "explanation": "30 × 2^6 = 1,920, which WRC rounds up to the mangan base of 2,000: 4 × 2,000 = 8,000. Without kiriage it would be 7,700.",
+    "difficulty": "exam",
+    "tags": [
+      "kiriage",
+      "han:4",
+      "fu:30"
+    ],
+    "glossary_refs": [
+      "kiriage",
+      "mangan"
+    ]
+  }
+]

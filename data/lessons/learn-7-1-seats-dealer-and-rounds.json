@@ -1,0 +1,50 @@
+{
+  "id": "learn-7-1-seats-dealer-and-rounds",
+  "topic": "learn.7",
+  "source": {
+    "kind": "rules-doc",
+    "citation": "docs/RULES.md §11 Renchan and seat rotation, §13 Game length (WRC Rules 2025 §9.5–9.6, §10)",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Seats, dealer and rounds",
+  "order": 27,
+  "unlocks_after": "learn-6-7-yakuman-and-liability",
+  "introduces_terms": [
+    "hanchan",
+    "round"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Four players sit at the table, each with a seat wind: East, South, West or North. The East player is the **dealer** for the hand. After the seats are chosen, South sits on East's right, West across and North on East's left."
+    },
+    {
+      "type": "tiles",
+      "hand": "1234z",
+      "highlight": "1z",
+      "interactive": true,
+      "caption": "The four seat winds: East (the dealer), South, West, North."
+    },
+    {
+      "type": "text",
+      "markdown": "When a hand ends and the payments are made, the seat winds either stay or rotate. When they rotate, the South player becomes East, and the others become South, West and North, turning counter-clockwise. The next lesson explains which results make them stay."
+    },
+    {
+      "type": "text",
+      "markdown": "A full game is a **hanchan**: an East round, then a South round. A **round** ends when the player who was East at the start becomes East again, after all four players have been East. There is no West round. Hands are named by round and number, such as East 1 or South 4."
+    },
+    {
+      "type": "text",
+      "markdown": "When the South round is over the game is over. (If the last dealer stays as dealer, the hand is played again first: see the next lesson.)"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-7-1-dealer"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-7-1-hanchan"
+    }
+  ]
+}

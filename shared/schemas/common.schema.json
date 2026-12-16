@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://riichi-pro-trainer.local/schemas/common.schema.json",
+  "title": "Common definitions",
+  "description": "Shared building blocks. Not a content type itself; other schemas $ref into $defs.",
+  "$defs": {
+    "id": {
+      "description": "Stable, unique, kebab-case id. Never reuse an id for different content.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 80
+    },
+    "topic": {
+      "description": "Where the item belongs: 'learn.<n>' (Learn module 1-8) or 'train.t<n>' (Train T1-T6), optionally followed by a dotted subtopic, e.g. 'learn.5', 'train.t1.chinitsu'.",
+      "type": "string",
+      "pattern": "^(learn\\.[1-8]|train\\.t[1-6])(\\.[a-z0-9-]+)*$"
+    },
+    "source": {
+      "description": "Where the fact comes from. Never invent one. If unverified, use kind 'unverified' and set needs_review true.",
+      "type": "object",
+      "required": ["kind", "citation"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": ["rules-doc", "exam-doc", "textbook", "official", "engine", "original", "unverified"],
+          "description": "rules-doc = docs/RULES.md; exam-doc = docs/EXAM.md; engine = computed by the Go engine; original = written for this app from verified material; unverified = could not be confirmed."
+        },
+        "citation": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Section/page/URL or a short note such as 'not yet verified'."
+        },
+        "url": { "type": "string", "format": "uri" }
+      }
+    },
+    "needs_review": {
+      "description": "true if any part of the item is unverified or awaiting human review.",
+      "type": "boolean"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["beginner", "intermediate", "advanced", "exam"]
+    },
+    "tiles": {
+      "description": "Compact tile string, e.g. '123m456p789s1122z'. Suits m/p/s are digits 1-9 (0 = red five); z is honors 1-7 (E S W N White Green Red).",
+      "type": "string",
+      "pattern": "^([0-9]+[mpsz])+$"
+    },
+    "tile": {
+      "description": "A single tile, e.g. '3p' or '7z'.",
+      "type": "string",
+      "pattern": "^[0-9][mpsz]$"
+    },
+    "wind": { "type": "string", "enum": ["east", "south", "west", "north"] },
+    "meld": {
+      "type": "object",
+      "required": ["type", "tiles"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "enum": ["chi", "pon", "minkan", "ankan", "shouminkan"] },
+        "tiles": { "$ref": "#/$defs/tiles" },
+        "called_from": {
+          "description": "Seat relative to the caller. Omit for ankan.",
+          "enum": ["left", "across", "right"]
+        }
+      }
+    },
+    "computed_by": {
+      "description": "Provenance for an answer key. Answers are never hand-written; they come from the engine.",
+      "type": "object",
+      "required": ["tool", "version"],
+      "additionalProperties": false,
+      "properties": {
+        "tool": { "enum": ["engine", "solver"] },
+        "version": { "type": "string", "description": "Engine git commit or version that produced the answer." },
+        "ruleset": { "type": "string", "description": "Ruleset id the answer was computed under." }
+      }
+    }
+  }
+}

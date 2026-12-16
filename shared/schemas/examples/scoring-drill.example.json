@@ -1,0 +1,22 @@
+{
+  "id": "score-example-0001",
+  "topic": "train.t2",
+  "source": { "kind": "unverified", "citation": "Example only; not checked against docs/RULES.md (R1 not done)." },
+  "needs_review": true,
+  "difficulty": "intermediate",
+  "ruleset": "wrc-default",
+  "hand": {
+    "closed": "234567m23455p",
+    "melds": [{ "type": "pon", "tiles": "777s", "called_from": "left" }],
+    "winning_tile": "5p"
+  },
+  "context": {
+    "round_wind": "east",
+    "seat_wind": "south",
+    "win_type": "ron",
+    "riichi": false,
+    "dora_indicators": ["4m"],
+    "honba": 0,
+    "riichi_sticks": 0
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "learn-6-1-basic-waits",
+  "topic": "learn.6",
+  "source": {
+    "kind": "original",
+    "citation": "Wait shapes explained from tile structure; every wait is computed by api/engine Waits. The names (ryanmen etc.) are standard community terms that WRC Rules 2025 does not define: needs_review"
+  },
+  "needs_review": true,
+  "title": "Waits and the five wait shapes",
+  "order": 20,
+  "unlocks_after": "learn-5-5-turn-order-and-timing",
+  "introduces_terms": [
+    "wait",
+    "ryanmen",
+    "kanchan",
+    "penchan",
+    "shanpon",
+    "tanki"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "A tenpai hand is waiting for certain tiles. Each tile that would complete it is a **wait**. The shape of the unfinished part decides what you are waiting for. There are five basic shapes."
+    },
+    {
+      "type": "text",
+      "markdown": "**Ryanmen** (two-sided): two consecutive tiles with both ends open. 2m 3m waits for 1m or 4m."
+    },
+    {
+      "type": "tiles",
+      "hand": "23m123456p789s55z",
+      "highlight": "23m",
+      "interactive": true,
+      "caption": "Ryanmen: 23m waits on 1m and 4m."
+    },
+    {
+      "type": "text",
+      "markdown": "**Kanchan** (closed, or middle): two tiles with a gap in the middle. 2m 4m waits only for 3m."
+    },
+    {
+      "type": "tiles",
+      "hand": "24m123456p789s55z",
+      "highlight": "24m",
+      "interactive": true,
+      "caption": "Kanchan: 24m waits on 3m."
+    },
+    {
+      "type": "text",
+      "markdown": "**Penchan** (edge): 1m 2m waits only for 3m, and 8m 9m waits only for 7m. The other end of the pair would fall off the edge of the suit."
+    },
+    {
+      "type": "tiles",
+      "hand": "12m123456p789s55z",
+      "highlight": "12m",
+      "interactive": true,
+      "caption": "Penchan: 12m waits on 3m."
+    },
+    {
+      "type": "tiles",
+      "hand": "89m123456p789s55z",
+      "highlight": "89m",
+      "interactive": true,
+      "caption": "Penchan: 89m waits on 7m."
+    },
+    {
+      "type": "text",
+      "markdown": "**Shanpon** (double pair): two pairs, and either one can become a triplet. **Tanki** (single): one lone tile waits for its twin, which becomes the pair."
+    },
+    {
+      "type": "tiles",
+      "hand": "1122m123456p789s",
+      "highlight": "1122m",
+      "interactive": true,
+      "caption": "Shanpon: 11m and 22m wait on 1m and 2m."
+    },
+    {
+      "type": "tiles",
+      "hand": "5m123456p789s111z",
+      "highlight": "5m",
+      "interactive": true,
+      "caption": "Tanki: a lone 5m waits on 5m."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-1-kanchan"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-1-two-waits"
+    }
+  ]
+}

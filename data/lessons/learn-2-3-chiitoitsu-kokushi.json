@@ -1,0 +1,56 @@
+{
+  "id": "learn-2-3-chiitoitsu-kokushi",
+  "topic": "learn.2",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §3.3 Hands (valid hand), §11.5.2, §11.5.6; docs/RULES.md §2",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Two special shapes",
+  "order": 6,
+  "unlocks_after": "learn-2-2-complete-hand",
+  "introduces_terms": [
+    "chiitoitsu",
+    "kokushi"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Two special shapes also count as complete hands, though they use neither four groups nor a pair."
+    },
+    {
+      "type": "text",
+      "markdown": "**Seven pairs** (chiitoitsu) is seven *different* pairs. Four copies of one tile do not make two pairs."
+    },
+    {
+      "type": "tiles",
+      "hand": "1133m5599p1122s44z",
+      "interactive": true,
+      "caption": "Seven different pairs: 11m 33m 55p 99p 11s 22s 44z."
+    },
+    {
+      "type": "tiles",
+      "hand": "1111m5599p1122s44z",
+      "caption": "Not complete: four 1m are not two different pairs."
+    },
+    {
+      "type": "text",
+      "markdown": "**Thirteen orphans** (kokushi) is one of each of the 13 terminals and honors, plus one extra copy of any of them."
+    },
+    {
+      "type": "tiles",
+      "hand": "119m19p19s1234567z",
+      "interactive": true,
+      "caption": "Thirteen orphans: 1m 9m 1p 9p 1s 9s and 1z to 7z, plus an extra 1m."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-2-3-seven-pairs"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-2-3-thirteen-orphans"
+    }
+  ]
+}

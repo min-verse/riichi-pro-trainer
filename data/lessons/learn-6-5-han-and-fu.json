@@ -1,0 +1,63 @@
+{
+  "id": "learn-6-5-han-and-fu",
+  "topic": "learn.6",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §11.1–11.3 Scoring (han, fu); docs/RULES.md §3",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Han and fu",
+  "order": 24,
+  "unlocks_after": "learn-6-4-the-common-yaku",
+  "introduces_terms": [
+    "fu"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "A hand's value has two parts. **Han** come from yaku and dora: you counted them in the last lessons. **Fu** (minipoints) come from the shape of the hand. Every hand starts at 20 fu, and extras add on."
+    },
+    {
+      "type": "text",
+      "markdown": "Extras: +10 for a ron with a closed hand; +2 for tsumo (not with pinfu); +2 for a kanchan, penchan or tanki wait; +2 for a pair of value honors; and fu for triplets and quads, more for concealed ones and for terminals and honors. The total rounds up to the next 10."
+    },
+    {
+      "type": "tiles",
+      "hand": "999p123m456m234s55m",
+      "highlight": "999p",
+      "interactive": true,
+      "caption": "Closed ron, riichi: 20 + 10 (ron) + 8 (concealed 9p triplet, a terminal) = 38, rounded up to 40 fu."
+    },
+    {
+      "type": "tiles",
+      "hand": "123m456m789p234s55p",
+      "highlight": "234s",
+      "caption": "Pinfu by tsumo is always 20 fu: nothing is added, not even the 2 for tsumo."
+    },
+    {
+      "type": "text",
+      "markdown": "An open hand with only sequences and no extras would be 20 fu. The rules give it 10 more: **open pinfu** is 30 fu. Seven pairs is always 25 fu."
+    },
+    {
+      "type": "tiles",
+      "hand": "567p345s678s55p",
+      "melds": [
+        {
+          "type": "chi",
+          "tiles": "234m",
+          "called_from": "left"
+        }
+      ],
+      "caption": "Open pinfu shape: 234m was called. 20 + 10 (open pinfu rule) = 30 fu."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-5-fu-closed"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-5-fu-open"
+    }
+  ]
+}

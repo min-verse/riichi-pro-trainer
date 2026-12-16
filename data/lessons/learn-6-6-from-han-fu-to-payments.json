@@ -1,0 +1,60 @@
+{
+  "id": "learn-6-6-from-han-fu-to-payments",
+  "topic": "learn.6",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §11.2 Hand value and payments; docs/RULES.md §4, §5",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "From han and fu to payments",
+  "order": 25,
+  "unlocks_after": "learn-6-5-han-and-fu",
+  "introduces_terms": [
+    "base-points",
+    "dealer",
+    "mangan",
+    "haneman",
+    "baiman",
+    "sanbaiman",
+    "yonbaiman",
+    "kiriage"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "A hand's **base points** are fu × 2^(han + 2). That is 40 fu and 3 han: 40 × 32 = 1,280. The most a hand can be worth by han and fu alone is 2,000, a **mangan**. Anything from 5 han up is capped by name."
+    },
+    {
+      "type": "text",
+      "markdown": "Mangan: 5 han, or 4 han 40 fu and up, or 3 han 70 fu and up (base 2,000). **Haneman**: 6–7 han (3,000). **Baiman**: 8–10 han (4,000). **Sanbaiman**: 11–12 han (6,000). **Yonbaiman**: 13 han or more (8,000), the same as one yakuman (the next lesson)."
+    },
+    {
+      "type": "text",
+      "markdown": "This ruleset has **kiriage**: a base of 1,920 is rounded up to 2,000. So 4 han 30 fu and 3 han 60 fu are mangan too."
+    },
+    {
+      "type": "text",
+      "markdown": "Payments. The **dealer** is the player in the East seat (module 7). On a ron the discarder pays 4 × base to a non-dealer winner, or 6 × base to the dealer. On a tsumo, a dealer collects 2 × base from each player; a non-dealer collects 2 × base from the dealer and 1 × base from each other player. Every payment rounds up to the next 100."
+    },
+    {
+      "type": "tiles",
+      "hand": "222m456p678p345s55m",
+      "highlight": "345s",
+      "interactive": true,
+      "caption": "Riichi, tanyao and one dora: 3 han 40 fu, base 1,280. A non-dealer ron: 4 × 1,280 = 5,120, rounded to 5,200. By tsumo: 1,300 from each non-dealer, 2,600 from the dealer, written 1300/2600."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-6-ron"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-6-tsumo"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-6-kiriage"
+    }
+  ]
+}

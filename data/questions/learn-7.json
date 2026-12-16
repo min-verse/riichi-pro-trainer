@@ -1,0 +1,350 @@
+[
+  {
+    "id": "q-learn-7-1-dealer",
+    "topic": "learn.7",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §11 Renchan and seat rotation, §13 Game length (WRC Rules 2025 §9.5–9.6)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "Player 1 is East in East 1. The dealer changes after every hand (nobody stays dealer). Who is the dealer in South 3?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Player 1"
+      },
+      {
+        "id": "b",
+        "text": "Player 2"
+      },
+      {
+        "id": "c",
+        "text": "Player 3"
+      },
+      {
+        "id": "d",
+        "text": "Player 4"
+      }
+    ],
+    "correct": "c",
+    "explanation": "East 1 to East 4 use up the first four hands, with players 1 to 4 as dealer. South 1 is player 1 again, South 2 is player 2 and South 3 is player 3.",
+    "difficulty": "beginner",
+    "tags": [
+      "dealer",
+      "rounds"
+    ],
+    "glossary_refs": [
+      "hanchan",
+      "round",
+      "dealer"
+    ]
+  },
+  {
+    "id": "q-learn-7-1-hanchan",
+    "topic": "learn.7",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §13 Game length and end of game (WRC Rules 2025 §2, §9.6)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "Which rounds make up one hanchan?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An East round and a South round"
+      },
+      {
+        "id": "b",
+        "text": "East, South and West rounds"
+      },
+      {
+        "id": "c",
+        "text": "Only an East round"
+      },
+      {
+        "id": "d",
+        "text": "Four rounds, one for each wind"
+      }
+    ],
+    "correct": "a",
+    "explanation": "A hanchan is the East round plus the South round. There is no West round.",
+    "difficulty": "beginner",
+    "tags": [
+      "hanchan"
+    ],
+    "glossary_refs": [
+      "hanchan",
+      "round"
+    ]
+  },
+  {
+    "id": "q-learn-7-2-honba-ron",
+    "topic": "learn.7",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §6 Honba (continuance counters) (WRC Rules 2025 §9.4, §11.2)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "There is 1 honba and no riichi sticks. A non-dealer wins by ron with a hand worth 2,000. How many points does the discarder pay in total?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2,000"
+      },
+      {
+        "id": "b",
+        "text": "2,100"
+      },
+      {
+        "id": "c",
+        "text": "2,300"
+      },
+      {
+        "id": "d",
+        "text": "2,600"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Each honba adds 300 to a ron: 2,000 + 300 = 2,300.",
+    "difficulty": "beginner",
+    "tags": [
+      "honba"
+    ],
+    "glossary_refs": [
+      "honba"
+    ]
+  },
+  {
+    "id": "q-learn-7-2-noten-draw",
+    "topic": "learn.7",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §11 Renchan and seat rotation, §6 Honba (WRC Rules 2025 §9.2, §9.4–9.5)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "A hand ends in an exhaustive draw and the dealer is noten. What happens to the seats and the honba?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The seats rotate and one honba is added"
+      },
+      {
+        "id": "b",
+        "text": "The dealer stays and one honba is added"
+      },
+      {
+        "id": "c",
+        "text": "The seats rotate and the honba are removed"
+      },
+      {
+        "id": "d",
+        "text": "The dealer stays and the honba are removed"
+      }
+    ],
+    "correct": "a",
+    "explanation": "With the dealer noten the seats rotate, but every exhaustive draw still adds a honba. The honba are removed only when a non-dealer wins.",
+    "difficulty": "beginner",
+    "tags": [
+      "renchan",
+      "honba"
+    ],
+    "glossary_refs": [
+      "renchan",
+      "honba",
+      "noten"
+    ]
+  },
+  {
+    "id": "q-learn-7-3-two-noten",
+    "topic": "learn.7",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §10 Exhaustive draw and tenpai payments (WRC Rules 2025 §9.2)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "At an exhaustive draw, two players are tenpai and two are noten. How much does each noten player pay?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1,000"
+      },
+      {
+        "id": "b",
+        "text": "1,500"
+      },
+      {
+        "id": "c",
+        "text": "2,000"
+      },
+      {
+        "id": "d",
+        "text": "3,000"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The noten players pay 3,000 in total, split equally: 1,500 each. Each of the two tenpai players receives 1,500.",
+    "difficulty": "beginner",
+    "tags": [
+      "tenpai-payment"
+    ],
+    "glossary_refs": [
+      "tenpai-payment",
+      "noten"
+    ]
+  },
+  {
+    "id": "q-learn-7-3-one-tenpai",
+    "topic": "learn.7",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §10 Exhaustive draw and tenpai payments (WRC Rules 2025 §9.2)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "At an exhaustive draw, one player is tenpai and three are noten. How much does the tenpai player receive in total?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1,000"
+      },
+      {
+        "id": "b",
+        "text": "1,500"
+      },
+      {
+        "id": "c",
+        "text": "3,000"
+      },
+      {
+        "id": "d",
+        "text": "4,500"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The three noten players pay 1,000 each, so the single tenpai player receives 3,000.",
+    "difficulty": "beginner",
+    "tags": [
+      "tenpai-payment"
+    ],
+    "glossary_refs": [
+      "tenpai-payment",
+      "noten"
+    ]
+  },
+  {
+    "id": "q-learn-7-4-dice",
+    "topic": "learn.7",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §12 Seat selection (traditional draw) (WRC Rules 2025 §6.2.1)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "In the traditional draw, the dice roll was even. From which end of the row do you start dealing winds?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "From the end with the even number tile"
+      },
+      {
+        "id": "b",
+        "text": "From the end with the odd number tile"
+      },
+      {
+        "id": "c",
+        "text": "From the left end"
+      },
+      {
+        "id": "d",
+        "text": "From the right end"
+      }
+    ],
+    "correct": "a",
+    "explanation": "If the roll was even, winds are dealt from the even end; if odd, from the odd end.",
+    "difficulty": "beginner",
+    "tags": [
+      "seat-selection"
+    ],
+    "glossary_refs": [
+      "temporary-east"
+    ]
+  },
+  {
+    "id": "q-learn-7-4-agari-yame",
+    "topic": "learn.7",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §13 Game length and end of game (WRC Rules 2025 §2, §10)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "The dealer wins the last hand of the South round while leading. Does the game end?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes, the dealer may stop the game"
+      },
+      {
+        "id": "b",
+        "text": "No, the dealer stays dealer and play continues"
+      },
+      {
+        "id": "c",
+        "text": "Yes, but only if the dealer is more than 10,000 ahead"
+      }
+    ],
+    "correct": "b",
+    "explanation": "WRC has no agari yame, so the dealer cannot stop the game. As the dealer won, they stay dealer and another hand is played.",
+    "difficulty": "beginner",
+    "tags": [
+      "game-end"
+    ],
+    "glossary_refs": [
+      "agari-yame",
+      "renchan"
+    ]
+  },
+  {
+    "id": "q-learn-7-4-gong",
+    "topic": "learn.7",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §13 Game length and end of game (WRC Rules 2025 §10.1)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "The time-limit gong sounds just after a hand has ended, and the South round is not over. How many more hands are played?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "0"
+      },
+      {
+        "id": "b",
+        "text": "1"
+      },
+      {
+        "id": "c",
+        "text": "2"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Normally the current hand is finished and one more is played. If a hand has just ended when the gong sounds, two more are played.",
+    "difficulty": "beginner",
+    "tags": [
+      "game-end"
+    ],
+    "glossary_refs": [
+      "hanchan"
+    ]
+  }
+]

@@ -1,0 +1,239 @@
+[
+  {
+    "id": "q-learn-1-1-honor-tile",
+    "topic": "learn.1",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Tile.IsHonor (tile.go)"
+    },
+    "needs_review": false,
+    "prompt": "Which of these tiles is an honor tile?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tile A",
+        "tiles": "5p"
+      },
+      {
+        "id": "b",
+        "text": "Tile B",
+        "tiles": "9m"
+      },
+      {
+        "id": "c",
+        "text": "Tile C",
+        "tiles": "3z"
+      },
+      {
+        "id": "d",
+        "text": "Tile D",
+        "tiles": "1s"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Only the tiles coded with `z` are honors. `3z` is the West wind; the other three are numbered tiles from the three suits.",
+    "difficulty": "beginner",
+    "tags": [
+      "tiles"
+    ],
+    "glossary_refs": [
+      "honor"
+    ]
+  },
+  {
+    "id": "q-learn-1-1-read-code",
+    "topic": "learn.1",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Tile.Name (tile.go)"
+    },
+    "needs_review": false,
+    "prompt": "Which tile does the code `3z` stand for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "East wind"
+      },
+      {
+        "id": "b",
+        "text": "South wind"
+      },
+      {
+        "id": "c",
+        "text": "West wind"
+      },
+      {
+        "id": "d",
+        "text": "Red dragon"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Honors are numbered in the order East, South, West, North, White, Green, Red, so `3z` is the West wind.",
+    "difficulty": "beginner",
+    "tags": [
+      "tiles",
+      "notation"
+    ],
+    "glossary_refs": [
+      "wind"
+    ]
+  },
+  {
+    "id": "q-learn-1-2-copies",
+    "topic": "learn.1",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: CopiesPerKind (tile.go)"
+    },
+    "needs_review": false,
+    "prompt": "How many copies of each tile kind are in a full set?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2"
+      },
+      {
+        "id": "b",
+        "text": "3"
+      },
+      {
+        "id": "c",
+        "text": "4"
+      },
+      {
+        "id": "d",
+        "text": "5"
+      }
+    ],
+    "correct": "c",
+    "explanation": "A full set has four copies of each of the 34 tile kinds: 136 tiles in all.",
+    "difficulty": "beginner",
+    "tags": [
+      "tiles",
+      "copies"
+    ],
+    "glossary_refs": [
+      "tile-kind"
+    ]
+  },
+  {
+    "id": "q-learn-1-2-count-left",
+    "topic": "learn.1",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: CopiesPerKind (tile.go)"
+    },
+    "needs_review": false,
+    "prompt": "You hold the tiles shown. At most how many more 7 of bamboo can exist?",
+    "prompt_tiles": "777s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "0"
+      },
+      {
+        "id": "b",
+        "text": "1"
+      },
+      {
+        "id": "c",
+        "text": "2"
+      },
+      {
+        "id": "d",
+        "text": "3"
+      }
+    ],
+    "correct": "b",
+    "explanation": "There are four 7 of bamboo and you hold three, so at most one more exists.",
+    "difficulty": "beginner",
+    "tags": [
+      "tiles",
+      "counting"
+    ],
+    "glossary_refs": [
+      "hand"
+    ]
+  },
+  {
+    "id": "q-learn-1-3-count-terminals",
+    "topic": "learn.1",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Tile.IsTerminal (tile.go)"
+    },
+    "needs_review": false,
+    "prompt": "How many terminals are in this 13-tile hand?",
+    "prompt_tiles": "129m459p6788s123z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2"
+      },
+      {
+        "id": "b",
+        "text": "3"
+      },
+      {
+        "id": "c",
+        "text": "4"
+      },
+      {
+        "id": "d",
+        "text": "5"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The terminals are 1m, 9m and 9p. The 1z, 2z and 3z are honors, not terminals.",
+    "difficulty": "beginner",
+    "tags": [
+      "tiles",
+      "terminals"
+    ],
+    "glossary_refs": [
+      "terminal"
+    ]
+  },
+  {
+    "id": "q-learn-1-3-simple",
+    "topic": "learn.1",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Tile.IsSimple (tile.go)"
+    },
+    "needs_review": false,
+    "prompt": "Which of these tiles is a simple?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tile A",
+        "tiles": "9m"
+      },
+      {
+        "id": "b",
+        "text": "Tile B",
+        "tiles": "5p"
+      },
+      {
+        "id": "c",
+        "text": "Tile C",
+        "tiles": "1s"
+      },
+      {
+        "id": "d",
+        "text": "Tile D",
+        "tiles": "7z"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The 5 of circles is a number from 2 to 8. 9m and 1s are terminals, and 7z is an honor.",
+    "difficulty": "beginner",
+    "tags": [
+      "tiles",
+      "simples"
+    ],
+    "glossary_refs": [
+      "simple"
+    ]
+  }
+]

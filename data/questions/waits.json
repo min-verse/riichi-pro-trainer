@@ -1,0 +1,2137 @@
+[
+  {
+    "id": "q-waits-001",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which tile completes this hand?",
+    "prompt_tiles": "12233999p12223s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "4 of circles",
+        "tiles": "4p"
+      },
+      {
+        "id": "b",
+        "text": "8 of circles",
+        "tiles": "8p"
+      },
+      {
+        "id": "c",
+        "text": "3 of circles",
+        "tiles": "3p"
+      },
+      {
+        "id": "d",
+        "text": "2 of bamboo",
+        "tiles": "2s"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 1p 4p. For example, adding the 1 of circles gives 123p 123p 999p 123s and the pair 22s.",
+    "difficulty": "beginner",
+    "tags": [
+      "which-tile",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-002",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which tile completes this hand?",
+    "prompt_tiles": "888p5567889999s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "9 of bamboo",
+        "tiles": "9s"
+      },
+      {
+        "id": "b",
+        "text": "4 of bamboo",
+        "tiles": "4s"
+      },
+      {
+        "id": "c",
+        "text": "7 of bamboo",
+        "tiles": "7s"
+      },
+      {
+        "id": "d",
+        "text": "White dragon",
+        "tiles": "5z"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 7s. For example, adding the 7 of bamboo gives 888p 678s 789s 999s and the pair 55s.",
+    "difficulty": "beginner",
+    "tags": [
+      "which-tile",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-003",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which tile completes this hand?",
+    "prompt_tiles": "777m567789p99s33z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 of circles",
+        "tiles": "6p"
+      },
+      {
+        "id": "b",
+        "text": "North wind",
+        "tiles": "4z"
+      },
+      {
+        "id": "c",
+        "text": "4 of circles",
+        "tiles": "4p"
+      },
+      {
+        "id": "d",
+        "text": "9 of bamboo",
+        "tiles": "9s"
+      }
+    ],
+    "correct": "d",
+    "explanation": "The tiles that complete the hand are 9s 3z. For example, adding the 9 of bamboo gives 777m 567p 789p 999s and the pair 33z.",
+    "difficulty": "beginner",
+    "tags": [
+      "which-tile",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-004",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which tile completes this hand?",
+    "prompt_tiles": "234m8p444888s444z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1 of characters",
+        "tiles": "1m"
+      },
+      {
+        "id": "b",
+        "text": "8 of circles",
+        "tiles": "8p"
+      },
+      {
+        "id": "c",
+        "text": "7 of bamboo",
+        "tiles": "7s"
+      },
+      {
+        "id": "d",
+        "text": "3 of bamboo",
+        "tiles": "3s"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The tiles that complete the hand are 8p. For example, adding the 8 of circles gives 234m 444s 888s 444z and the pair 88p.",
+    "difficulty": "beginner",
+    "tags": [
+      "which-tile",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-005",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which tile completes this hand?",
+    "prompt_tiles": "888m34p222678s66z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3 of circles",
+        "tiles": "3p"
+      },
+      {
+        "id": "b",
+        "text": "2 of circles",
+        "tiles": "2p"
+      },
+      {
+        "id": "c",
+        "text": "9 of bamboo",
+        "tiles": "9s"
+      },
+      {
+        "id": "d",
+        "text": "2 of bamboo",
+        "tiles": "2s"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The tiles that complete the hand are 2p 5p. For example, adding the 2 of circles gives 888m 234p 222s 678s and the pair 66z.",
+    "difficulty": "beginner",
+    "tags": [
+      "which-tile",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-006",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which tile completes this hand?",
+    "prompt_tiles": "666m66p44678999s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "4 of bamboo",
+        "tiles": "4s"
+      },
+      {
+        "id": "b",
+        "text": "5 of bamboo",
+        "tiles": "5s"
+      },
+      {
+        "id": "c",
+        "text": "7 of characters",
+        "tiles": "7m"
+      },
+      {
+        "id": "d",
+        "text": "8 of bamboo",
+        "tiles": "8s"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 6p 4s. For example, adding the 6 of circles gives 666m 666p 678s 999s and the pair 44s.",
+    "difficulty": "beginner",
+    "tags": [
+      "which-tile",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-007",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "How many different tiles complete this hand?",
+    "prompt_tiles": "4m222444p789s666z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 4m. For example, adding the 4 of characters gives 222p 444p 789s 666z and the pair 44m.",
+    "difficulty": "beginner",
+    "tags": [
+      "count",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-008",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "How many different tiles complete this hand?",
+    "prompt_tiles": "88m55777p123789s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The tiles that complete the hand are 8m 5p. For example, adding the 8 of characters gives 888m 777p 123s 789s and the pair 55p.",
+    "difficulty": "beginner",
+    "tags": [
+      "count",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-009",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "How many different tiles complete this hand?",
+    "prompt_tiles": "23477p89999s666z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 7s. For example, adding the 7 of bamboo gives 234p 789s 999s 666z and the pair 77p.",
+    "difficulty": "beginner",
+    "tags": [
+      "count",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-010",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "How many different tiles complete this hand?",
+    "prompt_tiles": "888m88p12888s666z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 3s. For example, adding the 3 of bamboo gives 888m 123s 888s 666z and the pair 88p.",
+    "difficulty": "beginner",
+    "tags": [
+      "count",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-011",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which hand is waiting on the 7 of characters?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hand A",
+        "tiles": "77m33566667999s"
+      },
+      {
+        "id": "b",
+        "text": "Hand B",
+        "tiles": "23466m456p888s33z"
+      },
+      {
+        "id": "c",
+        "text": "Hand C",
+        "tiles": "33355888s66677z"
+      },
+      {
+        "id": "d",
+        "text": "Hand D",
+        "tiles": "111m33p33399s222z"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Hand A waits on 7m 3s. Hand B waits on 6m 3z. Hand C waits on 5s 7z. Hand D waits on 3p 9s. ",
+    "difficulty": "intermediate",
+    "tags": [
+      "which-hand",
+      "waits",
+      "tile:7m"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-012",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which hand is waiting on the 6 of circles?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hand A",
+        "tiles": "33366999p999s55z"
+      },
+      {
+        "id": "b",
+        "text": "Hand B",
+        "tiles": "333888m2347s555z"
+      },
+      {
+        "id": "c",
+        "text": "Hand C",
+        "tiles": "99m34588899p444z"
+      },
+      {
+        "id": "d",
+        "text": "Hand D",
+        "tiles": "888m678888999p2s"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Hand A waits on 6p 5z. Hand B waits on 7s. Hand C waits on 9m 9p. Hand D waits on 2s. ",
+    "difficulty": "intermediate",
+    "tags": [
+      "which-hand",
+      "waits",
+      "tile:6p"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-013",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which hand is waiting on the 2 of bamboo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hand A",
+        "tiles": "2244666678s666z"
+      },
+      {
+        "id": "b",
+        "text": "Hand B",
+        "tiles": "123456m77888p66s"
+      },
+      {
+        "id": "c",
+        "text": "Hand C",
+        "tiles": "555m567p55s33555z"
+      },
+      {
+        "id": "d",
+        "text": "Hand D",
+        "tiles": "68m88899p111999s"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Hand A waits on 2s 4s. Hand B waits on 7p 6s. Hand C waits on 5s 3z. Hand D waits on 7m. ",
+    "difficulty": "intermediate",
+    "tags": [
+      "which-hand",
+      "waits",
+      "tile:2s"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-014",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which hand is waiting on the 8 of circles?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hand A",
+        "tiles": "34599m33999s333z"
+      },
+      {
+        "id": "b",
+        "text": "Hand B",
+        "tiles": "888m8p777999s333z"
+      },
+      {
+        "id": "c",
+        "text": "Hand C",
+        "tiles": "78889m222p33567s"
+      },
+      {
+        "id": "d",
+        "text": "Hand D",
+        "tiles": "22245688m234p33z"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Hand A waits on 9m 3s. Hand B waits on 8p. Hand C waits on 8m 3s. Hand D waits on 8m 3z. ",
+    "difficulty": "intermediate",
+    "tags": [
+      "which-hand",
+      "waits",
+      "tile:8p"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-015",
+    "topic": "train.t1.simple",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which hand is waiting on the 2 of circles?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hand A",
+        "tiles": "234678p66788s22z"
+      },
+      {
+        "id": "b",
+        "text": "Hand B",
+        "tiles": "888m11188p44s222z"
+      },
+      {
+        "id": "c",
+        "text": "Hand C",
+        "tiles": "123m22555p123s77z"
+      },
+      {
+        "id": "d",
+        "text": "Hand D",
+        "tiles": "56999p12223s111z"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Hand A waits on 7s. Hand B waits on 8p 4s. Hand C waits on 2p 7z. Hand D waits on 4p 7p. ",
+    "difficulty": "intermediate",
+    "tags": [
+      "which-hand",
+      "waits",
+      "tile:2p"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-016",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "How many different tiles complete this hand?",
+    "prompt_tiles": "55578999m888p44s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 6m 9m 4s. For example, adding the 6 of characters gives 555m 678m 999m 888p and the pair 44s.",
+    "difficulty": "advanced",
+    "tags": [
+      "count",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-017",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "How many different tiles complete this hand?",
+    "prompt_tiles": "1122234667788s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 1s 2s 5s. For example, adding the 1 of bamboo gives 111s 234s 678s 678s and the pair 22s.",
+    "difficulty": "advanced",
+    "tags": [
+      "count",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-018",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "How many different tiles complete this hand?",
+    "prompt_tiles": "888m55567p444s22z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 5p 8p 2z. For example, adding the 5 of circles gives 888m 567p 555p 444s and the pair 22z.",
+    "difficulty": "advanced",
+    "tags": [
+      "count",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-019",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "How many different tiles complete this hand?",
+    "prompt_tiles": "45678m11134577s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 3m 6m 9m. For example, adding the 3 of characters gives 345m 678m 111s 345s and the pair 77s.",
+    "difficulty": "advanced",
+    "tags": [
+      "count",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-020",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which of these tiles does NOT complete this hand?",
+    "prompt_tiles": "345789m456p4445s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "5 of bamboo",
+        "tiles": "5s"
+      },
+      {
+        "id": "b",
+        "text": "3 of bamboo",
+        "tiles": "3s"
+      },
+      {
+        "id": "c",
+        "text": "2 of characters",
+        "tiles": "2m"
+      },
+      {
+        "id": "d",
+        "text": "6 of bamboo",
+        "tiles": "6s"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 3s 5s 6s, so the 2 of characters does not. Adding it does not give four groups and a pair.",
+    "difficulty": "advanced",
+    "tags": [
+      "not-a-wait",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-021",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which of these tiles does NOT complete this hand?",
+    "prompt_tiles": "1233444456m555z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 of characters",
+        "tiles": "6m"
+      },
+      {
+        "id": "b",
+        "text": "3 of characters",
+        "tiles": "3m"
+      },
+      {
+        "id": "c",
+        "text": "2 of characters",
+        "tiles": "2m"
+      },
+      {
+        "id": "d",
+        "text": "Red dragon",
+        "tiles": "7z"
+      }
+    ],
+    "correct": "d",
+    "explanation": "The tiles that complete the hand are 2m 3m 5m 6m, so the Red dragon does not. Adding it does not give four groups and a pair.",
+    "difficulty": "advanced",
+    "tags": [
+      "not-a-wait",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-022",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which of these tiles does NOT complete this hand?",
+    "prompt_tiles": "345m333p5666s222z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "7 of bamboo",
+        "tiles": "7s"
+      },
+      {
+        "id": "b",
+        "text": "2 of characters",
+        "tiles": "2m"
+      },
+      {
+        "id": "c",
+        "text": "5 of bamboo",
+        "tiles": "5s"
+      },
+      {
+        "id": "d",
+        "text": "4 of bamboo",
+        "tiles": "4s"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The tiles that complete the hand are 4s 5s 7s, so the 2 of characters does not. Adding it does not give four groups and a pair.",
+    "difficulty": "advanced",
+    "tags": [
+      "not-a-wait",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-023",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which of these tiles does NOT complete this hand?",
+    "prompt_tiles": "2222344m345p333s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "West wind",
+        "tiles": "3z"
+      },
+      {
+        "id": "b",
+        "text": "3 of characters",
+        "tiles": "3m"
+      },
+      {
+        "id": "c",
+        "text": "4 of characters",
+        "tiles": "4m"
+      },
+      {
+        "id": "d",
+        "text": "1 of characters",
+        "tiles": "1m"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 1m 3m 4m, so the West wind does not. Adding it does not give four groups and a pair.",
+    "difficulty": "advanced",
+    "tags": [
+      "not-a-wait",
+      "waits"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-024",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the tiles that complete this hand?",
+    "prompt_tiles": "4445666778m333z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6m 8m 9m"
+      },
+      {
+        "id": "b",
+        "text": "5m 6m 8m"
+      },
+      {
+        "id": "c",
+        "text": "5m 6m 9m"
+      },
+      {
+        "id": "d",
+        "text": "5m 6m 8m 9m"
+      }
+    ],
+    "correct": "d",
+    "explanation": "The tiles that complete the hand are 5m 6m 8m 9m. For example, adding the 5 of characters gives 456m 567m 678m 333z and the pair 44m.",
+    "difficulty": "advanced",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:tiles"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-025",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the tiles that complete this hand?",
+    "prompt_tiles": "999m1234567s777z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1s 7s"
+      },
+      {
+        "id": "b",
+        "text": "1s 4s"
+      },
+      {
+        "id": "c",
+        "text": "1s 4s 7s"
+      },
+      {
+        "id": "d",
+        "text": "4s 7s"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 1s 4s 7s. For example, adding the 1 of bamboo gives 999m 234s 567s 777z and the pair 11s.",
+    "difficulty": "advanced",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:tiles"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-026",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the tiles that complete this hand?",
+    "prompt_tiles": "34578999p123s44z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6p 4z"
+      },
+      {
+        "id": "b",
+        "text": "9p 4z"
+      },
+      {
+        "id": "c",
+        "text": "6p 9p 4z"
+      },
+      {
+        "id": "d",
+        "text": "6p 9p"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 6p 9p 4z. For example, adding the 6 of circles gives 345p 678p 999p 123s and the pair 44z.",
+    "difficulty": "advanced",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:tiles"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-027",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the tiles that complete this hand?",
+    "prompt_tiles": "33367888m888p11s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "5m 8m"
+      },
+      {
+        "id": "b",
+        "text": "8m 1s"
+      },
+      {
+        "id": "c",
+        "text": "5m 1s"
+      },
+      {
+        "id": "d",
+        "text": "5m 8m 1s"
+      }
+    ],
+    "correct": "d",
+    "explanation": "The tiles that complete the hand are 5m 8m 1s. For example, adding the 5 of characters gives 333m 567m 888m 888p and the pair 11s.",
+    "difficulty": "advanced",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:tiles"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-028",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the tiles that complete this hand?",
+    "prompt_tiles": "55m22234566667p",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2p 5p 8p"
+      },
+      {
+        "id": "b",
+        "text": "5m 2p 5p 8p"
+      },
+      {
+        "id": "c",
+        "text": "5m 5p 8p"
+      },
+      {
+        "id": "d",
+        "text": "5m 2p 8p"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The tiles that complete the hand are 5m 2p 5p 8p. For example, adding the 5 of characters gives 555m 234p 567p 666p and the pair 22p.",
+    "difficulty": "advanced",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:tiles"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-029",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the tiles that complete this hand?",
+    "prompt_tiles": "1133345555s555z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1s 3s"
+      },
+      {
+        "id": "b",
+        "text": "1s 6s"
+      },
+      {
+        "id": "c",
+        "text": "1s 3s 6s"
+      },
+      {
+        "id": "d",
+        "text": "3s 6s"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 1s 3s 6s. For example, adding the 1 of bamboo gives 111s 345s 555s 555z and the pair 33s.",
+    "difficulty": "advanced",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:tiles"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-030",
+    "topic": "train.t1.complex",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the tiles that complete this hand?",
+    "prompt_tiles": "345m67888p11777z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "8p 1z"
+      },
+      {
+        "id": "b",
+        "text": "5p 1z"
+      },
+      {
+        "id": "c",
+        "text": "5p 8p 1z"
+      },
+      {
+        "id": "d",
+        "text": "5p 8p"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 5p 8p 1z. For example, adding the 5 of circles gives 345m 567p 888p 777z and the pair 11z.",
+    "difficulty": "advanced",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:tiles"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-waits-031",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "3456677889999m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3"
+      },
+      {
+        "id": "b",
+        "text": "6"
+      },
+      {
+        "id": "c",
+        "text": "36"
+      },
+      {
+        "id": "d",
+        "text": "369"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 3m 6m. For example, adding the 3 of characters gives 456m 678m 789m 999m and the pair 33m. Not counted: the 9 of characters, because all four copies are already in the hand.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu",
+      "four-copy-trap"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-032",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "2233345567999s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "23"
+      },
+      {
+        "id": "b",
+        "text": "36"
+      },
+      {
+        "id": "c",
+        "text": "26"
+      },
+      {
+        "id": "d",
+        "text": "236"
+      }
+    ],
+    "correct": "d",
+    "explanation": "The tiles that complete the hand are 2s 3s 6s. For example, adding the 2 of bamboo gives 222s 345s 567s 999s and the pair 33s.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-033",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "1223345677789m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "147"
+      },
+      {
+        "id": "b",
+        "text": "47"
+      },
+      {
+        "id": "c",
+        "text": "14"
+      },
+      {
+        "id": "d",
+        "text": "17"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 1m 4m 7m. For example, adding the 1 of characters gives 123m 123m 456m 789m and the pair 77m.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-034",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "2225556677999m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "567"
+      },
+      {
+        "id": "b",
+        "text": "578"
+      },
+      {
+        "id": "c",
+        "text": "5678"
+      },
+      {
+        "id": "d",
+        "text": "678"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 5m 6m 7m 8m. For example, adding the 5 of characters gives 222m 567m 567m 999m and the pair 55m.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-035",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "3334455667999m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2457"
+      },
+      {
+        "id": "b",
+        "text": "24578"
+      },
+      {
+        "id": "c",
+        "text": "4578"
+      },
+      {
+        "id": "d",
+        "text": "2458"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The tiles that complete the hand are 2m 4m 5m 7m 8m. For example, adding the 2 of characters gives 234m 456m 567m 999m and the pair 33m.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-036",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "2233377889999m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2"
+      },
+      {
+        "id": "b",
+        "text": "26"
+      },
+      {
+        "id": "c",
+        "text": "6"
+      },
+      {
+        "id": "d",
+        "text": "269"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The tiles that complete the hand are 2m 6m. For example, adding the 2 of characters gives 222m 333m 789m 789m and the pair 99m. Not counted: the 9 of characters, because all four copies are already in the hand.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu",
+      "four-copy-trap"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-037",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "2346778888999m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "579"
+      },
+      {
+        "id": "b",
+        "text": "56789"
+      },
+      {
+        "id": "c",
+        "text": "5679"
+      },
+      {
+        "id": "d",
+        "text": "569"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 5m 6m 7m 9m. For example, adding the 5 of characters gives 234m 567m 789m 888m and the pair 99m. Not counted: the 8 of characters, because all four copies are already in the hand.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu",
+      "four-copy-trap"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-038",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "2345556789999m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1467"
+      },
+      {
+        "id": "b",
+        "text": "167"
+      },
+      {
+        "id": "c",
+        "text": "14679"
+      },
+      {
+        "id": "d",
+        "text": "147"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 1m 4m 6m 7m. For example, adding the 1 of characters gives 123m 456m 789m 999m and the pair 55m. Not counted: the 9 of characters, because all four copies are already in the hand.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu",
+      "four-copy-trap"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-039",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "4445666777999m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3567"
+      },
+      {
+        "id": "b",
+        "text": "4567"
+      },
+      {
+        "id": "c",
+        "text": "3467"
+      },
+      {
+        "id": "d",
+        "text": "34567"
+      }
+    ],
+    "correct": "d",
+    "explanation": "The tiles that complete the hand are 3m 4m 5m 6m 7m. For example, adding the 3 of characters gives 345m 666m 777m 999m and the pair 44m.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-040",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "1112345666789s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1234567"
+      },
+      {
+        "id": "b",
+        "text": "123567"
+      },
+      {
+        "id": "c",
+        "text": "134567"
+      },
+      {
+        "id": "d",
+        "text": "234567"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 1s 2s 3s 4s 5s 6s 7s. For example, adding the 1 of bamboo gives 123s 111s 456s 789s and the pair 66s.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-041",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "3333444578999s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "469"
+      },
+      {
+        "id": "b",
+        "text": "49"
+      },
+      {
+        "id": "c",
+        "text": "69"
+      },
+      {
+        "id": "d",
+        "text": "46"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 4s 6s 9s. For example, adding the 4 of bamboo gives 345s 333s 444s 789s and the pair 99s.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-042",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "4567788889999m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3467"
+      },
+      {
+        "id": "b",
+        "text": "467"
+      },
+      {
+        "id": "c",
+        "text": "346789"
+      },
+      {
+        "id": "d",
+        "text": "347"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 3m 4m 6m 7m. For example, adding the 3 of characters gives 345m 678m 789m 999m and the pair 88m. Not counted: the 8 of characters, 9 of characters, because all four copies are already in the hand.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu",
+      "four-copy-trap"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-043",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "1112233444456m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "123"
+      },
+      {
+        "id": "b",
+        "text": "1237"
+      },
+      {
+        "id": "c",
+        "text": "12347"
+      },
+      {
+        "id": "d",
+        "text": "137"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The tiles that complete the hand are 1m 2m 3m 7m. For example, adding the 1 of characters gives 123m 123m 456m 444m and the pair 11m. Not counted: the 4 of characters, because all four copies are already in the hand.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu",
+      "four-copy-trap"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-044",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "2345556777788p",
+    "choices": [
+      {
+        "id": "a",
+        "text": "569"
+      },
+      {
+        "id": "b",
+        "text": "5689"
+      },
+      {
+        "id": "c",
+        "text": "589"
+      },
+      {
+        "id": "d",
+        "text": "689"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The tiles that complete the hand are 5p 6p 8p 9p. For example, adding the 5 of circles gives 234p 567p 555p 777p and the pair 88p.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-045",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "2345566667999s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "124578"
+      },
+      {
+        "id": "b",
+        "text": "12457"
+      },
+      {
+        "id": "c",
+        "text": "14578"
+      },
+      {
+        "id": "d",
+        "text": "12578"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 1s 2s 4s 5s 7s 8s. For example, adding the 1 of bamboo gives 123s 456s 567s 999s and the pair 66s.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-046",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "3445556777999m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "256"
+      },
+      {
+        "id": "b",
+        "text": "2356"
+      },
+      {
+        "id": "c",
+        "text": "235"
+      },
+      {
+        "id": "d",
+        "text": "356"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The tiles that complete the hand are 2m 3m 5m 6m. For example, adding the 2 of characters gives 234m 456m 777m 999m and the pair 55m.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-047",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "4444555566789m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3679"
+      },
+      {
+        "id": "b",
+        "text": "367"
+      },
+      {
+        "id": "c",
+        "text": "679"
+      },
+      {
+        "id": "d",
+        "text": "345679"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 3m 6m 7m 9m. For example, adding the 3 of characters gives 345m 444m 555m 789m and the pair 66m. Not counted: the 4 of characters, 5 of characters, because all four copies are already in the hand.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu",
+      "four-copy-trap"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-048",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "2344445678999m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "12356789"
+      },
+      {
+        "id": "b",
+        "text": "123456789"
+      },
+      {
+        "id": "c",
+        "text": "2356789"
+      },
+      {
+        "id": "d",
+        "text": "1235679"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The tiles that complete the hand are 1m 2m 3m 5m 6m 7m 8m 9m. For example, adding the 1 of characters gives 123m 456m 444m 789m and the pair 99m. Not counted: the 4 of characters, because all four copies are already in the hand.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu",
+      "four-copy-trap"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-049",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "2245556667778p",
+    "choices": [
+      {
+        "id": "a",
+        "text": "36"
+      },
+      {
+        "id": "b",
+        "text": "69"
+      },
+      {
+        "id": "c",
+        "text": "369"
+      },
+      {
+        "id": "d",
+        "text": "39"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 3p 6p 9p. For example, adding the 3 of circles gives 345p 567p 567p 678p and the pair 22p.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "q-waits-050",
+    "topic": "train.t1.chinitsu",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go); a tile whose four copies are all in the hand is not a wait (docs/EXAM.md part 3)"
+    },
+    "needs_review": false,
+    "prompt": "Which answer lists all the waits? (ascending digits, tiles with all four copies in the hand excluded)",
+    "prompt_tiles": "1116667778999m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "789"
+      },
+      {
+        "id": "b",
+        "text": "678"
+      },
+      {
+        "id": "c",
+        "text": "6789"
+      },
+      {
+        "id": "d",
+        "text": "689"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The tiles that complete the hand are 6m 7m 8m 9m. For example, adding the 6 of characters gives 111m 678m 666m 999m and the pair 77m.",
+    "difficulty": "exam",
+    "tags": [
+      "waits-set",
+      "waits",
+      "format:digits",
+      "chinitsu"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "wait",
+      "chinitsu"
+    ]
+  }
+]

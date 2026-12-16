@@ -1,0 +1,66 @@
+{
+  "id": "learn-2-1-sequences-and-triplets",
+  "topic": "learn.2",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §3.2 Groups",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Sequences, triplets and pairs",
+  "order": 4,
+  "unlocks_after": "learn-1-3-terminals-and-simples",
+  "introduces_terms": [
+    "group",
+    "sequence",
+    "triplet",
+    "pair"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Tiles work together in **groups** (also known as sets). A group has three or four tiles. Two kinds are here; the kind with four tiles comes in lesson 2.4."
+    },
+    {
+      "type": "text",
+      "markdown": "A **sequence** is three tiles of the same suit with consecutive numbers, like `345p`. It never wraps around (`891m` is not a sequence), and honors can never form one."
+    },
+    {
+      "type": "tiles",
+      "hand": "345p",
+      "caption": "A sequence: 3-4-5 of circles."
+    },
+    {
+      "type": "tiles",
+      "hand": "891m123z",
+      "caption": "Neither is a sequence: 9 to 1 does not wrap around, and honors have no order."
+    },
+    {
+      "type": "text",
+      "markdown": "A **triplet** is three identical tiles, like `555s` or `777z`. Honors can make triplets, just not sequences."
+    },
+    {
+      "type": "tiles",
+      "hand": "555s777z",
+      "caption": "Two triplets: three 5 of bamboo and three Red dragons."
+    },
+    {
+      "type": "text",
+      "markdown": "A **pair** is two identical tiles, like `77z`. A pair is not a group, but it has a job of its own, as the next lesson shows."
+    },
+    {
+      "type": "tiles",
+      "hand": "345p555s77z",
+      "interactive": true,
+      "caption": "Tap each part: the sequence 345p, the triplet 555s and the pair 77z."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-2-1-sequence"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-2-1-name-it"
+    }
+  ]
+}

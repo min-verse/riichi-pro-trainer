@@ -1,0 +1,288 @@
+[
+  {
+    "id": "q-learn-2-1-sequence",
+    "topic": "learn.2",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: tile model (suit and number)"
+    },
+    "needs_review": false,
+    "prompt": "Which of these three-tile groups is a sequence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Group A",
+        "tiles": "891m"
+      },
+      {
+        "id": "b",
+        "text": "Group B",
+        "tiles": "123z"
+      },
+      {
+        "id": "c",
+        "text": "Group C",
+        "tiles": "345p"
+      },
+      {
+        "id": "d",
+        "text": "Group D",
+        "tiles": "555s"
+      }
+    ],
+    "correct": "c",
+    "explanation": "345p is three consecutive numbers of one suit. 891m would need to wrap from 9 to 1, honors never form sequences, and 555s is a triplet.",
+    "difficulty": "beginner",
+    "tags": [
+      "groups",
+      "sequence"
+    ],
+    "glossary_refs": [
+      "sequence"
+    ]
+  },
+  {
+    "id": "q-learn-2-1-name-it",
+    "topic": "learn.2",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: tile model (copies)"
+    },
+    "needs_review": false,
+    "prompt": "What are these three tiles?",
+    "prompt_tiles": "777z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A sequence"
+      },
+      {
+        "id": "b",
+        "text": "A triplet"
+      },
+      {
+        "id": "c",
+        "text": "A pair"
+      },
+      {
+        "id": "d",
+        "text": "None of these"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Three identical tiles make a triplet. Honors can make triplets even though they can never make sequences.",
+    "difficulty": "beginner",
+    "tags": [
+      "groups",
+      "triplet"
+    ],
+    "glossary_refs": [
+      "triplet"
+    ]
+  },
+  {
+    "id": "q-learn-2-2-complete",
+    "topic": "learn.2",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: IsComplete (decompose.go)"
+    },
+    "needs_review": false,
+    "prompt": "Is this hand complete?",
+    "prompt_tiles": "123m456p789s11122z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No"
+      }
+    ],
+    "correct": "a",
+    "explanation": "123m, 456p and 789s are sequences, 111z is a triplet and 22z is the pair: four groups and a pair.",
+    "difficulty": "beginner",
+    "tags": [
+      "complete-hand"
+    ],
+    "glossary_refs": [
+      "complete-hand"
+    ]
+  },
+  {
+    "id": "q-learn-2-2-near-miss",
+    "topic": "learn.2",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: IsComplete (decompose.go)"
+    },
+    "needs_review": false,
+    "prompt": "Is this hand complete?",
+    "prompt_tiles": "123m456p789s11123z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No"
+      }
+    ],
+    "correct": "b",
+    "explanation": "After 123m, 456p, 789s and 111z, the tiles 2z and 3z are left. They are not a pair, so the hand is not complete.",
+    "difficulty": "beginner",
+    "tags": [
+      "complete-hand"
+    ],
+    "glossary_refs": [
+      "complete-hand"
+    ]
+  },
+  {
+    "id": "q-learn-2-3-seven-pairs",
+    "topic": "learn.2",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: IsComplete (decompose.go)"
+    },
+    "needs_review": false,
+    "prompt": "Only one of these 14-tile hands is complete. Which one?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hand A",
+        "tiles": "1133m5599p1122s44z"
+      },
+      {
+        "id": "b",
+        "text": "Hand B",
+        "tiles": "1111m5599p1122s44z"
+      },
+      {
+        "id": "c",
+        "text": "Hand C",
+        "tiles": "1119m19p19s123456z"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Hand A is seven different pairs. Hand B has four 1m, which are not two different pairs. Hand C is close to thirteen orphans but has no 7z.",
+    "difficulty": "beginner",
+    "tags": [
+      "complete-hand",
+      "seven-pairs"
+    ],
+    "glossary_refs": [
+      "chiitoitsu"
+    ]
+  },
+  {
+    "id": "q-learn-2-3-thirteen-orphans",
+    "topic": "learn.2",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: IsComplete (decompose.go)"
+    },
+    "needs_review": false,
+    "prompt": "Which of these 14-tile hands is complete?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hand A",
+        "tiles": "119m19p19s1234567z"
+      },
+      {
+        "id": "b",
+        "text": "Hand B",
+        "tiles": "119m19p19s1234566z"
+      },
+      {
+        "id": "c",
+        "text": "Hand C",
+        "tiles": "123m456p789s12344z"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Hand A has all 13 terminals and honors plus an extra 1m. Hand B has an extra 6z instead of the 7z. Hand C is three sequences and loose honors.",
+    "difficulty": "beginner",
+    "tags": [
+      "complete-hand",
+      "thirteen-orphans"
+    ],
+    "glossary_refs": [
+      "kokushi"
+    ]
+  },
+  {
+    "id": "q-learn-2-4-open",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.3 Hands (open)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "Which of these players has an open hand?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Every group was made from tiles the player drew."
+      },
+      {
+        "id": "b",
+        "text": "One group was made by taking another player's discard."
+      },
+      {
+        "id": "c",
+        "text": "A concealed quad was announced and no other group was made by calling."
+      }
+    ],
+    "correct": "b",
+    "explanation": "Taking another player's discard makes a meld, and a hand with a meld is open. A concealed quad does not open the hand.",
+    "difficulty": "beginner",
+    "tags": [
+      "open-hand",
+      "closed-hand"
+    ],
+    "glossary_refs": [
+      "open-hand"
+    ]
+  },
+  {
+    "id": "q-learn-2-4-concealed-quad",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.7.3 Concealed quad",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "A player announces a concealed quad and has made no other group by calling. Is the hand open or closed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Closed"
+      },
+      {
+        "id": "b",
+        "text": "Open"
+      },
+      {
+        "id": "c",
+        "text": "It depends on the other tiles"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Even though a concealed quad is announced and visible, it is still concealed, so the hand stays closed.",
+    "difficulty": "beginner",
+    "tags": [
+      "closed-hand",
+      "quad"
+    ],
+    "glossary_refs": [
+      "closed-hand",
+      "quad"
+    ]
+  }
+]

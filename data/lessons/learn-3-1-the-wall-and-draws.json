@@ -1,0 +1,55 @@
+{
+  "id": "learn-3-1-the-wall-and-draws",
+  "topic": "learn.3",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §3.4 Gameplay (wall, live wall), §7.4, §8, §9 End of a hand",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "The wall and your turn",
+  "order": 8,
+  "unlocks_after": "learn-2-4-melds-and-quads",
+  "introduces_terms": [
+    "wall",
+    "live-wall",
+    "exhaustive-draw"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "At the start of every hand the 136 tiles are shuffled face down and built into a square: the **wall**. Players draw from it one tile at a time, in turn."
+    },
+    {
+      "type": "text",
+      "markdown": "The part of the wall that is drawn from is the **live wall**. The last 14 tiles are set apart; that is the dead wall, covered in the next lesson."
+    },
+    {
+      "type": "text",
+      "markdown": "Every turn has the same shape: draw one tile, then discard one tile. So you hold 13 tiles between turns and 14 during your turn (not counting the extra tile of any quad). The player who goes first starts with 14 tiles and simply discards."
+    },
+    {
+      "type": "tiles",
+      "hand": "123m456p789s1122z",
+      "caption": "13 tiles between turns."
+    },
+    {
+      "type": "tiles",
+      "hand": "123m456p789s1122z5p",
+      "interactive": true,
+      "caption": "You drew the 5 of circles: 14 tiles. Now one tile has to go. Tap the tile you would discard."
+    },
+    {
+      "type": "text",
+      "markdown": "The wall does not last forever. When the live wall has no tiles left and nobody wins on the last discard, the hand ends in an **exhaustive draw**: nobody wins that hand."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-3-1-hand-size"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-3-1-exhaustive-draw"
+    }
+  ]
+}

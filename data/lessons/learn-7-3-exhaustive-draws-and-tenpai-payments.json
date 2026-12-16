@@ -1,0 +1,51 @@
+{
+  "id": "learn-7-3-exhaustive-draws-and-tenpai-payments",
+  "topic": "learn.7",
+  "source": {
+    "kind": "rules-doc",
+    "citation": "docs/RULES.md §10 Exhaustive draw and tenpai payments (WRC Rules 2025 §9.2)",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Exhaustive draws and tenpai payments",
+  "order": 29,
+  "unlocks_after": "learn-7-2-renchan-and-honba",
+  "introduces_terms": [
+    "tenpai-payment",
+    "abortive-draw"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "When the live wall runs out and nobody wins, players declare in turn order (East, South, West, North) whether they are tenpai or noten. Tenpai players show their hands. Noten players keep theirs hidden. A tenpai player may declare noten instead, unless they are in riichi."
+    },
+    {
+      "type": "tiles",
+      "hand": "23m456p789s55z",
+      "melds": [
+        {
+          "type": "chi",
+          "tiles": "123p",
+          "called_from": "left"
+        }
+      ],
+      "caption": "A tenpai hand shown at the draw. It has no yaku, but yakuless tenpai still counts."
+    },
+    {
+      "type": "text",
+      "markdown": "The noten players pay 3,000 points in total to the tenpai players: **tenpai payments**. With 1 noten player, that player pays 3,000 and each of the three tenpai players receives 1,000. With 2 noten, each pays 1,500 and each of the two tenpai receives 1,500. With 3 noten, each pays 1,000 and the one tenpai player receives 3,000. With 0 or 4 noten nobody pays."
+    },
+    {
+      "type": "text",
+      "markdown": "Honba do not change these payments. Riichi sticks stay on the table. WRC has no abortive draws: some rulesets end a hand early in certain situations, but here a hand ends only with a win or an exhaustive draw."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-7-3-two-noten"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-7-3-one-tenpai"
+    }
+  ]
+}

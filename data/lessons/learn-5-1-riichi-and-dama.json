@@ -1,0 +1,57 @@
+{
+  "id": "learn-5-1-riichi-and-dama",
+  "topic": "learn.5",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §8.9 Declaring riichi; docs/RULES.md §7. \"Dama\" is a common community term; WRC Rules 2025 does not use it: needs_review.",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": true,
+  "title": "Riichi and dama",
+  "order": 15,
+  "unlocks_after": "learn-4-4-finding-the-dora",
+  "introduces_terms": [
+    "tenpai",
+    "riichi",
+    "dama",
+    "riichi-deposit"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "A hand is **tenpai** when it is one tile away from complete: with 13 tiles, any one right tile would finish it. Everything in module 5 starts from a tenpai hand."
+    },
+    {
+      "type": "tiles",
+      "hand": "123m456p789s1122z",
+      "interactive": true,
+      "caption": "Tenpai: three sequences and two pairs. A 1z (East wind) or a 2z (South wind) would complete it."
+    },
+    {
+      "type": "text",
+      "markdown": "With a **closed** tenpai hand you may declare **riichi** on your turn. Say \"riichi\", discard a tile sideways, and put a 1,000-point stick on the table as a **deposit**. Riichi is a yaku worth 1 han."
+    },
+    {
+      "type": "text",
+      "markdown": "The price: after riichi you can no longer change your hand. You may only discard the tile you draw, declare a win, or make a concealed quad under strict conditions."
+    },
+    {
+      "type": "tiles",
+      "hand": "123m456p789s1122z",
+      "discards": "9s1m2p3z7s",
+      "caption": "The riichi discard, the last tile of the discards, goes sideways. Your 13 tiles stay as they are."
+    },
+    {
+      "type": "text",
+      "markdown": "A tenpai hand that does not declare riichi is called **dama** (silent). Dama keeps your hand flexible and hides that you are close to winning, but a dama hand needs some other yaku to win. Only closed hands can declare riichi."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-5-1-who-may-riichi"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-5-1-after-riichi"
+    }
+  ]
+}

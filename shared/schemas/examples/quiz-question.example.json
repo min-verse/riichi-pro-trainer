@@ -1,0 +1,18 @@
+{
+  "id": "tiles-copies-per-tile",
+  "topic": "learn.1",
+  "source": { "kind": "unverified", "citation": "Example only; not checked against docs/RULES.md (R1 not done)." },
+  "needs_review": true,
+  "prompt": "How many copies of each distinct tile are in a standard riichi set?",
+  "choices": [
+    { "id": "a", "text": "2" },
+    { "id": "b", "text": "3" },
+    { "id": "c", "text": "4" },
+    { "id": "d", "text": "5" }
+  ],
+  "correct": "c",
+  "explanation": "A standard set has four copies of every distinct tile, which is why you can count how many of a tile are still unseen.",
+  "difficulty": "beginner",
+  "tags": ["tiles"],
+  "glossary_refs": []
+}

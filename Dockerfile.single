@@ -1,0 +1,45 @@
+# ONE image, ONE service: the Next.js web app and the Go API together.
+# Build context is this folder:  docker build -f Dockerfile.single -t riichi-single .
+# See docs/SINGLE-SERVICE.md for when to use it (and docs/DECISIONS.md for why
+# the default is still two services).
+
+# --- Go API: same build as api/Dockerfile ---
+FROM golang:1.27-alpine AS api
+WORKDIR /src/api
+COPY api/go.mod ./
+RUN go mod download
+COPY api/ ./
+RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/server ./cmd/server
+
+# --- Next.js: same build as web/Dockerfile, but /api/* is forwarded to the Go
+# process in the same container (loopback), so API_URL is 127.0.0.1:8080. ---
+FROM node:24-alpine AS web
+WORKDIR /app
+COPY web/package.json web/package-lock.json ./
+RUN npm ci
+COPY web/ ./
+ARG API_URL=http://127.0.0.1:8080
+ENV API_URL=$API_URL
+RUN npm run build
+
+# --- Final image: Node runtime + the Go binary + content ---
+FROM node:24-alpine
+WORKDIR /app
+ENV NODE_ENV=production HOSTNAME=0.0.0.0 DATA_DIR=/data API_URL=http://127.0.0.1:8080
+COPY --from=web /app/.next/standalone ./
+COPY --from=web /app/.next/static ./.next/static
+COPY --from=web /app/public ./public
+COPY --from=api /out/server /usr/local/bin/api-server
+COPY data /data
+# Start script: the Go API listens on loopback port 8080 only (not reachable from
+# outside); Node listens on $PORT (the host's public port, default 3000) and is
+# the only thing the internet sees. The loop restarts the API if it ever exits.
+# Node is exec'd last so it is the container's main process: if it stops, the
+# container stops and the host restarts it.
+RUN printf '%s\n' \
+  '#!/bin/sh' \
+  '(while true; do PORT=8080 /usr/local/bin/api-server; echo "api exited, restarting" >&2; sleep 1; done) &' \
+  'PORT="${PORT:-3000}" exec node server.js' > /start.sh && chmod +x /start.sh
+USER node
+EXPOSE 3000
+CMD ["/start.sh"]

@@ -1,0 +1,49 @@
+{
+  "id": "learn-5-3-ron-and-tsumo",
+  "topic": "learn.5",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §8.10 Winning by self-draw, §8.11 Winning by calling a tile; docs/RULES.md §9",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Winning: ron and tsumo",
+  "order": 17,
+  "unlocks_after": "learn-5-2-calling-tiles",
+  "introduces_terms": [
+    "ron",
+    "tsumo",
+    "winning-tile"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "You win when your hand is complete and has a yaku. There are two ways. **Tsumo**: you draw the tile that completes the hand. **Ron**: another player discards it. The tile that completes the hand is the **winning tile**."
+    },
+    {
+      "type": "tiles",
+      "hand": "123m456p789s11122z",
+      "highlight": "2z",
+      "caption": "Tsumo: you hold the first 13 tiles and draw 2z, the winning tile (highlighted)."
+    },
+    {
+      "type": "tiles",
+      "hand": "123m456p789s1122z",
+      "discards": "9m4s2z",
+      "highlight": "2z",
+      "caption": "Ron: the same hand, but the 2z is discarded by an opponent. You say \"ron\" and the tile stays in their discards."
+    },
+    {
+      "type": "text",
+      "markdown": "Both hands win here because they are closed and riichi was declared, which gives a yaku. Without a yaku you cannot declare either one."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-5-3-which-ron"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-5-3-name"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "learn-6-2-multi-sided-waits",
+  "topic": "learn.6",
+  "source": {
+    "kind": "original",
+    "citation": "Wait shapes explained from tile structure; every wait is computed by api/engine Waits. The names (ryanmen etc.) are standard community terms that WRC Rules 2025 does not define: needs_review"
+  },
+  "needs_review": true,
+  "title": "Waiting on three or more tiles",
+  "order": 21,
+  "unlocks_after": "learn-6-1-basic-waits",
+  "introduces_terms": [
+    "sanmenchan",
+    "multi-sided-wait"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "A group of tiles can hide more than one wait shape at once, so always check every tile. Four tiles in a row, 3m 4m 5m 6m, can finish with a 3m (as 3m + 456m) or a 6m (as 345m + 6m)."
+    },
+    {
+      "type": "tiles",
+      "hand": "3456m123456p789s",
+      "highlight": "3456m",
+      "interactive": true,
+      "caption": "3456m waits on 3m and 6m."
+    },
+    {
+      "type": "text",
+      "markdown": "Seven tiles in a row, 2m to 8m, wait on three tiles: 2m, 5m and 8m. A wait on three different tiles is a **sanmenchan** (three-sided wait)."
+    },
+    {
+      "type": "tiles",
+      "hand": "2345678m123p789s",
+      "highlight": "2345678m",
+      "interactive": true,
+      "caption": "2345678m waits on 2m, 5m and 8m."
+    },
+    {
+      "type": "text",
+      "markdown": "Waits can also hide behind a triplet. With 4m 4m 4m 5m you can finish with a 3m (345m + 44m), a 5m (444m + 55m) or a 6m (456m + 44m)."
+    },
+    {
+      "type": "tiles",
+      "hand": "4445m123456p789s",
+      "highlight": "4445m",
+      "interactive": true,
+      "caption": "4445m waits on 3m, 5m and 6m."
+    },
+    {
+      "type": "text",
+      "markdown": "The reliable method: for each possible tile, imagine adding it and check whether the 14 tiles form a complete hand. (A tile of which you hold all four cannot be a wait.)"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-2-count"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-2-not-a-wait"
+    }
+  ]
+}

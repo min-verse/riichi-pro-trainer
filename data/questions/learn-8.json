@@ -1,0 +1,308 @@
+[
+  {
+    "id": "q-learn-8-1-placements",
+    "topic": "learn.8",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §14 Scoring system, §15 Tie-breaks (WRC Rules 2025 §10.3)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "The final scores are 35,000, 35,000, 30,000 and 20,000. What are the placements?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1st, 1st, 3rd, 4th"
+      },
+      {
+        "id": "b",
+        "text": "1st, 2nd, 3rd, 4th"
+      },
+      {
+        "id": "c",
+        "text": "1st, 1st, 2nd, 3rd"
+      },
+      {
+        "id": "d",
+        "text": "1st, 2nd, 2nd, 4th"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The two players on 35,000 are tied for 1st. The player on 30,000 is third and the player on 20,000 is fourth.",
+    "difficulty": "beginner",
+    "tags": [
+      "placement"
+    ],
+    "glossary_refs": [
+      "placement"
+    ]
+  },
+  {
+    "id": "q-learn-8-1-total",
+    "topic": "learn.8",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §7 Riichi and riichi sticks, §14 Scoring system (WRC Rules 2025 §10.3)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "During a hanchan, what do the four players' scores plus the riichi sticks on the table add up to?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "100,000"
+      },
+      {
+        "id": "b",
+        "text": "120,000"
+      },
+      {
+        "id": "c",
+        "text": "130,000"
+      },
+      {
+        "id": "d",
+        "text": "It changes every hand"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Four players start with 30,000 each, and points only move between players or onto the table as deposits: 120,000 in total.",
+    "difficulty": "beginner",
+    "tags": [
+      "starting-points"
+    ],
+    "glossary_refs": [
+      "starting-points"
+    ]
+  },
+  {
+    "id": "q-learn-8-2-first",
+    "topic": "learn.8",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §14 Scoring system (WRC Rules 2025 §10.3)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "The final scores are 41,200, 33,000, 28,300 and 17,500. What is the hanchan score of the player in 1st?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+11.2P"
+      },
+      {
+        "id": "b",
+        "text": "+15P"
+      },
+      {
+        "id": "c",
+        "text": "+26.2P"
+      },
+      {
+        "id": "d",
+        "text": "+41.2P"
+      }
+    ],
+    "correct": "c",
+    "explanation": "(41,200 − 30,000) ÷ 1,000 = 11.2, plus the 1st place uma of 15: +26.2P.",
+    "difficulty": "beginner",
+    "tags": [
+      "uma"
+    ],
+    "glossary_refs": [
+      "hanchan-score",
+      "uma"
+    ]
+  },
+  {
+    "id": "q-learn-8-2-fourth",
+    "topic": "learn.8",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §14 Scoring system (WRC Rules 2025 §10.3)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "With the same final scores (41,200, 33,000, 28,300 and 17,500), what is the hanchan score of the player in 4th?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "-12.5P"
+      },
+      {
+        "id": "b",
+        "text": "-15P"
+      },
+      {
+        "id": "c",
+        "text": "-27.5P"
+      },
+      {
+        "id": "d",
+        "text": "-30P"
+      }
+    ],
+    "correct": "c",
+    "explanation": "(17,500 − 30,000) ÷ 1,000 = −12.5, plus the 4th place uma of −15: −27.5P.",
+    "difficulty": "beginner",
+    "tags": [
+      "uma"
+    ],
+    "glossary_refs": [
+      "hanchan-score",
+      "uma"
+    ]
+  },
+  {
+    "id": "q-learn-8-2-tie",
+    "topic": "learn.8",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §15 Tie-breaks (WRC Rules 2025 §10.3)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "Two players are tied for 1st. How much uma does each of them get?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+5P"
+      },
+      {
+        "id": "b",
+        "text": "+10P"
+      },
+      {
+        "id": "c",
+        "text": "+15P"
+      },
+      {
+        "id": "d",
+        "text": "+20P"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Tied players split the uma of the ranks they share: (+15P + 5P) ÷ 2 = +10P each.",
+    "difficulty": "beginner",
+    "tags": [
+      "uma",
+      "tie"
+    ],
+    "glossary_refs": [
+      "uma"
+    ]
+  },
+  {
+    "id": "q-learn-8-3-direct-hit",
+    "topic": "learn.8",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Solve (solver.go); docs/RULES.md §23"
+    },
+    "needs_review": true,
+    "prompt": "South 4, no honba and no riichi sticks. Scores: player 1 33,000, you (player 2) 30,000, player 3 27,000, player 4 (the dealer) 30,000. You win by ron from player 1. What is the smallest payment that gives you sole 1st?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1,500"
+      },
+      {
+        "id": "b",
+        "text": "1,600"
+      },
+      {
+        "id": "c",
+        "text": "2,000"
+      },
+      {
+        "id": "d",
+        "text": "3,000"
+      }
+    ],
+    "correct": "b",
+    "explanation": "You gain X and player 1 loses X: you need 30,000 + X > 33,000 − X, so X > 1,500. A payment of 1,500 only ties at 31,500, so 1,600.",
+    "difficulty": "intermediate",
+    "tags": [
+      "comeback"
+    ],
+    "glossary_refs": [
+      "direct-hit",
+      "comeback"
+    ]
+  },
+  {
+    "id": "q-learn-8-3-other-ron",
+    "topic": "learn.8",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Solve (solver.go); docs/RULES.md §23"
+    },
+    "needs_review": true,
+    "prompt": "The same South 4 scores (player 1 33,000, you 30,000, player 3 27,000, player 4 30,000). You win by ron from player 3. What is the smallest payment that gives you sole 1st?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1,600"
+      },
+      {
+        "id": "b",
+        "text": "2,000"
+      },
+      {
+        "id": "c",
+        "text": "3,200"
+      },
+      {
+        "id": "d",
+        "text": "4,000"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Player 1 keeps 33,000, so you need 30,000 + X > 33,000: X > 3,000. The smallest hand payment above that is 3,200.",
+    "difficulty": "intermediate",
+    "tags": [
+      "comeback"
+    ],
+    "glossary_refs": [
+      "direct-hit",
+      "comeback"
+    ]
+  },
+  {
+    "id": "q-learn-8-3-uma-gap",
+    "topic": "learn.8",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: WRC2025Match uma (gamestate.go); docs/RULES.md §14"
+    },
+    "needs_review": false,
+    "prompt": "In WRC scoring, by how many P does the uma for 1st place differ from the uma for 2nd place?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "5P"
+      },
+      {
+        "id": "b",
+        "text": "10P"
+      },
+      {
+        "id": "c",
+        "text": "15P"
+      },
+      {
+        "id": "d",
+        "text": "20P"
+      }
+    ],
+    "correct": "b",
+    "explanation": "+15P for 1st and +5P for 2nd: 10P apart.",
+    "difficulty": "beginner",
+    "tags": [
+      "uma"
+    ],
+    "glossary_refs": [
+      "uma"
+    ]
+  }
+]

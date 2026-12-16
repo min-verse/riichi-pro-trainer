@@ -1,0 +1,111 @@
+{
+  "id": "learn-6-4-the-common-yaku",
+  "topic": "learn.6",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §11.5 Yaku; docs/RULES.md §2",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "The common yaku",
+  "order": 23,
+  "unlocks_after": "learn-6-3-the-no-yaku-wait",
+  "introduces_terms": [
+    "seat-wind",
+    "round-wind",
+    "menzen-tsumo",
+    "pinfu",
+    "iipeikou",
+    "ittsu",
+    "sanshoku-doujun",
+    "toitoi",
+    "honitsu",
+    "chinitsu"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Here are the yaku you will meet in most games. The han value often drops by 1 when the hand is open, and some yaku need a closed hand. All of these are counted by the engine, not by hand."
+    },
+    {
+      "type": "text",
+      "markdown": "**Value honors** (yakuhai) also include your **seat wind** (the wind of the seat you sit in) and the **round wind** (the wind of the round). A triplet of either is 1 han. Module 7 explains how both are decided."
+    },
+    {
+      "type": "text",
+      "markdown": "**Menzen tsumo**: win by tsumo with a closed hand, 1 han. **Pinfu**: a closed hand of four sequences, a pair that is not a value honor, won on a two-sided wait, 1 han."
+    },
+    {
+      "type": "tiles",
+      "hand": "123m456m789p234s55p",
+      "highlight": "234s",
+      "caption": "Pinfu: four sequences, a plain pair, and a two-sided wait on 4s (from 23s)."
+    },
+    {
+      "type": "text",
+      "markdown": "**Iipeikou** (twin sequences): two identical sequences in the same suit, closed only, 1 han."
+    },
+    {
+      "type": "tiles",
+      "hand": "112233m456p789s55p",
+      "highlight": "112233m",
+      "caption": "Iipeikou: 112233m is the sequence 123m twice, 1 han."
+    },
+    {
+      "type": "text",
+      "markdown": "**Ittsu** (full straight): 123, 456 and 789 in one suit. **Sanshoku doujun** (mixed sequences): the same sequence in all three suits. Both are 2 han closed and 1 han open."
+    },
+    {
+      "type": "tiles",
+      "hand": "123456789m234p55s",
+      "highlight": "123456789m",
+      "caption": "Ittsu: 123456789m, 2 han closed, 1 han open."
+    },
+    {
+      "type": "tiles",
+      "hand": "123m123p123s456p99s",
+      "highlight": "123m123p123s",
+      "caption": "Sanshoku doujun: 123m, 123p and 123s, 2 han closed, 1 han open."
+    },
+    {
+      "type": "text",
+      "markdown": "**Toitoi**: four triplets and a pair, 2 han. **Honitsu** (half flush): tiles of one suit plus honors, 3 han closed and 2 open. **Chinitsu** (full flush): tiles of one suit only, 6 han closed and 5 open."
+    },
+    {
+      "type": "tiles",
+      "hand": "222p333s55p",
+      "melds": [
+        {
+          "type": "pon",
+          "tiles": "111m",
+          "called_from": "left"
+        },
+        {
+          "type": "pon",
+          "tiles": "444z",
+          "called_from": "across"
+        }
+      ],
+      "caption": "Toitoi: a hand of triplets, 2 han (open here)."
+    },
+    {
+      "type": "tiles",
+      "hand": "234m567m789m333z44z",
+      "highlight": "333z44z",
+      "caption": "Honitsu: one suit plus honors. 3 han closed, 2 open."
+    },
+    {
+      "type": "tiles",
+      "hand": "234m345m567m789m66m",
+      "caption": "Chinitsu: one suit only. 6 han closed, 5 open."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-4-which-yaku"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-4-open-han"
+    }
+  ]
+}

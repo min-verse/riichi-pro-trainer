@@ -1,0 +1,49 @@
+{
+  "id": "learn-3-2-dead-wall-and-dora-indicators",
+  "topic": "learn.3",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §3.4 Gameplay (dead wall), §7.5, §8.13",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "The dead wall and dora indicators",
+  "order": 9,
+  "unlocks_after": "learn-3-1-the-wall-and-draws",
+  "introduces_terms": [
+    "dead-wall",
+    "replacement-tile",
+    "dora-indicator"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Not every tile in the wall can be drawn. The last 14 tiles are the **dead wall**, and nobody draws from it during normal play. Its tiles do just two jobs: they are dora indicators, and they are replacement tiles for quads."
+    },
+    {
+      "type": "text",
+      "markdown": "A **replacement tile** is the extra tile taken from the dead wall when a player makes a quad (lesson 2.4)."
+    },
+    {
+      "type": "text",
+      "markdown": "At the start of every hand, one tile of the dead wall is turned face up: the **dora indicator**. It points to a bonus tile called the dora. Lesson 4.3 explains why dora matter and lesson 4.4 shows how to read an indicator."
+    },
+    {
+      "type": "tiles",
+      "hand": "5p",
+      "caption": "A dora indicator: the face-up tile on the dead wall. Here it is the 5 of circles."
+    },
+    {
+      "type": "text",
+      "markdown": "Each quad turns up one more indicator, called a kan dora indicator (lesson 4.4). That is why every quad is announced."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-3-2-dead-wall-size"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-3-2-dead-wall-use"
+    }
+  ]
+}

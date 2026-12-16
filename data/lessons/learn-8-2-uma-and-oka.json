@@ -1,0 +1,49 @@
+{
+  "id": "learn-8-2-uma-and-oka",
+  "topic": "learn.8",
+  "source": {
+    "kind": "rules-doc",
+    "citation": "docs/RULES.md §14 Scoring system: starting points, return, oka, uma (WRC Rules 2025 §3.5, §10.3). The definition of oka is the engine's (MatchSettings.OkaP); RULES.md only gives its value, 0: needs_review",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": true,
+  "title": "Uma and oka",
+  "order": 32,
+  "unlocks_after": "learn-8-1-points-and-placement",
+  "introduces_terms": [
+    "return-points",
+    "uma",
+    "oka",
+    "hanchan-score"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "After a hanchan, placement matters as well as points. The **return points** are the score you must beat to gain points; in WRC they are 30,000, the same as the starting points. **Uma** is a bonus or penalty by placement, in units of P, where 1P is 1,000 points."
+    },
+    {
+      "type": "text",
+      "markdown": "WRC uma: 1st **+15P**, 2nd **+5P**, 3rd **−5P**, 4th **−15P**. **Oka** is an extra bonus for 1st place that appears when the return points are higher than the starting points. WRC uses equal values, so the oka is 0."
+    },
+    {
+      "type": "text",
+      "markdown": "The **hanchan score** is (final score − 30,000) ÷ 1,000 + uma, without rounding. Example: 41,200 in 1st is (41,200 − 30,000) ÷ 1,000 + 15 = **+26.2P**."
+    },
+    {
+      "type": "text",
+      "markdown": "If players tie, they split the uma of the ranks they share. Two players tied for 1st each get (15 + 5) ÷ 2 = +10P. The 3rd and 4th players still get −5P and −15P."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-8-2-first"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-8-2-fourth"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-8-2-tie"
+    }
+  ]
+}

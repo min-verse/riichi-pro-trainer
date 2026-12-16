@@ -1,0 +1,57 @@
+{
+  "id": "learn-7-4-seat-selection-and-game-length",
+  "topic": "learn.7",
+  "source": {
+    "kind": "rules-doc",
+    "citation": "docs/RULES.md §12 Seat selection, §13 Game length and end of game (WRC Rules 2025 §6.2, §10)",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Seat selection and how a game ends",
+  "order": 30,
+  "unlocks_after": "learn-7-3-exhaustive-draws-and-tenpai-payments",
+  "introduces_terms": [
+    "temporary-east",
+    "agari-yame"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Players do not just pick seats: the organizer announces one method for the whole event. In the **traditional draw**, one of each wind tile plus an odd and an even number tile (usually the 1 and 2 of circles) are shuffled face down in a row of six."
+    },
+    {
+      "type": "tiles",
+      "hand": "1234z12p",
+      "interactive": true,
+      "caption": "The six tiles of the traditional draw: four winds, an odd tile (1p) and an even tile (2p)."
+    },
+    {
+      "type": "text",
+      "markdown": "A player rolls two dice and counts off to find the **temporary East** seat. The tiles are turned up, and the two number tiles go to the ends of the row. If the roll was even, winds are dealt from the even end; if odd, from the odd end. Players then move to the seats their winds give, and temporary East rolls again to find the first East player."
+    },
+    {
+      "type": "text",
+      "markdown": "In the **direct draw**, the four wind tiles are shuffled face down in a row and each player picks one. The shuffler picks last."
+    },
+    {
+      "type": "text",
+      "markdown": "The game ends when the South round ends. WRC has no **agari yame**: the dealer cannot stop the game by winning the last hand while leading, and play continues. Nobody goes bankrupt: play continues with negative scores."
+    },
+    {
+      "type": "text",
+      "markdown": "A tournament may use a time limit. When the gong sounds, finish the current hand and play one more. If a hand has just ended at that moment, play two more. Hands after the gong are played only if the South round is not over."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-7-4-dice"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-7-4-agari-yame"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-7-4-gong"
+    }
+  ]
+}

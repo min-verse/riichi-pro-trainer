@@ -1,0 +1,49 @@
+{
+  "id": "learn-2-2-complete-hand",
+  "topic": "learn.2",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §3.3 Hands (valid hand); docs/RULES.md §2",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "The complete hand",
+  "order": 5,
+  "unlocks_after": "learn-2-1-sequences-and-triplets",
+  "introduces_terms": [
+    "complete-hand"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "A hand is a **complete hand** when its 14 tiles divide into four groups and one pair. (The official rules name this shape a \"valid hand\".)"
+    },
+    {
+      "type": "tiles",
+      "hand": "123m456p789s11122z",
+      "interactive": true,
+      "caption": "Four groups, 123m, 456p, 789s and 111z, plus the pair 22z: complete."
+    },
+    {
+      "type": "text",
+      "markdown": "Change one tile and the shape can fall apart."
+    },
+    {
+      "type": "tiles",
+      "hand": "123m456p789s11123z",
+      "caption": "Swap one 2z for a 3z. 111z is still a triplet, but 2z and 3z are two loose tiles: not complete."
+    },
+    {
+      "type": "text",
+      "markdown": "Being complete is necessary but not the whole story. Module 4 explains the rest."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-2-2-complete"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-2-2-near-miss"
+    }
+  ]
+}

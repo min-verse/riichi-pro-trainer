@@ -1,0 +1,55 @@
+{
+  "id": "learn-6-3-the-no-yaku-wait",
+  "topic": "learn.6",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §2 Abstract (yakuless tenpai), §9.2 Exhaustive draw; docs/RULES.md §1, §10. The four-copies case is not settled by WRC (RULES.md §10, §20): needs_review.",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": true,
+  "title": "Tenpai without a yaku",
+  "order": 22,
+  "unlocks_after": "learn-6-2-multi-sided-waits",
+  "introduces_terms": [
+    "noten",
+    "yakuless-tenpai"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Tenpai is only about the shape of the tiles. A hand can be tenpai and still be unable to win, because winning needs a yaku (lesson 4.1)."
+    },
+    {
+      "type": "tiles",
+      "hand": "23m456p789s55z",
+      "melds": [
+        {
+          "type": "chi",
+          "tiles": "123p",
+          "called_from": "left"
+        }
+      ],
+      "caption": "An open hand: 123p was called. It waits on 1m and 4m, but it has no yaku at all."
+    },
+    {
+      "type": "text",
+      "markdown": "If someone discards the 1m, this hand cannot call ron: it has no yaku. It can only win after it gets a yaku, for example by drawing into a triplet of dragons."
+    },
+    {
+      "type": "text",
+      "markdown": "Even so, the hand counts as tenpai when a hand ends in an exhaustive draw. A hand that is not tenpai is **noten**. This kind of tenpai is called yakuless tenpai."
+    },
+    {
+      "type": "text",
+      "markdown": "One open point: a hand whose only winning tile is one you hold all four of cannot win. The rules do not say whether it counts as tenpai at an exhaustive draw. This app treats it as noten for now."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-3-tenpai"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-6-3-can-ron"
+    }
+  ]
+}

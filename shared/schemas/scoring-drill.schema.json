@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://riichi-pro-trainer.local/schemas/scoring-drill.schema.json",
+  "title": "Scoring drill",
+  "description": "A complete winning hand to score (Track 2, T2/T3). The learner finds yaku, han, fu and exact payments. `answer` is optional and, if present, MUST be engine-generated (see computed_by); never hand-write it.",
+  "type": "object",
+  "required": ["id", "topic", "source", "needs_review", "difficulty", "ruleset", "hand", "context"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "topic": { "$ref": "common.schema.json#/$defs/topic" },
+    "source": { "$ref": "common.schema.json#/$defs/source" },
+    "needs_review": { "$ref": "common.schema.json#/$defs/needs_review" },
+    "difficulty": { "$ref": "common.schema.json#/$defs/difficulty" },
+    "ruleset": { "type": "string", "description": "Id of the ruleset configuration the answer follows (options are configuration, not hard-coded)." },
+    "hand": {
+      "type": "object",
+      "required": ["closed", "winning_tile"],
+      "additionalProperties": false,
+      "properties": {
+        "closed": { "$ref": "common.schema.json#/$defs/tiles", "description": "Concealed tiles, including the winning tile." },
+        "melds": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/meld" } },
+        "winning_tile": { "$ref": "common.schema.json#/$defs/tile" }
+      }
+    },
+    "context": {
+      "type": "object",
+      "required": ["round_wind", "seat_wind", "win_type"],
+      "additionalProperties": false,
+      "properties": {
+        "round_wind": { "$ref": "common.schema.json#/$defs/wind" },
+        "seat_wind": { "$ref": "common.schema.json#/$defs/wind" },
+        "win_type": { "enum": ["ron", "tsumo"] },
+        "riichi": { "type": "boolean", "default": false },
+        "double_riichi": { "type": "boolean", "default": false },
+        "ippatsu": { "type": "boolean", "default": false },
+        "dora_indicators": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/tile" } },
+        "ura_indicators": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/tile" } },
+        "special": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["haitei", "houtei", "rinshan", "chankan", "tenhou", "chiihou", "renhou"] },
+          "description": "Situational yaku conditions."
+        },
+        "honba": { "type": "integer", "minimum": 0, "default": 0 },
+        "riichi_sticks": { "type": "integer", "minimum": 0, "default": 0 }
+      }
+    },
+    "answer": {
+      "type": "object",
+      "required": ["computed_by", "yaku", "han", "fu", "payments"],
+      "additionalProperties": false,
+      "properties": {
+        "computed_by": { "$ref": "common.schema.json#/$defs/computed_by" },
+        "yaku": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "han"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string" },
+              "han": { "type": "integer", "minimum": 1 }
+            }
+          }
+        },
+        "dora_han": { "type": "integer", "minimum": 0 },
+        "han": { "type": "integer", "minimum": 1 },
+        "fu": { "type": "integer", "minimum": 20 },
+        "limit": { "type": ["string", "null"], "description": "Limit-hand name if reached, else null." },
+        "payments": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Use `ron` for ron; use the tsumo_* fields for tsumo. `total` is what the winner receives, excluding riichi sticks.",
+          "properties": {
+            "ron": { "type": "integer", "minimum": 0 },
+            "tsumo_from_dealer": { "type": "integer", "minimum": 0 },
+            "tsumo_from_non_dealer": { "type": "integer", "minimum": 0 },
+            "total": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    }
+  }
+}

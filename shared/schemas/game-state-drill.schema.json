@@ -1,0 +1,289 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://riichi-pro-trainer.local/schemas/game-state-drill.schema.json",
+  "title": "Game-state drill",
+  "description": "A match situation (Track 2, T5): given scores, round, dealer, honba, riichi sticks and uma/oka settings, find the minimum hand to reach a goal. `answer` is optional and, if present, MUST come from the solver (see computed_by); never hard-code it.",
+  "type": "object",
+  "required": [
+    "id",
+    "topic",
+    "source",
+    "needs_review",
+    "difficulty",
+    "ruleset",
+    "settings",
+    "state",
+    "hero",
+    "goal"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "topic": {
+      "$ref": "common.schema.json#/$defs/topic"
+    },
+    "source": {
+      "$ref": "common.schema.json#/$defs/source"
+    },
+    "needs_review": {
+      "$ref": "common.schema.json#/$defs/needs_review"
+    },
+    "difficulty": {
+      "$ref": "common.schema.json#/$defs/difficulty"
+    },
+    "ruleset": {
+      "type": "string",
+      "description": "Ruleset id (tie-breaks, kiriage, etc. come from here)."
+    },
+    "settings": {
+      "type": "object",
+      "description": "Match scoring settings used by this drill. Values come from docs/RULES.md; nothing here is assumed.",
+      "required": [
+        "starting_points",
+        "return_points",
+        "uma"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "starting_points": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "return_points": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Target score; oka = (return - starting) * 4 goes to 1st."
+        },
+        "uma": {
+          "type": "object",
+          "required": [
+            "type"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "enum": [
+                "fixed",
+                "floating"
+              ]
+            },
+            "values": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 4,
+              "maxItems": 4,
+              "description": "For fixed uma: adjustments for 1st-4th. For floating uma use `table` instead."
+            },
+            "table": {
+              "type": "array",
+              "description": "For floating uma: rows that map a score condition to adjustments, copied exactly from RULES.md.",
+              "items": {
+                "type": "object",
+                "required": [
+                  "condition",
+                  "values"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "condition": {
+                    "type": "string"
+                  },
+                  "values": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 4,
+                    "maxItems": 4
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "state": {
+      "type": "object",
+      "required": [
+        "round_wind",
+        "round_number",
+        "dealer",
+        "scores",
+        "honba",
+        "riichi_sticks"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "round_wind": {
+          "enum": [
+            "east",
+            "south",
+            "west",
+            "north"
+          ]
+        },
+        "round_number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "dealer": {
+          "$ref": "#/$defs/player",
+          "description": "Current dealer."
+        },
+        "scores": {
+          "type": "object",
+          "description": "Points per player.",
+          "required": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "p1": {
+              "type": "integer"
+            },
+            "p2": {
+              "type": "integer"
+            },
+            "p3": {
+              "type": "integer"
+            },
+            "p4": {
+              "type": "integer"
+            }
+          }
+        },
+        "honba": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "riichi_sticks": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Sticks on the table."
+        },
+        "riichi_declared": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/player"
+          },
+          "description": "Players who declared riichi this hand (their sticks are included in riichi_sticks)."
+        }
+      }
+    },
+    "hero": {
+      "$ref": "#/$defs/player",
+      "description": "The player whose goal is being solved."
+    },
+    "goal": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "reach-placement",
+            "minimize-uma-loss",
+            "keep-placement"
+          ],
+          "description": "minimize-uma-loss: the cheapest win reaching the best uma + oka any single win can give. keep-placement is not yet supported by the engine solver."
+        },
+        "target_placement": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4,
+          "description": "Required for reach-placement and keep-placement."
+        },
+        "ties_count": {
+          "type": "boolean",
+          "default": false,
+          "description": "If false, finishing tied at the target placement fails (WRPM exam part 4: 'ties do not count'). If true, the ruleset's tie rule applies (WRC: split uma). Default false, matching the engine's Goal zero value."
+        },
+        "max_fu": {
+          "type": "integer",
+          "minimum": 20,
+          "description": "Only hands of at most this many fu count (WRPM exam part 4 uses 60). Omit for no limit."
+        }
+      }
+    },
+    "answer": {
+      "type": "object",
+      "required": [
+        "computed_by",
+        "options"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "computed_by": {
+          "$ref": "common.schema.json#/$defs/computed_by"
+        },
+        "options": {
+          "type": "array",
+          "description": "Every minimal winning requirement the solver found, one per win type / direct-hit target.",
+          "items": {
+            "type": "object",
+            "required": [
+              "win_type",
+              "han",
+              "fu"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "win_type": {
+                "enum": [
+                  "ron",
+                  "tsumo"
+                ]
+              },
+              "ron_from": {
+                "$ref": "#/$defs/player"
+              },
+              "han": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "fu": {
+                "type": "integer",
+                "minimum": 20
+              },
+              "placement_after": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4
+              },
+              "uma_oka_delta": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "unreachable": {
+          "type": "boolean",
+          "description": "True if no hand reaches the goal."
+        }
+      }
+    }
+  },
+  "$defs": {
+    "player": {
+      "description": "Fixed player seat for the whole match. p1 started as East, p2 South, p3 West, p4 North. Seat winds for the current hand follow from round_number and dealer.",
+      "enum": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    }
+  }
+}

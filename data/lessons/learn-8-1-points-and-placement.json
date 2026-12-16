@@ -1,0 +1,43 @@
+{
+  "id": "learn-8-1-points-and-placement",
+  "topic": "learn.8",
+  "source": {
+    "kind": "rules-doc",
+    "citation": "docs/RULES.md §14 Scoring system, §15 Tie-breaks, §7 Riichi sticks (WRC Rules 2025 §3.5, §10.3)",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Points and placement",
+  "order": 31,
+  "unlocks_after": "learn-7-4-seat-selection-and-game-length",
+  "introduces_terms": [
+    "placement",
+    "starting-points"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Every player starts a hanchan with **starting points** of 30,000. Points move between players as hands are won and drawn. The total never changes: the four scores plus any riichi sticks left on the table always add up to 120,000."
+    },
+    {
+      "type": "text",
+      "markdown": "At the end of the hanchan the players are ranked by score: the highest score is **1st place**, then 2nd, 3rd and 4th. This is the **placement**. Sticks still on the table at the end go to no one."
+    },
+    {
+      "type": "text",
+      "markdown": "If players have the same score they are tied. There is no seat-order tiebreak in a hanchan: tied players share the ranks they occupy."
+    },
+    {
+      "type": "text",
+      "markdown": "Example: final scores 35,000, 35,000, 30,000 and 20,000. The first two players are tied for 1st, the third is 3rd and the fourth is 4th."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-8-1-placements"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-8-1-total"
+    }
+  ]
+}

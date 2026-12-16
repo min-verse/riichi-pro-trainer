@@ -1,0 +1,2059 @@
+[
+  {
+    "id": "q-defense-001",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "An opponent has declared riichi. Their discards are shown, in order. Which of these tiles can they not win on by ron?",
+    "prompt_tiles": "22447m33699p37s45z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Green dragon",
+        "tiles": "6z"
+      },
+      {
+        "id": "b",
+        "text": "1 of circles",
+        "tiles": "1p"
+      },
+      {
+        "id": "c",
+        "text": "9 of bamboo",
+        "tiles": "9s"
+      },
+      {
+        "id": "d",
+        "text": "4 of characters",
+        "tiles": "4m"
+      }
+    ],
+    "correct": "d",
+    "explanation": "The 4 of characters is among their own discards. A tile that would complete their hand and that they discarded makes them furiten, so they cannot call ron on any tile. The other three tiles are not in their discards, so they could be a winning tile.",
+    "difficulty": "intermediate",
+    "tags": [
+      "safe-tile",
+      "defense"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "safe-tile",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-002",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "An opponent has declared riichi. Their discards are shown, in order. Which of these tiles can they not win on by ron?",
+    "prompt_tiles": "5677m15p3s1477z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "7 of circles",
+        "tiles": "7p"
+      },
+      {
+        "id": "b",
+        "text": "6 of characters",
+        "tiles": "6m"
+      },
+      {
+        "id": "c",
+        "text": "9 of characters",
+        "tiles": "9m"
+      },
+      {
+        "id": "d",
+        "text": "2 of characters",
+        "tiles": "2m"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The 6 of characters is among their own discards. A tile that would complete their hand and that they discarded makes them furiten, so they cannot call ron on any tile. The other three tiles are not in their discards, so they could be a winning tile.",
+    "difficulty": "intermediate",
+    "tags": [
+      "safe-tile",
+      "defense"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "safe-tile",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-003",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "An opponent has declared riichi. Their discards are shown, in order. Which of these tiles can they not win on by ron?",
+    "prompt_tiles": "558m238p1448s145z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "East wind",
+        "tiles": "1z"
+      },
+      {
+        "id": "b",
+        "text": "1 of characters",
+        "tiles": "1m"
+      },
+      {
+        "id": "c",
+        "text": "Green dragon",
+        "tiles": "6z"
+      },
+      {
+        "id": "d",
+        "text": "7 of characters",
+        "tiles": "7m"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The East wind is among their own discards. A tile that would complete their hand and that they discarded makes them furiten, so they cannot call ron on any tile. The other three tiles are not in their discards, so they could be a winning tile.",
+    "difficulty": "intermediate",
+    "tags": [
+      "safe-tile",
+      "defense"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "safe-tile",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-004",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "An opponent has declared riichi. Their discards are shown, in order. Which of these tiles can they not win on by ron?",
+    "prompt_tiles": "11778m2p1779s115566z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3 of circles",
+        "tiles": "3p"
+      },
+      {
+        "id": "b",
+        "text": "1 of bamboo",
+        "tiles": "1s"
+      },
+      {
+        "id": "c",
+        "text": "Red dragon",
+        "tiles": "7z"
+      },
+      {
+        "id": "d",
+        "text": "9 of circles",
+        "tiles": "9p"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The 1 of bamboo is among their own discards. A tile that would complete their hand and that they discarded makes them furiten, so they cannot call ron on any tile. The other three tiles are not in their discards, so they could be a winning tile.",
+    "difficulty": "intermediate",
+    "tags": [
+      "safe-tile",
+      "defense"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "safe-tile",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-005",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "An opponent has declared riichi. Their discards are shown, in order. Which of these tiles can they not win on by ron?",
+    "prompt_tiles": "239m378p34s11227z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 of circles",
+        "tiles": "6p"
+      },
+      {
+        "id": "b",
+        "text": "1 of circles",
+        "tiles": "1p"
+      },
+      {
+        "id": "c",
+        "text": "White dragon",
+        "tiles": "5z"
+      },
+      {
+        "id": "d",
+        "text": "3 of circles",
+        "tiles": "3p"
+      }
+    ],
+    "correct": "d",
+    "explanation": "The 3 of circles is among their own discards. A tile that would complete their hand and that they discarded makes them furiten, so they cannot call ron on any tile. The other three tiles are not in their discards, so they could be a winning tile.",
+    "difficulty": "intermediate",
+    "tags": [
+      "safe-tile",
+      "defense"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "safe-tile",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-006",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "An opponent has declared riichi. Their discards are shown, in order. Which of these tiles can they not win on by ron?",
+    "prompt_tiles": "1157789m1p224s47z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "8 of circles",
+        "tiles": "8p"
+      },
+      {
+        "id": "b",
+        "text": "9 of circles",
+        "tiles": "9p"
+      },
+      {
+        "id": "c",
+        "text": "8 of characters",
+        "tiles": "8m"
+      },
+      {
+        "id": "d",
+        "text": "9 of bamboo",
+        "tiles": "9s"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The 8 of characters is among their own discards. A tile that would complete their hand and that they discarded makes them furiten, so they cannot call ron on any tile. The other three tiles are not in their discards, so they could be a winning tile.",
+    "difficulty": "intermediate",
+    "tags": [
+      "safe-tile",
+      "defense"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "safe-tile",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-007",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "An opponent has declared riichi. Their discards are shown, in order. Which of these tiles can they not win on by ron?",
+    "prompt_tiles": "1355m23569p2s3467z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3 of characters",
+        "tiles": "3m"
+      },
+      {
+        "id": "b",
+        "text": "3 of bamboo",
+        "tiles": "3s"
+      },
+      {
+        "id": "c",
+        "text": "1 of circles",
+        "tiles": "1p"
+      },
+      {
+        "id": "d",
+        "text": "8 of characters",
+        "tiles": "8m"
+      }
+    ],
+    "correct": "a",
+    "explanation": "The 3 of characters is among their own discards. A tile that would complete their hand and that they discarded makes them furiten, so they cannot call ron on any tile. The other three tiles are not in their discards, so they could be a winning tile.",
+    "difficulty": "intermediate",
+    "tags": [
+      "safe-tile",
+      "defense"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "safe-tile",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-008",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "An opponent has declared riichi. Their discards are shown, in order. Which of these tiles can they not win on by ron?",
+    "prompt_tiles": "1339m66p22s557z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "5 of bamboo",
+        "tiles": "5s"
+      },
+      {
+        "id": "b",
+        "text": "9 of circles",
+        "tiles": "9p"
+      },
+      {
+        "id": "c",
+        "text": "9 of characters",
+        "tiles": "9m"
+      },
+      {
+        "id": "d",
+        "text": "6 of bamboo",
+        "tiles": "6s"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The 9 of characters is among their own discards. A tile that would complete their hand and that they discarded makes them furiten, so they cannot call ron on any tile. The other three tiles are not in their discards, so they could be a winning tile.",
+    "difficulty": "intermediate",
+    "tags": [
+      "safe-tile",
+      "defense"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "safe-tile",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-009",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine tile model: four copies of each tile (CopiesPerKind)"
+    },
+    "needs_review": false,
+    "prompt": "You hold the tiles shown. The visible discards are 3p 4m 4z 1z 9m 3m, and the dora indicator is 6p. How many copies of the 6 of circles could still be unseen (in the wall or in other players' hands)?",
+    "prompt_tiles": "57m456p456s33377z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "0"
+      },
+      {
+        "id": "b",
+        "text": "1"
+      },
+      {
+        "id": "c",
+        "text": "2"
+      },
+      {
+        "id": "d",
+        "text": "3"
+      }
+    ],
+    "correct": "c",
+    "explanation": "There are four copies. You hold 1, the discards show 0 and the indicator shows 1, so 2 could be unseen.",
+    "difficulty": "beginner",
+    "tags": [
+      "unseen",
+      "defense",
+      "target:6p",
+      "indicator:6p",
+      "discards:3p,4m,4z,1z,9m,3m"
+    ],
+    "glossary_refs": [
+      "discard-pile",
+      "dora-indicator"
+    ]
+  },
+  {
+    "id": "q-defense-010",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine tile model: four copies of each tile (CopiesPerKind)"
+    },
+    "needs_review": false,
+    "prompt": "You hold the tiles shown. The visible discards are 4z 3m 2p 1m 2s 2z 6z, and the dora indicator is 2p. How many copies of the 6 of characters could still be unseen (in the wall or in other players' hands)?",
+    "prompt_tiles": "567999m456p1122z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "0"
+      },
+      {
+        "id": "b",
+        "text": "1"
+      },
+      {
+        "id": "c",
+        "text": "2"
+      },
+      {
+        "id": "d",
+        "text": "3"
+      }
+    ],
+    "correct": "d",
+    "explanation": "There are four copies. You hold 1, the discards show 0 and the indicator shows 0, so 3 could be unseen.",
+    "difficulty": "beginner",
+    "tags": [
+      "unseen",
+      "defense",
+      "target:6m",
+      "indicator:2p",
+      "discards:4z,3m,2p,1m,2s,2z,6z"
+    ],
+    "glossary_refs": [
+      "discard-pile",
+      "dora-indicator"
+    ]
+  },
+  {
+    "id": "q-defense-011",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine tile model: four copies of each tile (CopiesPerKind)"
+    },
+    "needs_review": false,
+    "prompt": "You hold the tiles shown. The visible discards are 7s 5s 2z 7s 1p 2z, and the dora indicator is 5z. How many copies of the South wind could still be unseen (in the wall or in other players' hands)?",
+    "prompt_tiles": "777m999p22333s22z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "0"
+      },
+      {
+        "id": "b",
+        "text": "1"
+      },
+      {
+        "id": "c",
+        "text": "2"
+      },
+      {
+        "id": "d",
+        "text": "3"
+      }
+    ],
+    "correct": "a",
+    "explanation": "There are four copies. You hold 2, the discards show 2 and the indicator shows 0, so 0 could be unseen.",
+    "difficulty": "beginner",
+    "tags": [
+      "unseen",
+      "defense",
+      "target:2z",
+      "indicator:5z",
+      "discards:7s,5s,2z,7s,1p,2z"
+    ],
+    "glossary_refs": [
+      "discard-pile",
+      "dora-indicator"
+    ]
+  },
+  {
+    "id": "q-defense-012",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go) against the player's own discards; WRC Rules 2025 §8.11.2"
+    },
+    "needs_review": false,
+    "prompt": "Your tenpai hand is shown. Your own earlier discards were 6p 9p 2p 4s 3s. An opponent now discards the 3 of bamboo. Can you win with ron?",
+    "prompt_tiles": "345789m123p45s22z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Your hand waits on 3s 6s, and one of those tiles is among your own discards. You are furiten, so you cannot win by ron on any tile.",
+    "difficulty": "intermediate",
+    "tags": [
+      "furiten-ron",
+      "defense",
+      "discard:3s",
+      "own:6p,9p,2p,4s,3s"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "ron"
+    ]
+  },
+  {
+    "id": "q-defense-013",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go) against the player's own discards; WRC Rules 2025 §8.11.2"
+    },
+    "needs_review": false,
+    "prompt": "Your tenpai hand is shown. Your own earlier discards were 9s 6z 8s 4s. An opponent now discards the 3 of characters. Can you win with ron?",
+    "prompt_tiles": "1233999m678p666s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Your hand waits on 3m, none of them is among your own discards, and the 3 of characters completes it: yes.",
+    "difficulty": "intermediate",
+    "tags": [
+      "furiten-ron",
+      "defense",
+      "discard:3m",
+      "own:9s,6z,8s,4s"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "ron"
+    ]
+  },
+  {
+    "id": "q-defense-014",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Waits (waits.go) against the player's own discards; WRC Rules 2025 §8.11.2"
+    },
+    "needs_review": false,
+    "prompt": "Your tenpai hand is shown. Your own earlier discards were 9p 4z 1s 3s. An opponent now discards the 1 of characters. Can you win with ron?",
+    "prompt_tiles": "333m89s11222777z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Your hand waits on 7s. The 1 of characters is not one of them.",
+    "difficulty": "intermediate",
+    "tags": [
+      "furiten-ron",
+      "defense",
+      "discard:1m",
+      "own:9p,4z,1s,3s"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "ron"
+    ]
+  },
+  {
+    "id": "q-defense-015",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "An opponent in riichi discarded a 5 of circles earlier. You now discard a 5 of circles. Can that opponent win by ron on it?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes, if it completes their hand"
+      },
+      {
+        "id": "b",
+        "text": "No"
+      },
+      {
+        "id": "c",
+        "text": "Yes, but only if they are the dealer"
+      }
+    ],
+    "correct": "b",
+    "explanation": "If the 5 of circles would complete their hand, discarding it earlier made them furiten, and a furiten player cannot win on any discard. If it would not complete their hand there is nothing to win on. Either way, no.",
+    "difficulty": "intermediate",
+    "tags": [
+      "rules",
+      "defense",
+      "own-discard"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-016",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "You are tenpai. You let a winning discard go by without calling ron. The next player discards another tile that would also complete your hand, before you have drawn again. Can you win on it?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only if the tile completes a different group"
+      },
+      {
+        "id": "b",
+        "text": "No"
+      },
+      {
+        "id": "c",
+        "text": "Yes"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Passing on a win makes you temporarily furiten until your own next draw or call, so you cannot win on that second tile. After your next draw you could win again, unless you were in riichi.",
+    "difficulty": "intermediate",
+    "tags": [
+      "rules",
+      "defense",
+      "temporary-furiten"
+    ],
+    "glossary_refs": [
+      "temporary-furiten",
+      "furiten"
+    ]
+  },
+  {
+    "id": "q-defense-017",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "A player declared riichi and then passed on a winning discard. How long are they furiten?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Until the end of the hand"
+      },
+      {
+        "id": "b",
+        "text": "Until their next draw"
+      },
+      {
+        "id": "c",
+        "text": "Not at all"
+      },
+      {
+        "id": "d",
+        "text": "Until the next player discards"
+      }
+    ],
+    "correct": "a",
+    "explanation": "A riichi player who becomes temporarily furiten stays furiten (riichi furiten) until the end of the hand, because they cannot change their hand to escape it.",
+    "difficulty": "intermediate",
+    "tags": [
+      "rules",
+      "defense",
+      "riichi-furiten"
+    ],
+    "glossary_refs": [
+      "riichi-furiten",
+      "furiten"
+    ]
+  },
+  {
+    "id": "q-defense-018",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "A player in riichi is furiten. Which statement is true?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They can win only by robbing a quad"
+      },
+      {
+        "id": "b",
+        "text": "They cannot win at all"
+      },
+      {
+        "id": "c",
+        "text": "They can win on a discard if it is not the tile that made them furiten"
+      },
+      {
+        "id": "d",
+        "text": "They can still win by tsumo"
+      }
+    ],
+    "correct": "d",
+    "explanation": "A furiten player cannot win on any discard, but can still win by drawing the winning tile. A tile that is safe against ron is not safe against their tsumo.",
+    "difficulty": "intermediate",
+    "tags": [
+      "rules",
+      "defense",
+      "furiten-tsumo"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-defense-019",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.9 Declaring riichi; docs/RULES.md §7",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "Another player declared riichi three turns ago. On their latest turn they discarded a tile. Where did that tile come from?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Any tile from their hand"
+      },
+      {
+        "id": "b",
+        "text": "The tile discarded by the previous player"
+      },
+      {
+        "id": "c",
+        "text": "It was the tile they had just drawn"
+      },
+      {
+        "id": "d",
+        "text": "A tile taken from the dead wall"
+      }
+    ],
+    "correct": "c",
+    "explanation": "After riichi a player cannot change their hand: they can only discard the tile they just drew (or win, or make an allowed concealed quad). So every tile they discard after riichi was drawn by them, and their wait does not change.",
+    "difficulty": "intermediate",
+    "tags": [
+      "rules",
+      "defense",
+      "locked-hand"
+    ],
+    "glossary_refs": [
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-020",
+    "topic": "train.t6.defense",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.9 Declaring riichi; docs/RULES.md §7",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "A player declared riichi, and the next turn they discard a tile they drew. Is that tile safe against their ron for the rest of the hand?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only against other players"
+      },
+      {
+        "id": "b",
+        "text": "No, a different group could now use it"
+      },
+      {
+        "id": "c",
+        "text": "Yes"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Yes. A tile they discarded cannot be their winning tile without making them furiten. Because the hand cannot change after riichi, it also cannot become a wait later.",
+    "difficulty": "intermediate",
+    "tags": [
+      "rules",
+      "defense",
+      "after-riichi-discard"
+    ],
+    "glossary_refs": [
+      "riichi",
+      "furiten"
+    ]
+  },
+  {
+    "id": "q-defense-021",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine BaseValue and Pay (score.go): payments; expected value = win chance × win payment − deal-in chance × loss payment"
+    },
+    "needs_review": false,
+    "prompt": "You are a non-dealer and tenpai for 3 han 30 fu by ron. The dealer has declared riichi with a hand worth 3 han 40 fu. If you keep pushing, you estimate a 40% chance to win and a 25% chance to pay the dealer for a ron. Folding costs nothing. Ignoring placement, riichi sticks and honba, which choice has the higher expected value?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push"
+      },
+      {
+        "id": "b",
+        "text": "Fold"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Winning pays 3,900 and you win 40% of the time: 1,560. Paying costs 7,700 and happens 25% of the time: 1,925. Pushing is worth -365 points on average; folding is 0.",
+    "difficulty": "advanced",
+    "tags": [
+      "push-fold",
+      "ev-choice",
+      "winhan:3",
+      "winfu:30",
+      "opphan:3",
+      "oppfu:40",
+      "oppdealer:true",
+      "pwin:40",
+      "pdeal:25"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "riichi",
+      "dealer"
+    ]
+  },
+  {
+    "id": "q-defense-022",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine BaseValue and Pay (score.go): payments; expected value = win chance × win payment − deal-in chance × loss payment"
+    },
+    "needs_review": false,
+    "prompt": "You are a non-dealer and tenpai for 2 han 30 fu by ron. The dealer has declared riichi with a hand worth 4 han 40 fu. If you keep pushing, you estimate a 35% chance to win and a 20% chance to pay the dealer for a ron. Folding costs nothing. Ignoring placement, riichi sticks and honba, which choice has the higher expected value?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fold"
+      },
+      {
+        "id": "b",
+        "text": "Push"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Winning pays 2,000 and you win 35% of the time: 700. Paying costs 12,000 and happens 20% of the time: 2,400. Pushing is worth -1,700 points on average; folding is 0.",
+    "difficulty": "advanced",
+    "tags": [
+      "push-fold",
+      "ev-choice",
+      "winhan:2",
+      "winfu:30",
+      "opphan:4",
+      "oppfu:40",
+      "oppdealer:true",
+      "pwin:35",
+      "pdeal:20"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "riichi",
+      "dealer"
+    ]
+  },
+  {
+    "id": "q-defense-023",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine BaseValue and Pay (score.go): payments; expected value = win chance × win payment − deal-in chance × loss payment"
+    },
+    "needs_review": false,
+    "prompt": "You are a non-dealer and tenpai for 4 han 40 fu by ron. The dealer has declared riichi with a hand worth 3 han 40 fu. If you keep pushing, you estimate a 25% chance to win and a 10% chance to pay the dealer for a ron. Folding costs nothing. Ignoring placement, riichi sticks and honba, which choice has the higher expected value?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fold"
+      },
+      {
+        "id": "b",
+        "text": "Push"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Winning pays 8,000 and you win 25% of the time: 2,000. Paying costs 7,700 and happens 10% of the time: 770. Pushing is worth +1,230 points on average; folding is 0.",
+    "difficulty": "advanced",
+    "tags": [
+      "push-fold",
+      "ev-choice",
+      "winhan:4",
+      "winfu:40",
+      "opphan:3",
+      "oppfu:40",
+      "oppdealer:true",
+      "pwin:25",
+      "pdeal:10"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "riichi",
+      "dealer"
+    ]
+  },
+  {
+    "id": "q-defense-024",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine BaseValue and Pay (score.go): payments; expected value = win chance × win payment − deal-in chance × loss payment"
+    },
+    "needs_review": false,
+    "prompt": "You are a non-dealer and tenpai for 3 han 50 fu by ron. The dealer has declared riichi with a hand worth 5 han 30 fu. If you keep pushing, you estimate a 45% chance to win and a 30% chance to pay the dealer for a ron. Folding costs nothing. Ignoring placement, riichi sticks and honba, which choice has the higher expected value?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push"
+      },
+      {
+        "id": "b",
+        "text": "Fold"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Winning pays 6,400 and you win 45% of the time: 2,880. Paying costs 12,000 and happens 30% of the time: 3,600. Pushing is worth -720 points on average; folding is 0.",
+    "difficulty": "advanced",
+    "tags": [
+      "push-fold",
+      "ev-choice",
+      "winhan:3",
+      "winfu:50",
+      "opphan:5",
+      "oppfu:30",
+      "oppdealer:true",
+      "pwin:45",
+      "pdeal:30"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "riichi",
+      "dealer"
+    ]
+  },
+  {
+    "id": "q-defense-025",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine BaseValue and Pay (score.go): payments; expected value = win chance × win payment − deal-in chance × loss payment"
+    },
+    "needs_review": false,
+    "prompt": "You are a non-dealer and tenpai for 4 han 30 fu by ron. A non-dealer has declared riichi with a hand worth 4 han 40 fu. If you keep pushing, you estimate a 40% chance to win and a 35% chance to pay a non-dealer for a ron. Folding costs nothing. Ignoring placement, riichi sticks and honba, which choice has the higher expected value?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push"
+      },
+      {
+        "id": "b",
+        "text": "Fold"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Winning pays 8,000 and you win 40% of the time: 3,200. Paying costs 8,000 and happens 35% of the time: 2,800. Pushing is worth +400 points on average; folding is 0.",
+    "difficulty": "advanced",
+    "tags": [
+      "push-fold",
+      "ev-choice",
+      "winhan:4",
+      "winfu:30",
+      "opphan:4",
+      "oppfu:40",
+      "oppdealer:false",
+      "pwin:40",
+      "pdeal:35"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "riichi",
+      "dealer"
+    ]
+  },
+  {
+    "id": "q-defense-026",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine BaseValue and Pay (score.go): payments; expected value = win chance × win payment − deal-in chance × loss payment"
+    },
+    "needs_review": false,
+    "prompt": "You are a non-dealer and tenpai for 3 han 50 fu by ron. A non-dealer has declared riichi with a hand worth 4 han 30 fu. If you keep pushing, you estimate a 35% chance to win and a 35% chance to pay a non-dealer for a ron. Folding costs nothing. Ignoring placement, riichi sticks and honba, which choice has the higher expected value?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push"
+      },
+      {
+        "id": "b",
+        "text": "Fold"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Winning pays 6,400 and you win 35% of the time: 2,240. Paying costs 8,000 and happens 35% of the time: 2,800. Pushing is worth -560 points on average; folding is 0.",
+    "difficulty": "advanced",
+    "tags": [
+      "push-fold",
+      "ev-choice",
+      "winhan:3",
+      "winfu:50",
+      "opphan:4",
+      "oppfu:30",
+      "oppdealer:false",
+      "pwin:35",
+      "pdeal:35"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "riichi",
+      "dealer"
+    ]
+  },
+  {
+    "id": "q-defense-027",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine BaseValue and Pay (score.go): payments; expected value = win chance × win payment − deal-in chance × loss payment"
+    },
+    "needs_review": false,
+    "prompt": "You are a non-dealer and tenpai for 3 han 50 fu by ron. A non-dealer has declared riichi with a hand worth 5 han 40 fu. If you keep pushing, you estimate a 40% chance to win and a 10% chance to pay a non-dealer for a ron. Folding costs nothing. Ignoring placement, riichi sticks and honba, what is the expected value of pushing, in points?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "-800"
+      },
+      {
+        "id": "b",
+        "text": "+1,760"
+      },
+      {
+        "id": "c",
+        "text": "-1,760"
+      },
+      {
+        "id": "d",
+        "text": "+2,560"
+      }
+    ],
+    "correct": "b",
+    "explanation": "40% × 6,400 − 10% × 8,000 = 2,560 − 800 = +1,760.",
+    "difficulty": "advanced",
+    "tags": [
+      "push-fold",
+      "ev-number",
+      "winhan:3",
+      "winfu:50",
+      "opphan:5",
+      "oppfu:40",
+      "oppdealer:false",
+      "pwin:40",
+      "pdeal:10"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-028",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine BaseValue and Pay (score.go): payments; expected value = win chance × win payment − deal-in chance × loss payment"
+    },
+    "needs_review": false,
+    "prompt": "You are a non-dealer and tenpai for 3 han 30 fu by ron. The dealer has declared riichi with a hand worth 5 han 30 fu. If you keep pushing, you estimate a 20% chance to win and a 35% chance to pay the dealer for a ron. Folding costs nothing. Ignoring placement, riichi sticks and honba, what is the expected value of pushing, in points?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+3,420"
+      },
+      {
+        "id": "b",
+        "text": "-3,420"
+      },
+      {
+        "id": "c",
+        "text": "-4,200"
+      },
+      {
+        "id": "d",
+        "text": "+780"
+      }
+    ],
+    "correct": "b",
+    "explanation": "20% × 3,900 − 35% × 12,000 = 780 − 4,200 = -3,420.",
+    "difficulty": "advanced",
+    "tags": [
+      "push-fold",
+      "ev-number",
+      "winhan:3",
+      "winfu:30",
+      "opphan:5",
+      "oppfu:30",
+      "oppdealer:true",
+      "pwin:20",
+      "pdeal:35"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-029",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine BaseValue and Pay (score.go): payments; expected value = win chance × win payment − deal-in chance × loss payment"
+    },
+    "needs_review": false,
+    "prompt": "You are a non-dealer and tenpai for 4 han 30 fu by ron. The dealer has declared riichi with a hand worth 4 han 40 fu. If you keep pushing, you estimate a 25% chance to win and a 20% chance to pay the dealer for a ron. Folding costs nothing. Ignoring placement, riichi sticks and honba, what is the expected value of pushing, in points?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "-2,400"
+      },
+      {
+        "id": "b",
+        "text": "+2,000"
+      },
+      {
+        "id": "c",
+        "text": "-400"
+      },
+      {
+        "id": "d",
+        "text": "+400"
+      }
+    ],
+    "correct": "c",
+    "explanation": "25% × 8,000 − 20% × 12,000 = 2,000 − 2,400 = -400.",
+    "difficulty": "advanced",
+    "tags": [
+      "push-fold",
+      "ev-number",
+      "winhan:4",
+      "winfu:30",
+      "opphan:4",
+      "oppfu:40",
+      "oppdealer:true",
+      "pwin:25",
+      "pdeal:20"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-030",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine BaseValue and Pay (score.go): payments; expected value = win chance × win payment − deal-in chance × loss payment"
+    },
+    "needs_review": false,
+    "prompt": "You are a non-dealer and tenpai for 2 han 50 fu by ron. A non-dealer has declared riichi with a hand worth 5 han 40 fu. If you keep pushing, you estimate a 35% chance to win and a 30% chance to pay a non-dealer for a ron. Folding costs nothing. Ignoring placement, riichi sticks and honba, what is the expected value of pushing, in points?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+1,280"
+      },
+      {
+        "id": "b",
+        "text": "-2,400"
+      },
+      {
+        "id": "c",
+        "text": "-1,280"
+      },
+      {
+        "id": "d",
+        "text": "+1,120"
+      }
+    ],
+    "correct": "c",
+    "explanation": "35% × 3,200 − 30% × 8,000 = 1,120 − 2,400 = -1,280.",
+    "difficulty": "advanced",
+    "tags": [
+      "push-fold",
+      "ev-number",
+      "winhan:2",
+      "winfu:50",
+      "opphan:5",
+      "oppfu:40",
+      "oppdealer:false",
+      "pwin:35",
+      "pdeal:30"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-031",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine BaseValue and Pay (score.go): payments; expected value = win chance × win payment − deal-in chance × loss payment"
+    },
+    "needs_review": false,
+    "prompt": "You are a non-dealer and tenpai for 4 han 40 fu by ron. A non-dealer has declared riichi with a hand worth 5 han 30 fu. If you keep pushing, you estimate a 45% chance to win and a 20% chance to pay a non-dealer for a ron. Folding costs nothing. Ignoring placement, riichi sticks and honba, what is the expected value of pushing, in points?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+3,600"
+      },
+      {
+        "id": "b",
+        "text": "-2,000"
+      },
+      {
+        "id": "c",
+        "text": "+2,000"
+      },
+      {
+        "id": "d",
+        "text": "-1,600"
+      }
+    ],
+    "correct": "c",
+    "explanation": "45% × 8,000 − 20% × 8,000 = 3,600 − 1,600 = +2,000.",
+    "difficulty": "advanced",
+    "tags": [
+      "push-fold",
+      "ev-number",
+      "winhan:4",
+      "winfu:40",
+      "opphan:5",
+      "oppfu:30",
+      "oppdealer:false",
+      "pwin:45",
+      "pdeal:20"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-032",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine BaseValue and Pay (score.go): payments; expected value = win chance × win payment − deal-in chance × loss payment"
+    },
+    "needs_review": false,
+    "prompt": "You are a non-dealer and tenpai for 2 han 30 fu by ron. The dealer has declared riichi with a hand worth 4 han 40 fu. If you keep pushing, you estimate a 20% chance to win and a 25% chance to pay the dealer for a ron. Folding costs nothing. Ignoring placement, riichi sticks and honba, what is the expected value of pushing, in points?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+2,600"
+      },
+      {
+        "id": "b",
+        "text": "-3,000"
+      },
+      {
+        "id": "c",
+        "text": "+400"
+      },
+      {
+        "id": "d",
+        "text": "-2,600"
+      }
+    ],
+    "correct": "d",
+    "explanation": "20% × 2,000 − 25% × 12,000 = 400 − 3,000 = -2,600.",
+    "difficulty": "advanced",
+    "tags": [
+      "push-fold",
+      "ev-number",
+      "winhan:2",
+      "winfu:30",
+      "opphan:4",
+      "oppfu:40",
+      "oppdealer:true",
+      "pwin:20",
+      "pdeal:25"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-033",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Pay and Standings (gamestate.go): final scores and hanchan score (docs/RULES.md §14); expected value over the stated chances"
+    },
+    "needs_review": false,
+    "prompt": "South 4, no honba, and one riichi stick on the table from player 4 (already paid). Scores: player 1 31,600, player 2 20,900, player 3 18,500, player 4 (dealer) 48,000. You are player 2 and tenpai for a ron worth 4 han 40 fu, which you would win from player 4. Player 4 has declared riichi with a hand worth 3 han 40 fu. If you push, you estimate a 20% chance to win and a 20% chance to pay player 4 for a ron. If you fold, assume the game ends with the scores unchanged. Which choice gives the higher expected hanchan score, using the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fold"
+      },
+      {
+        "id": "b",
+        "text": "Push"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Your hanchan score is -14.1P now, -5.1P if you win and -31.8P if you pay. Pushing changes it by 0.20 × +9.0 + 0.20 × -17.7 = -1.74P on average. Folding changes nothing.",
+    "difficulty": "exam",
+    "tags": [
+      "push-fold",
+      "placement-ev",
+      "scores:31600,20900,18500,48000",
+      "hero:1",
+      "from:3",
+      "riichi:3",
+      "winhan:4",
+      "winfu:40",
+      "opphan:3",
+      "oppfu:40",
+      "pwin:20",
+      "pdeal:20"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "uma",
+      "hanchan-score",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-034",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Pay and Standings (gamestate.go): final scores and hanchan score (docs/RULES.md §14); expected value over the stated chances"
+    },
+    "needs_review": false,
+    "prompt": "South 4, no honba, and one riichi stick on the table from player 4 (already paid). Scores: player 1 35,700, player 2 28,200, player 3 20,400, player 4 (dealer) 34,700. You are player 1 and tenpai for a ron worth 2 han 40 fu, which you would win from player 2. Player 4 has declared riichi with a hand worth 3 han 40 fu. If you push, you estimate a 15% chance to win and a 15% chance to pay player 4 for a ron. If you fold, assume the game ends with the scores unchanged. Which choice gives the higher expected hanchan score, using the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push"
+      },
+      {
+        "id": "b",
+        "text": "Fold"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Your hanchan score is +20.7P now, +24.3P if you win and -7.0P if you pay. Pushing changes it by 0.15 × +3.6 + 0.15 × -27.7 = -3.61P on average. Folding changes nothing.",
+    "difficulty": "exam",
+    "tags": [
+      "push-fold",
+      "placement-ev",
+      "scores:35700,28200,20400,34700",
+      "hero:0",
+      "from:1",
+      "riichi:3",
+      "winhan:2",
+      "winfu:40",
+      "opphan:3",
+      "oppfu:40",
+      "pwin:15",
+      "pdeal:15"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "uma",
+      "hanchan-score",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-035",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Pay and Standings (gamestate.go): final scores and hanchan score (docs/RULES.md §14); expected value over the stated chances"
+    },
+    "needs_review": false,
+    "prompt": "South 4, no honba, and one riichi stick on the table from player 2 (already paid). Scores: player 1 32,900, player 2 38,900, player 3 33,400, player 4 (dealer) 13,800. You are player 1 and tenpai for a ron worth 2 han 40 fu, which you would win from player 4. Player 2 has declared riichi with a hand worth 3 han 40 fu. If you push, you estimate a 25% chance to win and a 20% chance to pay player 2 for a ron. If you fold, assume the game ends with the scores unchanged. Which choice gives the higher expected hanchan score, using the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fold"
+      },
+      {
+        "id": "b",
+        "text": "Push"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Your hanchan score is -2.1P now, +11.5P if you win and -7.3P if you pay. Pushing changes it by 0.25 × +13.6 + 0.20 × -5.2 = +2.36P on average. Folding changes nothing.",
+    "difficulty": "exam",
+    "tags": [
+      "push-fold",
+      "placement-ev",
+      "scores:32900,38900,33400,13800",
+      "hero:0",
+      "from:3",
+      "riichi:1",
+      "winhan:2",
+      "winfu:40",
+      "opphan:3",
+      "oppfu:40",
+      "pwin:25",
+      "pdeal:20"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "uma",
+      "hanchan-score",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-036",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Pay and Standings (gamestate.go): final scores and hanchan score (docs/RULES.md §14); expected value over the stated chances"
+    },
+    "needs_review": false,
+    "prompt": "South 4, no honba, and one riichi stick on the table from player 2 (already paid). Scores: player 1 37,600, player 2 18,200, player 3 33,000, player 4 (dealer) 30,200. You are player 4 and tenpai for a ron worth 2 han 40 fu, which you would win from player 2. Player 2 has declared riichi with a hand worth 4 han 30 fu. If you push, you estimate a 30% chance to win and a 35% chance to pay player 2 for a ron. If you fold, assume the game ends with the scores unchanged. Which choice gives the higher expected hanchan score, using the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fold"
+      },
+      {
+        "id": "b",
+        "text": "Push"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Your hanchan score is -4.8P now, +10.1P if you win and -22.8P if you pay. Pushing changes it by 0.30 × +14.9 + 0.35 × -18.0 = -1.83P on average. Folding changes nothing.",
+    "difficulty": "exam",
+    "tags": [
+      "push-fold",
+      "placement-ev",
+      "scores:37600,18200,33000,30200",
+      "hero:3",
+      "from:1",
+      "riichi:1",
+      "winhan:2",
+      "winfu:40",
+      "opphan:4",
+      "oppfu:30",
+      "pwin:30",
+      "pdeal:35"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "uma",
+      "hanchan-score",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-037",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Pay and Standings (gamestate.go): final scores and hanchan score (docs/RULES.md §14); expected value over the stated chances"
+    },
+    "needs_review": false,
+    "prompt": "South 4, no honba, and one riichi stick on the table from player 4 (already paid). Scores: player 1 35,300, player 2 30,400, player 3 34,100, player 4 (dealer) 19,200. You are player 1 and tenpai for a ron worth 4 han 50 fu, which you would win from player 2. Player 4 has declared riichi with a hand worth 3 han 40 fu. If you push, you estimate a 45% chance to win and a 20% chance to pay player 4 for a ron. If you fold, assume the game ends with the scores unchanged. Which choice gives the higher expected hanchan score, using the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push"
+      },
+      {
+        "id": "b",
+        "text": "Fold"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Your hanchan score is +20.3P now, +29.3P if you win and -17.4P if you pay. Pushing changes it by 0.45 × +9.0 + 0.20 × -37.7 = -3.49P on average. Folding changes nothing.",
+    "difficulty": "exam",
+    "tags": [
+      "push-fold",
+      "placement-ev",
+      "scores:35300,30400,34100,19200",
+      "hero:0",
+      "from:1",
+      "riichi:3",
+      "winhan:4",
+      "winfu:50",
+      "opphan:3",
+      "oppfu:40",
+      "pwin:45",
+      "pdeal:20"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "uma",
+      "hanchan-score",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-038",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Pay and Standings (gamestate.go): final scores and hanchan score (docs/RULES.md §14); expected value over the stated chances"
+    },
+    "needs_review": false,
+    "prompt": "South 4, no honba, and one riichi stick on the table from player 1 (already paid). Scores: player 1 22,900, player 2 41,600, player 3 27,400, player 4 (dealer) 27,100. You are player 4 and tenpai for a ron worth 3 han 50 fu, which you would win from player 1. Player 1 has declared riichi with a hand worth 4 han 30 fu. If you push, you estimate a 25% chance to win and a 15% chance to pay player 1 for a ron. If you fold, assume the game ends with the scores unchanged. Which choice gives the higher expected hanchan score, using the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push"
+      },
+      {
+        "id": "b",
+        "text": "Fold"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Your hanchan score is -7.9P now, +12.7P if you win and -25.9P if you pay. Pushing changes it by 0.25 × +20.6 + 0.15 × -18.0 = +2.45P on average. Folding changes nothing.",
+    "difficulty": "exam",
+    "tags": [
+      "push-fold",
+      "placement-ev",
+      "scores:22900,41600,27400,27100",
+      "hero:3",
+      "from:0",
+      "riichi:0",
+      "winhan:3",
+      "winfu:50",
+      "opphan:4",
+      "oppfu:30",
+      "pwin:25",
+      "pdeal:15"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "uma",
+      "hanchan-score",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-039",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Pay and Standings (gamestate.go): final scores and hanchan score (docs/RULES.md §14); expected value over the stated chances"
+    },
+    "needs_review": false,
+    "prompt": "South 4, no honba, and one riichi stick on the table from player 2 (already paid). Scores: player 1 23,300, player 2 26,000, player 3 28,100, player 4 (dealer) 41,600. You are player 3 and tenpai for a ron worth 2 han 30 fu, which you would win from player 2. Player 2 has declared riichi with a hand worth 4 han 30 fu. If you push, you estimate a 45% chance to win and a 30% chance to pay player 2 for a ron. If you fold, assume the game ends with the scores unchanged. Which choice gives the higher expected hanchan score, using the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push"
+      },
+      {
+        "id": "b",
+        "text": "Fold"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Your hanchan score is +3.1P now, +6.1P if you win and -24.9P if you pay. Pushing changes it by 0.45 × +3.0 + 0.30 × -28.0 = -7.05P on average. Folding changes nothing.",
+    "difficulty": "exam",
+    "tags": [
+      "push-fold",
+      "placement-ev",
+      "scores:23300,26000,28100,41600",
+      "hero:2",
+      "from:1",
+      "riichi:1",
+      "winhan:2",
+      "winfu:30",
+      "opphan:4",
+      "oppfu:30",
+      "pwin:45",
+      "pdeal:30"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "uma",
+      "hanchan-score",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-040",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Pay and Standings (gamestate.go): final scores and hanchan score (docs/RULES.md §14); expected value over the stated chances"
+    },
+    "needs_review": false,
+    "prompt": "South 4, no honba, and one riichi stick on the table from player 2 (already paid). Scores: player 1 21,600, player 2 33,300, player 3 33,900, player 4 (dealer) 30,200. You are player 3 and tenpai for a ron worth 4 han 40 fu, which you would win from player 4. Player 2 has declared riichi with a hand worth 5 han 30 fu. If you push, you estimate a 25% chance to win and a 30% chance to pay player 2 for a ron. If you fold, assume the game ends with the scores unchanged. Which choice gives the higher expected hanchan score, using the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fold"
+      },
+      {
+        "id": "b",
+        "text": "Push"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Your hanchan score is +18.9P now, +27.9P if you win and -9.1P if you pay. Pushing changes it by 0.25 × +9.0 + 0.30 × -28.0 = -6.15P on average. Folding changes nothing.",
+    "difficulty": "exam",
+    "tags": [
+      "push-fold",
+      "placement-ev",
+      "scores:21600,33300,33900,30200",
+      "hero:2",
+      "from:3",
+      "riichi:1",
+      "winhan:4",
+      "winfu:40",
+      "opphan:5",
+      "oppfu:30",
+      "pwin:25",
+      "pdeal:30"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "uma",
+      "hanchan-score",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-041",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Pay and Standings (gamestate.go): final scores and hanchan score (docs/RULES.md §14); expected value over the stated chances"
+    },
+    "needs_review": false,
+    "prompt": "South 4, no honba, and one riichi stick on the table from player 3 (already paid). Scores: player 1 33,100, player 2 21,700, player 3 22,200, player 4 (dealer) 42,000. You are player 2 and tenpai for a ron worth 2 han 30 fu, which you would win from player 1. Player 3 has declared riichi with a hand worth 4 han 40 fu. If you push, you estimate a 20% chance to win and a 10% chance to pay player 3 for a ron. If you fold, assume the game ends with the scores unchanged. Which choice gives the higher expected hanchan score, using the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push"
+      },
+      {
+        "id": "b",
+        "text": "Fold"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Your hanchan score is -23.3P now, -10.3P if you win and -31.3P if you pay. Pushing changes it by 0.20 × +13.0 + 0.10 × -8.0 = +1.80P on average. Folding changes nothing.",
+    "difficulty": "exam",
+    "tags": [
+      "push-fold",
+      "placement-ev",
+      "scores:33100,21700,22200,42000",
+      "hero:1",
+      "from:0",
+      "riichi:2",
+      "winhan:2",
+      "winfu:30",
+      "opphan:4",
+      "oppfu:40",
+      "pwin:20",
+      "pdeal:10"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "uma",
+      "hanchan-score",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-042",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Pay and Standings (gamestate.go): final scores and hanchan score (docs/RULES.md §14); expected value over the stated chances"
+    },
+    "needs_review": false,
+    "prompt": "South 4, no honba, and one riichi stick on the table from player 4 (already paid). Scores: player 1 35,200, player 2 28,500, player 3 23,500, player 4 (dealer) 31,800. You are player 1 and tenpai for a ron worth 3 han 50 fu, which you would win from player 3. Player 4 has declared riichi with a hand worth 3 han 30 fu. If you push, you estimate a 40% chance to win and a 30% chance to pay player 4 for a ron. If you fold, assume the game ends with the scores unchanged. Which choice gives the higher expected hanchan score, using the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fold"
+      },
+      {
+        "id": "b",
+        "text": "Push"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Your hanchan score is +20.2P now, +27.6P if you win and +4.4P if you pay. Pushing changes it by 0.40 × +7.4 + 0.30 × -15.8 = -1.78P on average. Folding changes nothing.",
+    "difficulty": "exam",
+    "tags": [
+      "push-fold",
+      "placement-ev",
+      "scores:35200,28500,23500,31800",
+      "hero:0",
+      "from:2",
+      "riichi:3",
+      "winhan:3",
+      "winfu:50",
+      "opphan:3",
+      "oppfu:30",
+      "pwin:40",
+      "pdeal:30"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "uma",
+      "hanchan-score",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-043",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Pay and Standings (gamestate.go): final scores and hanchan score (docs/RULES.md §14); expected value over the stated chances"
+    },
+    "needs_review": false,
+    "prompt": "South 4, no honba, and one riichi stick on the table from player 2 (already paid). Scores: player 1 25,300, player 2 28,900, player 3 39,300, player 4 (dealer) 25,500. You are player 1 and tenpai for a ron worth 2 han 50 fu, which you would win from player 2. Player 2 has declared riichi with a hand worth 3 han 30 fu. If you push, you estimate a 30% chance to win and a 25% chance to pay player 2 for a ron. If you fold, assume the game ends with the scores unchanged. Which choice gives the higher expected hanchan score, using the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push"
+      },
+      {
+        "id": "b",
+        "text": "Fold"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Your hanchan score is -19.7P now, +4.5P if you win and -23.6P if you pay. Pushing changes it by 0.30 × +24.2 + 0.25 × -3.9 = +6.28P on average. Folding changes nothing.",
+    "difficulty": "exam",
+    "tags": [
+      "push-fold",
+      "placement-ev",
+      "scores:25300,28900,39300,25500",
+      "hero:0",
+      "from:1",
+      "riichi:1",
+      "winhan:2",
+      "winfu:50",
+      "opphan:3",
+      "oppfu:30",
+      "pwin:30",
+      "pdeal:25"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "uma",
+      "hanchan-score",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-044",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Pay and Standings (gamestate.go): final scores and hanchan score (docs/RULES.md §14); expected value over the stated chances"
+    },
+    "needs_review": false,
+    "prompt": "South 4, no honba, and one riichi stick on the table from player 3 (already paid). Scores: player 1 30,500, player 2 28,200, player 3 40,300, player 4 (dealer) 20,000. You are player 1 and tenpai for a ron worth 2 han 40 fu, which you would win from player 3. Player 3 has declared riichi with a hand worth 4 han 40 fu. If you push, you estimate a 15% chance to win and a 10% chance to pay player 3 for a ron. If you fold, assume the game ends with the scores unchanged. Which choice gives the higher expected hanchan score, using the WRC uma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push"
+      },
+      {
+        "id": "b",
+        "text": "Fold"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Your hanchan score is +5.5P now, +9.1P if you win and -12.5P if you pay. Pushing changes it by 0.15 × +3.6 + 0.10 × -18.0 = -1.26P on average. Folding changes nothing.",
+    "difficulty": "exam",
+    "tags": [
+      "push-fold",
+      "placement-ev",
+      "scores:30500,28200,40300,20000",
+      "hero:0",
+      "from:2",
+      "riichi:2",
+      "winhan:2",
+      "winfu:40",
+      "opphan:4",
+      "oppfu:40",
+      "pwin:15",
+      "pdeal:10"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "uma",
+      "hanchan-score",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-045",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "original",
+      "citation": "Strategy judgment written for this app; not from a rulebook or textbook. Needs a strong player's review."
+    },
+    "needs_review": true,
+    "prompt": "Early in the hand a non-dealer declares riichi. You are three tiles from tenpai with no value yet and no tile in your hand has been discarded by them. What is the usual best plan?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Call anything to speed up the hand"
+      },
+      {
+        "id": "b",
+        "text": "Fold: discard the safest tiles"
+      },
+      {
+        "id": "c",
+        "text": "Push with your most dangerous tiles"
+      }
+    ],
+    "correct": "b",
+    "explanation": "A hand that is far from tenpai and not valuable rarely wins before the riichi player does, while a deal-in is costly. Folding with the safest tiles is the usual choice. This is a general guideline, not a rule.",
+    "difficulty": "advanced",
+    "tags": [
+      "judgment",
+      "push-fold"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "riichi"
+    ]
+  },
+  {
+    "id": "q-defense-046",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "original",
+      "citation": "Strategy judgment written for this app; not from a rulebook or textbook. Needs a strong player's review."
+    },
+    "needs_review": true,
+    "prompt": "South 4. You are 4th and only a mangan or better can lift you above 3rd. You are tenpai for a haneman. The dealer declares riichi. What is the usual best plan?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push"
+      },
+      {
+        "id": "b",
+        "text": "Fold"
+      }
+    ],
+    "correct": "a",
+    "explanation": "When placement can only be improved by a big win, folding keeps you in 4th for sure. Pushing a tenpai haneman is usually right here, because the downside is limited by the placement you would keep anyway. Judgment: check with the exact numbers.",
+    "difficulty": "advanced",
+    "tags": [
+      "judgment",
+      "push-fold"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-047",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "original",
+      "citation": "Strategy judgment written for this app; not from a rulebook or textbook. Needs a strong player's review."
+    },
+    "needs_review": true,
+    "prompt": "South 4. You lead by 12,000 and are not tenpai. An opponent declares riichi. What is the usual best plan?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fold"
+      },
+      {
+        "id": "b",
+        "text": "Push for a quick win"
+      }
+    ],
+    "correct": "a",
+    "explanation": "A leader gains little from a win and risks a lot from a deal-in. Folding to protect the lead is the usual choice. Judgment: it depends on the margin and the riichi player's value.",
+    "difficulty": "advanced",
+    "tags": [
+      "judgment",
+      "push-fold"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "all-last"
+    ]
+  },
+  {
+    "id": "q-defense-048",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "original",
+      "citation": "Strategy judgment written for this app; not from a rulebook or textbook. Needs a strong player's review."
+    },
+    "needs_review": true,
+    "prompt": "You are tenpai on a good wait with a cheap hand (1 han 30 fu) and an opponent declares riichi. Compared with a mangan-value hand with the same wait, what changes?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "You should accept more danger with the cheap hand"
+      },
+      {
+        "id": "b",
+        "text": "You should accept less danger with the cheap hand"
+      },
+      {
+        "id": "c",
+        "text": "Nothing changes"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The cheaper the hand, the less you gain from pushing, so you should accept less danger. A mangan hand justifies more risk. This is a rule of thumb.",
+    "difficulty": "advanced",
+    "tags": [
+      "judgment",
+      "push-fold"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "tenpai"
+    ]
+  },
+  {
+    "id": "q-defense-049",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "original",
+      "citation": "Strategy judgment written for this app; not from a rulebook or textbook. Needs a strong player's review."
+    },
+    "needs_review": true,
+    "prompt": "Three tiles are left in the live wall. You are one tile from tenpai with no value, and an opponent is in riichi. What is the usual best plan?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push"
+      },
+      {
+        "id": "b",
+        "text": "Fold"
+      }
+    ],
+    "correct": "b",
+    "explanation": "With so few draws left, your hand is unlikely to even reach tenpai, so the risk is usually not worth it. The exhaustive-draw payment is small compared with a deal-in.",
+    "difficulty": "advanced",
+    "tags": [
+      "judgment",
+      "push-fold"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "exhaustive-draw"
+    ]
+  },
+  {
+    "id": "q-defense-050",
+    "topic": "train.t6.push-fold",
+    "source": {
+      "kind": "original",
+      "citation": "Strategy judgment written for this app; not from a rulebook or textbook. Needs a strong player's review."
+    },
+    "needs_review": true,
+    "prompt": "You are the dealer and tenpai with a cheap hand. A non-dealer declares riichi. Which factor most favors pushing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "You are the dealer, so a win is worth more and you keep the deal"
+      },
+      {
+        "id": "b",
+        "text": "Dealers can not be furiten"
+      },
+      {
+        "id": "c",
+        "text": "Nothing: the dealer should always fold"
+      }
+    ],
+    "correct": "a",
+    "explanation": "A dealer win pays 6 × base on a ron and keeps the deal, so a dealer hand is worth more than the same non-dealer hand. That dealer bonus favors pushing. Judgment: it also depends on how safe your tiles are.",
+    "difficulty": "advanced",
+    "tags": [
+      "judgment",
+      "push-fold"
+    ],
+    "glossary_refs": [
+      "push-fold",
+      "dealer",
+      "renchan"
+    ]
+  }
+]

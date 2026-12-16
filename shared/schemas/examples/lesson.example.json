@@ -1,0 +1,15 @@
+{
+  "id": "learn-1-tiles-and-suits",
+  "topic": "learn.1",
+  "source": { "kind": "unverified", "citation": "Example only; not checked against docs/RULES.md (R1 not done)." },
+  "needs_review": true,
+  "title": "Tiles and suits",
+  "order": 1,
+  "unlocks_after": null,
+  "introduces_terms": [],
+  "steps": [
+    { "type": "text", "markdown": "Riichi uses three number suits and one group of honor tiles. There are four copies of each tile." },
+    { "type": "tiles", "hand": "123456789m", "caption": "One full run of a number suit, 1 through 9 of characters.", "interactive": false },
+    { "type": "check", "question_id": "tiles-copies-per-tile" }
+  ]
+}

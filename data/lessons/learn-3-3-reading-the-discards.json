@@ -1,0 +1,54 @@
+{
+  "id": "learn-3-3-reading-the-discards",
+  "topic": "learn.3",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §3.4 Discard pool, §8 Gameplay. The last text step (what discards hint at) is general strategy, not from the rules: needs_review.",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": true,
+  "title": "Reading the discard piles",
+  "order": 10,
+  "unlocks_after": "learn-3-2-dead-wall-and-dora-indicators",
+  "introduces_terms": [
+    "discard-pile"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Every discarded tile goes face up on the table in front of the player who threw it, in the order it was thrown, six to a row. These four collections are the **discard piles** (the official rules say \"discard pool\"). Everyone can see all of them."
+    },
+    {
+      "type": "tiles",
+      "discards": "9s1m2p3z7s4m1p6s8m2s9p3s",
+      "caption": "An opponent's discard pile, first discard first: two rows of six."
+    },
+    {
+      "type": "text",
+      "markdown": "Only the most recent discard can be called, and nobody can call their own discard."
+    },
+    {
+      "type": "text",
+      "markdown": "Discards are public. Every tile you can see, in your hand and in the piles, is a tile you cannot draw. This is the counting habit from lesson 1.2."
+    },
+    {
+      "type": "tiles",
+      "hand": "77s2m4p5p",
+      "discards": "9s1m7s3z",
+      "interactive": true,
+      "caption": "You hold two 7 of bamboo, and one more 7 of bamboo is face up in a discard pile."
+    },
+    {
+      "type": "text",
+      "markdown": "Discards also hint at a player's plans: the tiles they throw away are often tiles they do not need. Reading those hints is a skill you will train later."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-3-3-count-unseen"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-3-3-callable"
+    }
+  ]
+}

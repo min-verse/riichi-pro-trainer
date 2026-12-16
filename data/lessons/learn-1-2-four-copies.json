@@ -1,0 +1,55 @@
+{
+  "id": "learn-1-2-four-copies",
+  "topic": "learn.1",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §4.1 Tiles, §3.3 Hand; docs/RULES.md §18",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Four copies of every tile",
+  "order": 2,
+  "unlocks_after": "learn-1-1-suits-and-honors",
+  "introduces_terms": [
+    "tile-kind",
+    "hand"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Each of the 34 different tiles exists in **four copies**, so a full set has 34 × 4 = 136 tiles. A **tile kind** is one of those 34 different tiles, like the 5 of circles. Its four identical tiles are its copies."
+    },
+    {
+      "type": "tiles",
+      "hand": "5555p",
+      "interactive": true,
+      "caption": "All four copies of the 5 of circles. There is no fifth."
+    },
+    {
+      "type": "text",
+      "markdown": "The tiles a player holds are their **hand**: 13 tiles, or 14 for a moment during a turn (module 3 explains turns)."
+    },
+    {
+      "type": "tiles",
+      "hand": "12m4455p7778s123z",
+      "caption": "A hand of 13 tiles."
+    },
+    {
+      "type": "text",
+      "markdown": "Counting copies is one of the most useful habits in mahjong. If you hold three 7 of bamboo, at most one more can exist anywhere."
+    },
+    {
+      "type": "tiles",
+      "hand": "777s",
+      "caption": "Three 7 of bamboo in hand: only one more is left in the whole set."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-1-2-copies"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-1-2-count-left"
+    }
+  ]
+}

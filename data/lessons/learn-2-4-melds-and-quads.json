@@ -1,0 +1,76 @@
+{
+  "id": "learn-2-4-melds-and-quads",
+  "topic": "learn.2",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §3.2 Groups, §3.3 Hands, §8.7 Making a quad; docs/RULES.md §2",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Melds, quads and open hands",
+  "order": 7,
+  "unlocks_after": "learn-2-3-chiitoitsu-kokushi",
+  "introduces_terms": [
+    "draw",
+    "discard",
+    "call",
+    "meld",
+    "concealed",
+    "quad",
+    "closed-hand",
+    "open-hand"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "During play you **draw** a new tile and then **discard** a tile, placing it face up on the table. Sometimes you may take another player's discard instead of drawing. That is a **call**."
+    },
+    {
+      "type": "text",
+      "markdown": "A group made with a called tile is a **meld**. It lies face up, with the called tile turned sideways to show it came from another player. A group made only from tiles you drew yourself is **concealed**."
+    },
+    {
+      "type": "tiles",
+      "hand": "456p789s11122z",
+      "melds": [
+        {
+          "type": "chi",
+          "tiles": "123m",
+          "called_from": "left"
+        }
+      ],
+      "caption": "The meld 123m was made with a called tile, so it lies face up. The rest of the hand is concealed: 456p, 789s, 111z and the pair 22z."
+    },
+    {
+      "type": "text",
+      "markdown": "A **quad** is four identical tiles. It counts as one group even though it has four tiles; the player takes one extra tile to make up for it (module 3 shows from where). A quad made only from drawn tiles is announced to everyone, but it is still concealed."
+    },
+    {
+      "type": "tiles",
+      "hand": "456p789s11122z",
+      "melds": [
+        {
+          "type": "ankan",
+          "tiles": "1111m"
+        }
+      ],
+      "caption": "A concealed quad of 1m (two tiles face down), then 456p, 789s, 111z and the pair 22z."
+    },
+    {
+      "type": "text",
+      "markdown": "A hand with no melds is a **closed hand**. A hand with at least one meld is an **open hand**. A concealed quad is not a meld, so a hand with one is still closed."
+    },
+    {
+      "type": "text",
+      "markdown": "This matters because some patterns need a closed hand, and some are worth less when the hand is open."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-2-4-open"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-2-4-concealed-quad"
+    }
+  ]
+}

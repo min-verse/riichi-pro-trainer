@@ -1,0 +1,240 @@
+[
+  {
+    "id": "q-learn-3-1-hand-size",
+    "topic": "learn.3",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8 Gameplay; docs/RULES.md §18",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "It is your turn and you have just drawn a tile. How many tiles are in your hand? (Ignore the extra tiles of quads.)",
+    "choices": [
+      {
+        "id": "a",
+        "text": "12"
+      },
+      {
+        "id": "b",
+        "text": "13"
+      },
+      {
+        "id": "c",
+        "text": "14"
+      },
+      {
+        "id": "d",
+        "text": "15"
+      }
+    ],
+    "correct": "c",
+    "explanation": "You hold 13 tiles between turns. After drawing you hold 14, then you discard one to get back to 13.",
+    "difficulty": "beginner",
+    "tags": [
+      "turn",
+      "hand"
+    ],
+    "glossary_refs": [
+      "hand",
+      "draw"
+    ]
+  },
+  {
+    "id": "q-learn-3-1-exhaustive-draw",
+    "topic": "learn.3",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §9 End of a hand, §9.2 Exhaustive draw",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "When does a hand end in an exhaustive draw?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When the live wall has no tiles left and nobody wins on the last discard"
+      },
+      {
+        "id": "b",
+        "text": "When a player holds 14 tiles"
+      },
+      {
+        "id": "c",
+        "text": "When all four copies of one tile have been discarded"
+      },
+      {
+        "id": "d",
+        "text": "When the dead wall runs out"
+      }
+    ],
+    "correct": "a",
+    "explanation": "If nobody wins on the discard after the last tile of the live wall, the hand ends in an exhaustive draw.",
+    "difficulty": "beginner",
+    "tags": [
+      "wall",
+      "exhaustive-draw"
+    ],
+    "glossary_refs": [
+      "live-wall",
+      "exhaustive-draw"
+    ]
+  },
+  {
+    "id": "q-learn-3-2-dead-wall-size",
+    "topic": "learn.3",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.4 Dead wall, §8.13",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "How many tiles are in the dead wall?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "4"
+      },
+      {
+        "id": "b",
+        "text": "7"
+      },
+      {
+        "id": "c",
+        "text": "14"
+      },
+      {
+        "id": "d",
+        "text": "34"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The dead wall is the last 14 tiles of the wall.",
+    "difficulty": "beginner",
+    "tags": [
+      "wall",
+      "dead-wall"
+    ],
+    "glossary_refs": [
+      "dead-wall"
+    ]
+  },
+  {
+    "id": "q-learn-3-2-dead-wall-use",
+    "topic": "learn.3",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.4 Dead wall, §8.13",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "What are the tiles of the dead wall used for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Dora indicators and replacement tiles for quads"
+      },
+      {
+        "id": "b",
+        "text": "Drawing during the last turns of a hand"
+      },
+      {
+        "id": "c",
+        "text": "Replacing any tile a player dislikes"
+      },
+      {
+        "id": "d",
+        "text": "Nothing: they are set aside and never touched"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Dead wall tiles are used only as dora indicators and as replacement tiles for quads.",
+    "difficulty": "beginner",
+    "tags": [
+      "wall",
+      "dead-wall"
+    ],
+    "glossary_refs": [
+      "dead-wall",
+      "replacement-tile"
+    ]
+  },
+  {
+    "id": "q-learn-3-3-count-unseen",
+    "topic": "learn.3",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: CopiesPerKind (tile.go)"
+    },
+    "needs_review": false,
+    "prompt": "You hold the tiles shown, and one more 7 of bamboo is face up in a discard pile. How many 7 of bamboo could still be unseen, in the wall or in other players' hands?",
+    "prompt_tiles": "77s2m4p5p",
+    "choices": [
+      {
+        "id": "a",
+        "text": "0"
+      },
+      {
+        "id": "b",
+        "text": "1"
+      },
+      {
+        "id": "c",
+        "text": "2"
+      },
+      {
+        "id": "d",
+        "text": "3"
+      }
+    ],
+    "correct": "b",
+    "explanation": "There are four 7 of bamboo: two in your hand and one in the discard pile leave one unseen.",
+    "difficulty": "beginner",
+    "tags": [
+      "discard-pile",
+      "counting"
+    ],
+    "glossary_refs": [
+      "discard-pile"
+    ]
+  },
+  {
+    "id": "q-learn-3-3-callable",
+    "topic": "learn.3",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8 Gameplay (calling)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "Which discard can a player call?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only the most recent discard of another player"
+      },
+      {
+        "id": "b",
+        "text": "Any discard from the last round"
+      },
+      {
+        "id": "c",
+        "text": "Any tile in any discard pile"
+      },
+      {
+        "id": "d",
+        "text": "Their own most recent discard"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Only the most recently discarded tile can be called, and a player cannot call their own discard.",
+    "difficulty": "beginner",
+    "tags": [
+      "discard-pile",
+      "call"
+    ],
+    "glossary_refs": [
+      "discard-pile",
+      "call"
+    ]
+  }
+]

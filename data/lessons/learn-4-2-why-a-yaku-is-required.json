@@ -1,0 +1,55 @@
+{
+  "id": "learn-4-2-why-a-yaku-is-required",
+  "topic": "learn.4",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §3.5 Scoring (yaku, han), §11.5.1, §11.5.6; docs/RULES.md §2. The advice in the last text step is a teaching suggestion, not a rule: needs_review.",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": true,
+  "title": "Your first yaku",
+  "order": 12,
+  "unlocks_after": "learn-4-1-complete-vs-winning",
+  "introduces_terms": [
+    "han",
+    "tanyao",
+    "yakuhai"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Every yaku is worth some **han**, the unit that measures a hand's value (module 6 counts it properly). Here are two of the easiest yaku."
+    },
+    {
+      "type": "text",
+      "markdown": "**Tanyao** (\"all simples\"): every tile in the hand is a simple, 2 to 8. It counts even when the hand is open, and it is worth 1 han."
+    },
+    {
+      "type": "tiles",
+      "hand": "234m567p345s678s55m",
+      "caption": "Tanyao: no terminals and no honors."
+    },
+    {
+      "type": "text",
+      "markdown": "**Yakuhai** (\"value honor\"): a triplet or quad of dragons is worth 1 han. (Some wind triplets count too; that comes later.)"
+    },
+    {
+      "type": "tiles",
+      "hand": "123m456p789s666z55m",
+      "highlight": "666z",
+      "caption": "Yakuhai: a triplet of Green dragon."
+    },
+    {
+      "type": "text",
+      "markdown": "Because a yaku is required, a complete shape alone never wins. A good habit is to pick a yaku to aim for from your very first tiles."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-4-2-tanyao"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-4-2-yakuhai"
+    }
+  ]
+}

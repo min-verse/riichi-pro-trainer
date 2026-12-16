@@ -1,0 +1,577 @@
+[
+  {
+    "id": "q-learn-6-1-kanchan",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Waits (waits.go)"
+    },
+    "needs_review": true,
+    "prompt": "Which tile completes this hand?",
+    "prompt_tiles": "24m123456p789s55z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tile A",
+        "tiles": "2m"
+      },
+      {
+        "id": "b",
+        "text": "Tile B",
+        "tiles": "3m"
+      },
+      {
+        "id": "c",
+        "text": "Tile C",
+        "tiles": "4m"
+      },
+      {
+        "id": "d",
+        "text": "Tile D",
+        "tiles": "5m"
+      }
+    ],
+    "correct": "b",
+    "explanation": "2m and 4m with a gap between them can only be completed by the tile in the gap: 3m.",
+    "difficulty": "beginner",
+    "tags": [
+      "waits",
+      "kanchan"
+    ],
+    "glossary_refs": [
+      "kanchan",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-learn-6-1-two-waits",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Waits (waits.go)"
+    },
+    "needs_review": true,
+    "prompt": "Which of these hands waits on two different tiles?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hand A",
+        "tiles": "24m123456p789s55z"
+      },
+      {
+        "id": "b",
+        "text": "Hand B",
+        "tiles": "23m123456p789s55z"
+      },
+      {
+        "id": "c",
+        "text": "Hand C",
+        "tiles": "5m123456p789s111z"
+      },
+      {
+        "id": "d",
+        "text": "Hand D",
+        "tiles": "12m123456p789s55z"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Hand B is a ryanmen wait on 1m and 4m. Hand A (kanchan), Hand C (tanki) and Hand D (penchan) each wait on one tile.",
+    "difficulty": "beginner",
+    "tags": [
+      "waits"
+    ],
+    "glossary_refs": [
+      "ryanmen",
+      "wait"
+    ]
+  },
+  {
+    "id": "q-learn-6-2-count",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Waits (waits.go)"
+    },
+    "needs_review": true,
+    "prompt": "How many different tiles complete this hand?",
+    "prompt_tiles": "2345678m123p789s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "correct": "c",
+    "explanation": "2m, 5m and 8m each complete it. 2345678m is a three-sided wait.",
+    "difficulty": "beginner",
+    "tags": [
+      "waits",
+      "sanmenchan"
+    ],
+    "glossary_refs": [
+      "multi-sided-wait"
+    ]
+  },
+  {
+    "id": "q-learn-6-2-not-a-wait",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Waits (waits.go)"
+    },
+    "needs_review": true,
+    "prompt": "Which of these tiles does NOT complete this hand?",
+    "prompt_tiles": "4445m123456p789s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tile A",
+        "tiles": "3m"
+      },
+      {
+        "id": "b",
+        "text": "Tile B",
+        "tiles": "5m"
+      },
+      {
+        "id": "c",
+        "text": "Tile C",
+        "tiles": "6m"
+      },
+      {
+        "id": "d",
+        "text": "Tile D",
+        "tiles": "4m"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Adding a 4m gives 44445m, which cannot be split into groups and a pair. The hand is waiting on 3m, 5m and 6m.",
+    "difficulty": "beginner",
+    "tags": [
+      "waits"
+    ],
+    "glossary_refs": [
+      "multi-sided-wait"
+    ]
+  },
+  {
+    "id": "q-learn-6-3-tenpai",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: IsTenpai (waits.go)"
+    },
+    "needs_review": true,
+    "prompt": "This hand has a called sequence 123p (not shown) plus the tiles shown. It has no yaku. Is it tenpai?",
+    "prompt_tiles": "23m456p789s55z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Tenpai depends only on the tiles: 1m or 4m would complete it. Yaku do not matter for tenpai.",
+    "difficulty": "beginner",
+    "tags": [
+      "tenpai",
+      "yaku"
+    ],
+    "glossary_refs": [
+      "tenpai",
+      "yakuless-tenpai"
+    ]
+  },
+  {
+    "id": "q-learn-6-3-can-ron",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Score, ErrNoYaku (score.go)"
+    },
+    "needs_review": true,
+    "prompt": "The same hand (with the called 123p) is waiting on 1m. An opponent discards a 1m. Can you win with ron?",
+    "prompt_tiles": "23m456p789s55z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The hand would be complete, but it has no yaku. Without a yaku it cannot win.",
+    "difficulty": "beginner",
+    "tags": [
+      "yaku",
+      "ron"
+    ],
+    "glossary_refs": [
+      "yaku",
+      "ron"
+    ]
+  },
+  {
+    "id": "q-learn-6-4-which-yaku",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Score (score.go)"
+    },
+    "needs_review": false,
+    "prompt": "This closed hand wins by ron with the last 5s as the winning tile. Which yaku does it have?",
+    "prompt_tiles": "123456789m234p55s",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ittsu"
+      },
+      {
+        "id": "b",
+        "text": "Sanshoku doujun"
+      },
+      {
+        "id": "c",
+        "text": "Toitoi"
+      },
+      {
+        "id": "d",
+        "text": "Chinitsu"
+      }
+    ],
+    "correct": "a",
+    "explanation": "123456789m is a full straight: 123, 456 and 789 in one suit.",
+    "difficulty": "beginner",
+    "tags": [
+      "yaku",
+      "ittsu"
+    ],
+    "glossary_refs": [
+      "ittsu"
+    ]
+  },
+  {
+    "id": "q-learn-6-4-open-han",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Score (score.go)"
+    },
+    "needs_review": false,
+    "prompt": "Ittsu is worth 2 han in a closed hand. How many han is it worth in the same hand if one of its groups was called?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "0"
+      },
+      {
+        "id": "b",
+        "text": "1"
+      },
+      {
+        "id": "c",
+        "text": "2"
+      },
+      {
+        "id": "d",
+        "text": "3"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Ittsu drops by 1 han when the hand is open. It is 1 han.",
+    "difficulty": "beginner",
+    "tags": [
+      "yaku",
+      "ittsu"
+    ],
+    "glossary_refs": [
+      "ittsu"
+    ]
+  },
+  {
+    "id": "q-learn-6-5-fu-closed",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Score, Result.Fu (score.go)"
+    },
+    "needs_review": false,
+    "prompt": "You declared riichi and win by ron on the 4s (completing 234s from 23s). How many fu is this closed hand?",
+    "prompt_tiles": "999p123m456m234s55m",
+    "choices": [
+      {
+        "id": "a",
+        "text": "30"
+      },
+      {
+        "id": "b",
+        "text": "38"
+      },
+      {
+        "id": "c",
+        "text": "40"
+      },
+      {
+        "id": "d",
+        "text": "50"
+      }
+    ],
+    "correct": "c",
+    "explanation": "20 base + 10 for a closed ron + 8 for the concealed triplet of 9p = 38, rounded up to 40.",
+    "difficulty": "beginner",
+    "tags": [
+      "fu"
+    ],
+    "glossary_refs": [
+      "fu"
+    ]
+  },
+  {
+    "id": "q-learn-6-5-fu-open",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Score, Result.Fu (score.go)"
+    },
+    "needs_review": false,
+    "prompt": "This hand also has an open sequence 234m (not shown). It wins by ron on the 8s (completing 678s from 67s). How many fu is it?",
+    "prompt_tiles": "567p345s678s55p",
+    "choices": [
+      {
+        "id": "a",
+        "text": "20"
+      },
+      {
+        "id": "b",
+        "text": "25"
+      },
+      {
+        "id": "c",
+        "text": "30"
+      },
+      {
+        "id": "d",
+        "text": "40"
+      }
+    ],
+    "correct": "c",
+    "explanation": "The hand has only sequences and no extra fu. An open hand like this would be 20, but the rules give open pinfu 30 fu.",
+    "difficulty": "beginner",
+    "tags": [
+      "fu"
+    ],
+    "glossary_refs": [
+      "fu"
+    ]
+  },
+  {
+    "id": "q-learn-6-6-ron",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: BaseValue, Pay (score.go)"
+    },
+    "needs_review": false,
+    "prompt": "A non-dealer wins by ron with 3 han 40 fu. How many points does the discarder pay?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2,600"
+      },
+      {
+        "id": "b",
+        "text": "3,900"
+      },
+      {
+        "id": "c",
+        "text": "5,200"
+      },
+      {
+        "id": "d",
+        "text": "8,000"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Base points 40 × 2^5 = 1,280. A non-dealer ron is 4 × 1,280 = 5,120, rounded up to 5,200.",
+    "difficulty": "beginner",
+    "tags": [
+      "payments"
+    ],
+    "glossary_refs": [
+      "base-points",
+      "dealer"
+    ]
+  },
+  {
+    "id": "q-learn-6-6-tsumo",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: BaseValue, Pay (score.go)"
+    },
+    "needs_review": false,
+    "prompt": "A non-dealer wins by tsumo with 3 han 40 fu. What do the others pay?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1,300 each from the non-dealers, 2,600 from the dealer"
+      },
+      {
+        "id": "b",
+        "text": "1,300 from everyone"
+      },
+      {
+        "id": "c",
+        "text": "2,600 each from the non-dealers, 1,300 from the dealer"
+      },
+      {
+        "id": "d",
+        "text": "5,200 from the dealer"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Base 1,280. Each non-dealer pays 1 × base (1,300) and the dealer pays 2 × base (2,600).",
+    "difficulty": "beginner",
+    "tags": [
+      "payments"
+    ],
+    "glossary_refs": [
+      "base-points",
+      "dealer"
+    ]
+  },
+  {
+    "id": "q-learn-6-6-kiriage",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: BaseValue, Pay (score.go)"
+    },
+    "needs_review": false,
+    "prompt": "A non-dealer wins by ron with 4 han 30 fu. How many points does the discarder pay?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "7,700"
+      },
+      {
+        "id": "b",
+        "text": "7,800"
+      },
+      {
+        "id": "c",
+        "text": "8,000"
+      },
+      {
+        "id": "d",
+        "text": "12,000"
+      }
+    ],
+    "correct": "c",
+    "explanation": "30 × 2^6 = 1,920, which is rounded up to a mangan base of 2,000 (kiriage). 4 × 2,000 = 8,000.",
+    "difficulty": "beginner",
+    "tags": [
+      "payments",
+      "kiriage"
+    ],
+    "glossary_refs": [
+      "kiriage",
+      "mangan"
+    ]
+  },
+  {
+    "id": "q-learn-6-7-liable-tsumo",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Score with Liability (yaku.go, score.go)"
+    },
+    "needs_review": false,
+    "prompt": "The dealer wins Big Dragons by tsumo. The liable player fed the last dragon. How much does the liable player pay?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "16,000"
+      },
+      {
+        "id": "b",
+        "text": "32,000"
+      },
+      {
+        "id": "c",
+        "text": "48,000"
+      },
+      {
+        "id": "d",
+        "text": "96,000"
+      }
+    ],
+    "correct": "c",
+    "explanation": "A yakuman dealer tsumo is 3 × 16,000 = 48,000. The liable player pays all of it instead of 16,000 each from three players.",
+    "difficulty": "beginner",
+    "tags": [
+      "liability"
+    ],
+    "glossary_refs": [
+      "liability",
+      "yakuman"
+    ]
+  },
+  {
+    "id": "q-learn-6-7-ron-split",
+    "topic": "learn.6",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Score with Liability (yaku.go, score.go)"
+    },
+    "needs_review": false,
+    "prompt": "The same dealer wins Big Dragons by ron on a different player's discard. The liable player fed the last dragon. How much does the discarder pay?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "16,000"
+      },
+      {
+        "id": "b",
+        "text": "24,000"
+      },
+      {
+        "id": "c",
+        "text": "32,000"
+      },
+      {
+        "id": "d",
+        "text": "48,000"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The 48,000 is split equally between the liable player and the discarder: 24,000 each.",
+    "difficulty": "beginner",
+    "tags": [
+      "liability"
+    ],
+    "glossary_refs": [
+      "liability",
+      "yakuman"
+    ]
+  }
+]

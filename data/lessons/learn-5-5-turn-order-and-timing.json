@@ -1,0 +1,48 @@
+{
+  "id": "learn-5-5-turn-order-and-timing",
+  "topic": "learn.5",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §8.1 Timing for declarations, §8.2 Precedence; docs/RULES.md §1, §9",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Who gets the discard?",
+  "order": 19,
+  "unlocks_after": "learn-5-4-furiten-and-the-last-tile",
+  "introduces_terms": [
+    "call-priority"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Several players may want the same discard. The rules decide in a fixed order. From highest to lowest: **tsumo**, then **ron** (the caller nearest the discarder in turn order), then the first caller, then triplet or quad, then sequence."
+    },
+    {
+      "type": "text",
+      "markdown": "Only one player can win a hand. If two or three players call ron on the same tile, only the one closest to the discarder in turn order wins, however fast the others were."
+    },
+    {
+      "type": "text",
+      "markdown": "If two players call the same tile for a group at about the same time, a triplet or quad beats a sequence. If the calls were clearly apart, the first call wins."
+    },
+    {
+      "type": "tiles",
+      "discards": "9m2z5p",
+      "highlight": "5p",
+      "caption": "Only the most recent discard (highlighted) can be called."
+    },
+    {
+      "type": "text",
+      "markdown": "The newest discard stays callable until the next player draws. Once that player has touched the wall, it is too late."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-5-5-double-ron"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-5-5-pon-vs-chi"
+    }
+  ]
+}

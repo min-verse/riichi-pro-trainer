@@ -1,0 +1,2196 @@
+[
+  {
+    "id": "tile",
+    "topic": "learn.1",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.1, §4.1; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "tile",
+    "aliases": [
+      "pai"
+    ],
+    "definition": "One of the 136 pieces used in the game. There are 34 different kinds, four copies of each."
+  },
+  {
+    "id": "suit",
+    "topic": "learn.1",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.1",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "suit",
+    "definition": "One of the three groups of numbered tiles: characters (m), circles (p) and bamboo (s). Each suit runs from 1 to 9.",
+    "example_tiles": "123456789m",
+    "see_also": [
+      "tile",
+      "honor"
+    ]
+  },
+  {
+    "id": "honor",
+    "topic": "learn.1",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.1",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "honor",
+    "aliases": [
+      "honor"
+    ],
+    "definition": "A tile with no number: one of the four winds or three dragons. Written with the letter z in tile codes.",
+    "example_tiles": "1234567z",
+    "see_also": [
+      "wind",
+      "dragon"
+    ]
+  },
+  {
+    "id": "wind",
+    "topic": "learn.1",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.1",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "wind",
+    "definition": "An honor tile: East (1z), South (2z), West (3z) or North (4z). Winds also name seats and rounds.",
+    "example_tiles": "1234z",
+    "see_also": [
+      "seat-wind",
+      "round-wind"
+    ]
+  },
+  {
+    "id": "dragon",
+    "topic": "learn.1",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.1",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "dragon",
+    "definition": "An honor tile: White (5z), Green (6z) or Red (7z). A triplet of dragons is always a value honor.",
+    "example_tiles": "567z",
+    "see_also": [
+      "yakuhai"
+    ]
+  },
+  {
+    "id": "tile-kind",
+    "topic": "learn.1",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §4.1; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "tile kind",
+    "definition": "One of the 34 different tiles, such as the 5 of circles. Each kind has four copies.",
+    "see_also": [
+      "tile"
+    ]
+  },
+  {
+    "id": "hand",
+    "topic": "learn.1",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.3, §8",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "hand",
+    "definition": "The tiles a player holds: 13 between turns and 14 during a turn (not counting the extra tile of any quad).",
+    "see_also": [
+      "draw",
+      "discard"
+    ]
+  },
+  {
+    "id": "terminal",
+    "topic": "learn.1",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.1",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "terminal",
+    "native": "老頭牌",
+    "aliases": [
+      "routouhai"
+    ],
+    "definition": "A 1 or a 9 of a suit: six tile kinds. Honors are not terminals.",
+    "example_tiles": "19m19p19s",
+    "see_also": [
+      "simple"
+    ]
+  },
+  {
+    "id": "simple",
+    "topic": "learn.1",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.1",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "simple",
+    "aliases": [
+      "inside tile",
+      "chunchan"
+    ],
+    "definition": "A numbered tile from 2 to 8. WRC calls simples \"inside tiles\".",
+    "example_tiles": "2345678m",
+    "see_also": [
+      "terminal",
+      "tanyao"
+    ]
+  },
+  {
+    "id": "group",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "group",
+    "aliases": [
+      "set",
+      "mentsu"
+    ],
+    "definition": "A sequence, a triplet or a quad. A pair is not a group. Also called a set.",
+    "see_also": [
+      "sequence",
+      "triplet",
+      "quad",
+      "pair"
+    ]
+  },
+  {
+    "id": "sequence",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "sequence",
+    "native": "順子",
+    "aliases": [
+      "shuntsu",
+      "run"
+    ],
+    "definition": "Three consecutive numbers of one suit, such as 345p. It never wraps from 9 to 1 and honors cannot form one.",
+    "example_tiles": "345p",
+    "see_also": [
+      "group"
+    ]
+  },
+  {
+    "id": "triplet",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "triplet",
+    "native": "刻子",
+    "aliases": [
+      "koutsu"
+    ],
+    "definition": "Three identical tiles, such as 555s or 777z.",
+    "example_tiles": "555s",
+    "see_also": [
+      "group"
+    ]
+  },
+  {
+    "id": "pair",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "pair",
+    "aliases": [
+      "jantou",
+      "eyes"
+    ],
+    "definition": "Two identical tiles. Every complete hand of the standard shape has exactly one.",
+    "example_tiles": "77z",
+    "see_also": [
+      "group",
+      "complete-hand"
+    ]
+  },
+  {
+    "id": "complete-hand",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.3; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "complete hand",
+    "aliases": [
+      "valid hand"
+    ],
+    "definition": "A hand whose 14 tiles divide into four groups and a pair, or form seven pairs or thirteen orphans. WRC calls this shape a \"valid hand\". It still needs a yaku to win.",
+    "example_tiles": "123m456p789s11122z",
+    "see_also": [
+      "winning-hand",
+      "chiitoitsu",
+      "kokushi"
+    ]
+  },
+  {
+    "id": "chiitoitsu",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.3, §11.5; docs/RULES.md §2, §3",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "chiitoitsu",
+    "native": "七対子",
+    "aliases": [
+      "seven pairs"
+    ],
+    "definition": "Seven pairs: seven different pairs. Four copies of one tile are not two pairs. It is a yaku worth 2 han, closed only, and always 25 fu.",
+    "example_tiles": "1133m5599p1122s44z",
+    "see_also": [
+      "complete-hand"
+    ]
+  },
+  {
+    "id": "kokushi",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.3, §11.5.6; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "kokushi musou",
+    "native": "国士無双",
+    "aliases": [
+      "kokushi",
+      "thirteen orphans"
+    ],
+    "definition": "Thirteen orphans: one of each of the 13 terminals and honors plus one extra copy of any of them. A yakuman, closed only.",
+    "example_tiles": "119m19p19s1234567z",
+    "see_also": [
+      "yakuman",
+      "terminal"
+    ]
+  },
+  {
+    "id": "draw",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "draw",
+    "native": "ツモ",
+    "definition": "Taking the next tile from the wall at the start of your turn.",
+    "see_also": [
+      "discard",
+      "wall"
+    ]
+  },
+  {
+    "id": "discard",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.1",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "discard",
+    "native": "打牌",
+    "definition": "Placing a tile face up in front of you to end your turn. Only the most recent discard can be called.",
+    "see_also": [
+      "discard-pile",
+      "call"
+    ]
+  },
+  {
+    "id": "call",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.1–8.7; docs/RULES.md §1",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "call",
+    "definition": "Taking another player's newest discard to make a group (chi, pon or kan), or to win (ron).",
+    "see_also": [
+      "chi",
+      "pon",
+      "kan",
+      "ron"
+    ]
+  },
+  {
+    "id": "meld",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.2, §8.12",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "meld",
+    "native": "副露",
+    "aliases": [
+      "fuuro"
+    ],
+    "definition": "A group made with a called tile. It lies face up, with the called tile sideways to show whom it came from.",
+    "example_tiles": "345m",
+    "see_also": [
+      "concealed",
+      "open-hand"
+    ]
+  },
+  {
+    "id": "concealed",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.2, §8.7.3",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "concealed",
+    "aliases": [
+      "anko"
+    ],
+    "definition": "A group made only from tiles you drew yourself, kept in your hand. A concealed quad is announced but still concealed.",
+    "see_also": [
+      "meld",
+      "closed-hand"
+    ]
+  },
+  {
+    "id": "quad",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.2, §8.7",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "quad",
+    "native": "槓子",
+    "aliases": [
+      "kantsu"
+    ],
+    "definition": "Four identical tiles. It counts as one group, and the player takes a replacement tile from the dead wall.",
+    "example_tiles": "1111m",
+    "see_also": [
+      "kan",
+      "replacement-tile"
+    ]
+  },
+  {
+    "id": "closed-hand",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.3, §8.7.3",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "closed hand",
+    "native": "門前",
+    "aliases": [
+      "menzen",
+      "concealed hand"
+    ],
+    "definition": "A hand with no melded groups. A concealed quad does not open it. Some yaku, such as riichi, need a closed hand.",
+    "see_also": [
+      "open-hand"
+    ]
+  },
+  {
+    "id": "open-hand",
+    "topic": "learn.2",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.3",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "open hand",
+    "aliases": [
+      "opened hand"
+    ],
+    "definition": "A hand with at least one meld made by calling a tile. Some yaku are lost or worth less.",
+    "see_also": [
+      "closed-hand",
+      "meld"
+    ]
+  },
+  {
+    "id": "wall",
+    "topic": "learn.3",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.4, §7",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "wall",
+    "native": "牌山",
+    "definition": "The 136 tiles shuffled and stacked face down in a square at the start of a hand. Players draw from it.",
+    "see_also": [
+      "live-wall",
+      "dead-wall"
+    ]
+  },
+  {
+    "id": "live-wall",
+    "topic": "learn.3",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.4",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "live wall",
+    "definition": "The part of the wall that players draw from during a hand. The last 14 tiles of the wall are the dead wall.",
+    "see_also": [
+      "wall",
+      "dead-wall"
+    ]
+  },
+  {
+    "id": "exhaustive-draw",
+    "topic": "learn.3",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §9.2; docs/RULES.md §10",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "exhaustive draw",
+    "native": "荒牌平局",
+    "aliases": [
+      "ryuukyoku",
+      "draw"
+    ],
+    "definition": "A hand that ends because the live wall is empty and nobody won on the last discard. Noten players pay tenpai players.",
+    "see_also": [
+      "tenpai-payment",
+      "honba"
+    ]
+  },
+  {
+    "id": "dead-wall",
+    "topic": "learn.3",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.4, §8.13",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "dead wall",
+    "native": "王牌",
+    "aliases": [
+      "wanpai"
+    ],
+    "definition": "The last 14 tiles of the wall. They are used only as dora indicators and as replacement tiles for quads.",
+    "see_also": [
+      "dora-indicator",
+      "replacement-tile"
+    ]
+  },
+  {
+    "id": "dora-indicator",
+    "topic": "learn.3",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §7.5, §8.13; docs/RULES.md §8",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "dora indicator",
+    "native": "ドラ表示牌",
+    "definition": "A face-up tile of the dead wall. The tile after it (its successor) is the dora. One is shown at the start of each hand and another for every quad.",
+    "see_also": [
+      "dora",
+      "kan-dora"
+    ]
+  },
+  {
+    "id": "replacement-tile",
+    "topic": "learn.3",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.7, §8.13",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "replacement tile",
+    "native": "嶺上牌",
+    "aliases": [
+      "rinshan tile"
+    ],
+    "definition": "The extra tile a player takes from the dead wall after making a quad.",
+    "see_also": [
+      "quad"
+    ]
+  },
+  {
+    "id": "discard-pile",
+    "topic": "learn.3",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.4, §8",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "discard pile",
+    "native": "河",
+    "aliases": [
+      "discard pool",
+      "river",
+      "kawa"
+    ],
+    "definition": "The tiles a player has discarded, face up in front of them, six to a row, in the order thrown. WRC calls it the discard pool.",
+    "see_also": [
+      "discard"
+    ]
+  },
+  {
+    "id": "yaku",
+    "topic": "learn.4",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.5, §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "yaku",
+    "native": "役",
+    "definition": "A scoring pattern the rules recognize. A hand needs at least one yaku to win. Dora are not a yaku.",
+    "see_also": [
+      "winning-hand",
+      "han"
+    ]
+  },
+  {
+    "id": "winning-hand",
+    "topic": "learn.4",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.3",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "winning hand",
+    "native": "和了形",
+    "definition": "A complete (valid) hand with at least one yaku.",
+    "see_also": [
+      "yaku",
+      "complete-hand"
+    ]
+  },
+  {
+    "id": "han",
+    "topic": "learn.4",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.5, §11.2; docs/RULES.md §4",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "han",
+    "native": "翻",
+    "definition": "The unit of a hand's value from yaku and dora. Each han roughly doubles the base points.",
+    "see_also": [
+      "fu",
+      "base-points"
+    ]
+  },
+  {
+    "id": "tanyao",
+    "topic": "learn.4",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "tanyao",
+    "native": "断幺九",
+    "aliases": [
+      "all inside",
+      "kuitan (open)"
+    ],
+    "definition": "All simples: every tile is a 2 to 8. 1 han, allowed in an open hand.",
+    "example_tiles": "234m567p345s678s55m",
+    "see_also": [
+      "simple"
+    ]
+  },
+  {
+    "id": "yakuhai",
+    "topic": "learn.4",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "yakuhai",
+    "native": "役牌",
+    "aliases": [
+      "value honor"
+    ],
+    "definition": "Value honors: a triplet or quad of a dragon, of your seat wind or of the round wind. 1 han each. A double wind scores twice.",
+    "example_tiles": "666z",
+    "see_also": [
+      "dragon",
+      "seat-wind",
+      "round-wind"
+    ]
+  },
+  {
+    "id": "dora",
+    "topic": "learn.4",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.5, §11.4; docs/RULES.md §8",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "dora",
+    "native": "ドラ",
+    "definition": "A bonus tile worth 1 han each in your hand, chosen by a dora indicator. It is not a yaku, so it never lets a hand win on its own.",
+    "example_tiles": "5s",
+    "see_also": [
+      "dora-indicator",
+      "yaku"
+    ]
+  },
+  {
+    "id": "kan-dora",
+    "topic": "learn.4",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.7, §8.13, §11.4; docs/RULES.md §8",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "kan dora",
+    "native": "カンドラ",
+    "aliases": [
+      "kandora"
+    ],
+    "definition": "An extra dora indicator revealed for every quad. WRC reveals it for every kind of quad, before the quad-maker discards.",
+    "see_also": [
+      "dora",
+      "ura-dora"
+    ]
+  },
+  {
+    "id": "ura-dora",
+    "topic": "learn.4",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.13, §11.4; docs/RULES.md §7, §8",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "ura dora",
+    "native": "裏ドラ",
+    "aliases": [
+      "uradora"
+    ],
+    "definition": "The indicators hidden under the dora indicators, revealed only when a player who declared riichi wins. Each matching tile adds 1 han.",
+    "see_also": [
+      "riichi",
+      "dora"
+    ]
+  },
+  {
+    "id": "tenpai",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §9.2; docs/RULES.md §10",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "tenpai",
+    "native": "聴牌",
+    "aliases": [
+      "ready hand",
+      "waiting"
+    ],
+    "definition": "A hand that is one tile away from complete. At an exhaustive draw tenpai players are paid by noten players.",
+    "see_also": [
+      "noten",
+      "wait"
+    ]
+  },
+  {
+    "id": "riichi",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.9; docs/RULES.md §7",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "riichi",
+    "native": "立直",
+    "definition": "Declaring a closed tenpai hand: say \"riichi\", discard sideways and pay a 1,000-point deposit. The hand can no longer change. 1 han, and it enables ura dora.",
+    "see_also": [
+      "dama",
+      "riichi-deposit",
+      "ura-dora"
+    ]
+  },
+  {
+    "id": "dama",
+    "topic": "learn.5",
+    "source": {
+      "kind": "original",
+      "citation": "Community term; WRC Rules 2025 does not use it. Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "dama",
+    "native": "默聴",
+    "aliases": [
+      "damaten",
+      "silent tenpai"
+    ],
+    "definition": "A tenpai hand that does not declare riichi. It needs another yaku to win.",
+    "see_also": [
+      "riichi"
+    ]
+  },
+  {
+    "id": "riichi-deposit",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.9, §9.1, §9.2; docs/RULES.md §7",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "riichi deposit",
+    "aliases": [
+      "riichi stick",
+      "stick"
+    ],
+    "definition": "The 1,000-point stick placed on the table when declaring riichi. The next winner collects all deposits. Sticks left at the end of the game go to no one.",
+    "see_also": [
+      "riichi"
+    ]
+  },
+  {
+    "id": "chi",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.5; docs/RULES.md §18",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "chi",
+    "native": "チー",
+    "aliases": [
+      "chii"
+    ],
+    "definition": "Calling the discard of the player on your left to make a sequence. WRC writes \"chii\".",
+    "see_also": [
+      "pon",
+      "kan",
+      "call"
+    ]
+  },
+  {
+    "id": "pon",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.6",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "pon",
+    "native": "ポン",
+    "definition": "Calling any player's discard to make a triplet.",
+    "see_also": [
+      "chi",
+      "kan"
+    ]
+  },
+  {
+    "id": "kan",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.7",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "kan",
+    "native": "カン",
+    "aliases": [
+      "daiminkan",
+      "shouminkan",
+      "ankan"
+    ],
+    "definition": "Declaring a quad: called (from a discard), promoted (a fourth tile added to a pon) or concealed. Each takes a replacement tile and reveals a kan dora indicator.",
+    "see_also": [
+      "quad",
+      "kan-dora"
+    ]
+  },
+  {
+    "id": "swap-calling",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.3; docs/RULES.md §1, §18",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "swap-calling",
+    "native": "喰い替え",
+    "aliases": [
+      "kuikae"
+    ],
+    "definition": "Forbidden: after a call, discarding the same tile you called, or after a chi the tile at the other end of the sequence.",
+    "see_also": [
+      "chi",
+      "pon"
+    ]
+  },
+  {
+    "id": "ron",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "ron",
+    "native": "ロン",
+    "definition": "Winning on another player's discard. The winning tile stays in the discards.",
+    "see_also": [
+      "tsumo",
+      "furiten"
+    ]
+  },
+  {
+    "id": "tsumo",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.10",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "tsumo",
+    "native": "ツモ",
+    "aliases": [
+      "self-draw"
+    ],
+    "definition": "Winning on a tile you drew yourself. Self-draw.",
+    "see_also": [
+      "ron"
+    ]
+  },
+  {
+    "id": "winning-tile",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.10, §8.11",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "winning tile",
+    "definition": "The tile that completes the hand, drawn by tsumo or taken by ron.",
+    "see_also": [
+      "tsumo",
+      "ron"
+    ]
+  },
+  {
+    "id": "furiten",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "furiten",
+    "native": "振聴",
+    "definition": "The state of having missed a win: a furiten player cannot win on any discard (ron), but can still tsumo. There are three kinds: permanent (a winning tile is in your own discards), temporary and riichi.",
+    "see_also": [
+      "temporary-furiten",
+      "riichi-furiten"
+    ]
+  },
+  {
+    "id": "temporary-furiten",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "temporary furiten",
+    "definition": "Furiten caused by not calling ron on a discard that would have completed your hand. It lasts until your next draw or call.",
+    "see_also": [
+      "furiten",
+      "riichi-furiten"
+    ]
+  },
+  {
+    "id": "riichi-furiten",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "riichi furiten",
+    "definition": "A player who declared riichi and then becomes temporarily furiten stays furiten for the rest of the hand.",
+    "see_also": [
+      "furiten",
+      "riichi"
+    ]
+  },
+  {
+    "id": "call-priority",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.2; docs/RULES.md §1, §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "call priority",
+    "aliases": [
+      "head bump",
+      "atamahane"
+    ],
+    "definition": "When several players want one discard: tsumo, then ron (nearest the discarder in turn order wins), then first caller, then triplet or quad over sequence. Only one player wins a hand.",
+    "see_also": [
+      "ron",
+      "pon",
+      "chi"
+    ]
+  },
+  {
+    "id": "wait",
+    "topic": "learn.6",
+    "source": {
+      "kind": "original",
+      "citation": "Standard community term; not defined in WRC Rules 2025. Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "wait",
+    "native": "待ち",
+    "aliases": [
+      "machi"
+    ],
+    "definition": "A tile that would complete a tenpai hand.",
+    "see_also": [
+      "tenpai"
+    ]
+  },
+  {
+    "id": "ryanmen",
+    "topic": "learn.6",
+    "source": {
+      "kind": "original",
+      "citation": "Standard community term; not defined in WRC Rules 2025. Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "ryanmen",
+    "native": "両面",
+    "aliases": [
+      "open wait",
+      "two-sided wait"
+    ],
+    "definition": "A two-sided wait: two consecutive tiles waiting on both ends, such as 23 waiting on 1 and 4.",
+    "example_tiles": "23m",
+    "see_also": [
+      "sanmenchan",
+      "kanchan"
+    ]
+  },
+  {
+    "id": "kanchan",
+    "topic": "learn.6",
+    "source": {
+      "kind": "original",
+      "citation": "Standard community term; not defined in WRC Rules 2025. Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "kanchan",
+    "native": "嵌張",
+    "aliases": [
+      "closed wait"
+    ],
+    "definition": "A middle wait: two tiles with a gap, such as 24 waiting only on 3. Worth 2 fu.",
+    "example_tiles": "24m",
+    "see_also": [
+      "penchan"
+    ]
+  },
+  {
+    "id": "penchan",
+    "topic": "learn.6",
+    "source": {
+      "kind": "original",
+      "citation": "Standard community term; not defined in WRC Rules 2025. Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "penchan",
+    "native": "辺張",
+    "aliases": [
+      "edge wait"
+    ],
+    "definition": "An edge wait: 12 waiting only on 3, or 89 waiting only on 7. Worth 2 fu.",
+    "example_tiles": "12m",
+    "see_also": [
+      "kanchan"
+    ]
+  },
+  {
+    "id": "shanpon",
+    "topic": "learn.6",
+    "source": {
+      "kind": "original",
+      "citation": "Standard community term; not defined in WRC Rules 2025. Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "shanpon",
+    "native": "双碰",
+    "aliases": [
+      "dual pair wait"
+    ],
+    "definition": "A wait on two pairs, either of which can become a triplet.",
+    "example_tiles": "1122m",
+    "see_also": [
+      "tanki"
+    ]
+  },
+  {
+    "id": "tanki",
+    "topic": "learn.6",
+    "source": {
+      "kind": "original",
+      "citation": "Standard community term; not defined in WRC Rules 2025. Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "tanki",
+    "native": "単騎",
+    "aliases": [
+      "pair wait"
+    ],
+    "definition": "A single-tile wait: one lone tile waiting for its twin to form the pair. Worth 2 fu.",
+    "example_tiles": "5m",
+    "see_also": [
+      "shanpon"
+    ]
+  },
+  {
+    "id": "sanmenchan",
+    "topic": "learn.6",
+    "source": {
+      "kind": "original",
+      "citation": "Standard community term; not defined in WRC Rules 2025. Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "sanmenchan",
+    "native": "三面張",
+    "aliases": [
+      "three-sided wait"
+    ],
+    "definition": "A wait on three different tiles, such as 2345678 waiting on 2, 5 and 8.",
+    "example_tiles": "2345678m",
+    "see_also": [
+      "multi-sided-wait",
+      "ryanmen"
+    ]
+  },
+  {
+    "id": "multi-sided-wait",
+    "topic": "learn.6",
+    "source": {
+      "kind": "original",
+      "citation": "Standard community term; not defined in WRC Rules 2025. Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "multi-sided wait",
+    "definition": "A hand waiting on more than the obvious tile, such as 3456 waiting on 3 and 6, or 4445 waiting on 3, 5 and 6.",
+    "example_tiles": "3456m",
+    "see_also": [
+      "sanmenchan",
+      "wait"
+    ]
+  },
+  {
+    "id": "noten",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §9.2; docs/RULES.md §10",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "noten",
+    "native": "不聴",
+    "definition": "Not tenpai. At an exhaustive draw noten players pay the tenpai players.",
+    "see_also": [
+      "tenpai",
+      "tenpai-payment"
+    ]
+  },
+  {
+    "id": "yakuless-tenpai",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §2 Abstract, §9.2; docs/RULES.md §1, §10",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "yakuless tenpai",
+    "native": "形式聴牌",
+    "aliases": [
+      "keishiki tenpai"
+    ],
+    "definition": "A tenpai hand with no yaku. It cannot win by ron, but counts as tenpai at an exhaustive draw in WRC.",
+    "see_also": [
+      "tenpai"
+    ]
+  },
+  {
+    "id": "seat-wind",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.5, §9.5; docs/RULES.md §11",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "seat wind",
+    "native": "自風",
+    "aliases": [
+      "jikaze"
+    ],
+    "definition": "The wind of your seat this hand (East for the dealer). A triplet of it is a yaku.",
+    "see_also": [
+      "round-wind",
+      "dealer"
+    ]
+  },
+  {
+    "id": "round-wind",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.5, §9.6; docs/RULES.md §11",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "round wind",
+    "native": "場風",
+    "aliases": [
+      "bakaze",
+      "prevalent wind"
+    ],
+    "definition": "The wind of the current round: East in the East round, South in the South round. A triplet of it is a yaku.",
+    "see_also": [
+      "seat-wind"
+    ]
+  },
+  {
+    "id": "menzen-tsumo",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "menzen tsumo",
+    "native": "門前清自摸和",
+    "aliases": [
+      "fully concealed hand"
+    ],
+    "definition": "Winning by tsumo with a closed hand. 1 han.",
+    "see_also": [
+      "tsumo",
+      "closed-hand"
+    ]
+  },
+  {
+    "id": "pinfu",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "pinfu",
+    "native": "平和",
+    "definition": "A closed hand of four sequences and a non-value pair won on a two-sided wait. 1 han; 20 fu by tsumo and 30 fu by ron.",
+    "see_also": [
+      "ryanmen"
+    ]
+  },
+  {
+    "id": "iipeikou",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "iipeikou",
+    "native": "一盃口",
+    "definition": "Twin sequences: two identical sequences of one suit. 1 han, closed only.",
+    "example_tiles": "112233m",
+    "see_also": [
+      "ryanpeikou"
+    ]
+  },
+  {
+    "id": "ittsu",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "ittsu",
+    "native": "一気通貫",
+    "definition": "Full straight: 123, 456 and 789 of one suit. 2 han closed, 1 han open.",
+    "example_tiles": "123456789m"
+  },
+  {
+    "id": "sanshoku-doujun",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "sanshoku doujun",
+    "native": "三色同順",
+    "definition": "Mixed sequences: the same sequence in all three suits. 2 han closed, 1 han open.",
+    "example_tiles": "123m123p123s"
+  },
+  {
+    "id": "toitoi",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "toitoi",
+    "native": "対々和",
+    "aliases": [
+      "all triplets"
+    ],
+    "definition": "All triplets: four triplets or quads and a pair. 2 han.",
+    "see_also": [
+      "sanankou"
+    ]
+  },
+  {
+    "id": "honitsu",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "honitsu",
+    "native": "混一色",
+    "aliases": [
+      "half flush"
+    ],
+    "definition": "Half flush: tiles of one suit plus honors. 3 han closed, 2 han open.",
+    "see_also": [
+      "chinitsu"
+    ]
+  },
+  {
+    "id": "chinitsu",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "chinitsu",
+    "native": "清一色",
+    "aliases": [
+      "full flush",
+      "perfect flush"
+    ],
+    "definition": "Full flush: tiles of one suit only. 6 han closed, 5 han open.",
+    "see_also": [
+      "honitsu"
+    ]
+  },
+  {
+    "id": "fu",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.3; docs/RULES.md §3",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "fu",
+    "native": "符",
+    "aliases": [
+      "minipoints"
+    ],
+    "definition": "Minipoints from the shape of a hand: 20 for winning, plus extras for closed ron, tsumo, waits, triplets, quads and value pairs; rounded up to 10 (seven pairs is 25).",
+    "see_also": [
+      "han",
+      "base-points"
+    ]
+  },
+  {
+    "id": "base-points",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.2; docs/RULES.md §4, §5",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "base points",
+    "native": "基本点",
+    "definition": "The value from which payments are made: fu × 2^(han + 2), capped at limits. Ron is 4× base (6× for the dealer), rounded up to 100.",
+    "see_also": [
+      "fu",
+      "han",
+      "mangan"
+    ]
+  },
+  {
+    "id": "dealer",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.5, §9.5; docs/RULES.md §5, §11",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "dealer",
+    "native": "親",
+    "aliases": [
+      "oya",
+      "East"
+    ],
+    "definition": "The player in the East seat this hand. The dealer wins and pays more, and stays dealer after a win.",
+    "see_also": [
+      "renchan",
+      "seat-wind"
+    ]
+  },
+  {
+    "id": "mangan",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.2; docs/RULES.md §4",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "mangan",
+    "native": "満貫",
+    "definition": "The first limit hand, base 2,000: 5 han, or 4 han 40 fu and up, 3 han 70 fu and up, plus kiriage (4 han 30 fu, 3 han 60 fu). 8,000 for a non-dealer ron.",
+    "see_also": [
+      "kiriage",
+      "haneman"
+    ]
+  },
+  {
+    "id": "haneman",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.2; docs/RULES.md §4",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "haneman",
+    "native": "跳満",
+    "definition": "Limit hand of 6–7 han, base 3,000 (12,000 non-dealer ron).",
+    "see_also": [
+      "mangan",
+      "baiman"
+    ]
+  },
+  {
+    "id": "baiman",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.2; docs/RULES.md §4",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "baiman",
+    "native": "倍満",
+    "definition": "Limit hand of 8–10 han, base 4,000 (16,000 non-dealer ron).",
+    "see_also": [
+      "haneman",
+      "sanbaiman"
+    ]
+  },
+  {
+    "id": "sanbaiman",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.2; docs/RULES.md §4",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "sanbaiman",
+    "native": "三倍満",
+    "definition": "Limit hand of 11–12 han, base 6,000 (24,000 non-dealer ron).",
+    "see_also": [
+      "baiman",
+      "yonbaiman"
+    ]
+  },
+  {
+    "id": "yonbaiman",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.2; docs/RULES.md §4",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "yonbaiman",
+    "native": "数え役満",
+    "aliases": [
+      "counted yakuman"
+    ],
+    "definition": "A hand of 13 or more han without a yakuman yaku, base 8,000: the same as one yakuman, but it never stacks with one.",
+    "see_also": [
+      "yakuman"
+    ]
+  },
+  {
+    "id": "kiriage",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §2, §11.2; docs/RULES.md §4",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "kiriage mangan",
+    "native": "切り上げ満貫",
+    "aliases": [
+      "kiriage"
+    ],
+    "definition": "A base of 1,920 is rounded up to 2,000, so 4 han 30 fu and 3 han 60 fu count as mangan. On in WRC.",
+    "see_also": [
+      "mangan"
+    ]
+  },
+  {
+    "id": "yakuman",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.2, §11.5.6; docs/RULES.md §2, §4",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "yakuman",
+    "native": "役満",
+    "definition": "A hand worth a fixed 8,000 base: 32,000 non-dealer ron, 48,000 dealer ron. Different yakuman stack.",
+    "see_also": [
+      "yonbaiman",
+      "liability"
+    ]
+  },
+  {
+    "id": "liability",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §9.1.1, §11.2.1–11.2.2; docs/RULES.md §5",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "liability",
+    "native": "包",
+    "aliases": [
+      "pao"
+    ],
+    "definition": "Payment responsibility for feeding the last group of Big Dragons, Big Winds or Four Quads. On tsumo the liable player pays everything; on ron they split with the discarder.",
+    "see_also": [
+      "pao",
+      "yakuman"
+    ]
+  },
+  {
+    "id": "pao",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §9.1.1, §11.2.1–11.2.2; docs/RULES.md §5",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "pao",
+    "native": "包",
+    "aliases": [
+      "pao liability"
+    ],
+    "definition": "The Japanese name for liability: the player who feeds the last set of Big Dragons, Big Winds or Four Quads pays for the winner's yakuman.",
+    "see_also": [
+      "liability"
+    ]
+  },
+  {
+    "id": "oya-kaburi",
+    "topic": "learn.6",
+    "source": {
+      "kind": "unverified",
+      "citation": "Not in WRC Rules 2025 or docs/RULES.md. Only informal Japanese game-site glossaries were found (web search 2026-12-15); no rulebook confirms the meaning."
+    },
+    "needs_review": true,
+    "term": "oya kaburi",
+    "native": "親かぶり",
+    "aliases": [
+      "oya-kaburi",
+      "dealer pays double"
+    ],
+    "definition": "Said when the dealer pays the double share of a non-dealer's tsumo, a bigger loss than the other players. This meaning comes from informal Japanese glossaries only: confirm before use.",
+    "see_also": [
+      "dealer",
+      "base-points"
+    ]
+  },
+  {
+    "id": "ippatsu",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "ippatsu",
+    "native": "一発",
+    "definition": "Winning before your next discard after declaring riichi, with no calls or quads in between. 1 han.",
+    "see_also": [
+      "riichi"
+    ]
+  },
+  {
+    "id": "ryanpeikou",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "ryanpeikou",
+    "native": "二盃口",
+    "definition": "Double twin sequences: two pairs of identical sequences. 3 han, closed only; does not combine with iipeikou or seven pairs.",
+    "see_also": [
+      "iipeikou"
+    ]
+  },
+  {
+    "id": "sanankou",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "sanankou",
+    "native": "三暗刻",
+    "definition": "Three concealed triplets. 2 han. A triplet completed by ron counts as melded.",
+    "see_also": [
+      "suuankou",
+      "toitoi"
+    ]
+  },
+  {
+    "id": "suuankou",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "suuankou",
+    "native": "四暗刻",
+    "definition": "Four concealed triplets: won by tsumo, or by ron on the pair. Yakuman, closed only.",
+    "see_also": [
+      "sanankou"
+    ]
+  },
+  {
+    "id": "suukantsu",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "suukantsu",
+    "native": "四槓子",
+    "definition": "Four quads. Yakuman; liability may apply.",
+    "see_also": [
+      "liability"
+    ]
+  },
+  {
+    "id": "daisangen",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "daisangen",
+    "native": "大三元",
+    "aliases": [
+      "big dragons"
+    ],
+    "definition": "Big Dragons: triplets of all three dragons. Yakuman; liability may apply.",
+    "example_tiles": "555z666z777z",
+    "see_also": [
+      "liability"
+    ]
+  },
+  {
+    "id": "daisuushii",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.5; docs/RULES.md §2",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "daisuushii",
+    "native": "大四喜",
+    "aliases": [
+      "big winds"
+    ],
+    "definition": "Big Winds: triplets of all four winds. Yakuman, a single one in WRC; liability may apply.",
+    "see_also": [
+      "liability"
+    ]
+  },
+  {
+    "id": "red-five",
+    "topic": "learn.4",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §1, §16"
+    },
+    "needs_review": false,
+    "term": "red five",
+    "native": "赤ドラ",
+    "aliases": [
+      "aka dora"
+    ],
+    "definition": "A special red 5 tile counted as dora. Not used in WRC (optional only).",
+    "see_also": [
+      "dora"
+    ]
+  },
+  {
+    "id": "nagashi-mangan",
+    "topic": "learn.7",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §1, §10, §16"
+    },
+    "needs_review": false,
+    "term": "nagashi mangan",
+    "native": "流し満貫",
+    "definition": "A hand ending in an exhaustive draw, paid as a mangan when all your discards are terminals and honors. Not used in WRC.",
+    "see_also": [
+      "exhaustive-draw"
+    ]
+  },
+  {
+    "id": "hanchan",
+    "topic": "learn.7",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §5, §9.6; docs/RULES.md §13",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "hanchan",
+    "native": "半荘",
+    "definition": "A full game: an East round followed by a South round. There is no West round.",
+    "see_also": [
+      "round"
+    ]
+  },
+  {
+    "id": "round",
+    "topic": "learn.7",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §9.6; docs/RULES.md §11",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "round",
+    "native": "局",
+    "aliases": [
+      "kyoku"
+    ],
+    "definition": "Four hands (more with repeats) ending when the first dealer becomes dealer again. Written East 1–4 and South 1–4.",
+    "see_also": [
+      "hanchan"
+    ]
+  },
+  {
+    "id": "renchan",
+    "topic": "learn.7",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §9.5; docs/RULES.md §11",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "renchan",
+    "native": "連荘",
+    "definition": "The dealer stays dealer: after a dealer win, or an exhaustive draw with the dealer tenpai.",
+    "see_also": [
+      "honba",
+      "dealer"
+    ]
+  },
+  {
+    "id": "honba",
+    "topic": "learn.7",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §9.4; docs/RULES.md §6",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "honba",
+    "native": "本場",
+    "aliases": [
+      "continuance counter"
+    ],
+    "definition": "Continuance counters. One is added after a dealer win or any exhaustive draw, all are removed when a non-dealer wins. Each is worth 300 to a ron winner, or 100 from each payer on tsumo.",
+    "see_also": [
+      "renchan"
+    ]
+  },
+  {
+    "id": "tenpai-payment",
+    "topic": "learn.7",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §9.2; docs/RULES.md §10",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "tenpai payment",
+    "native": "ノーテン罰符",
+    "aliases": [
+      "noten payment",
+      "noten bappu"
+    ],
+    "definition": "At an exhaustive draw noten players pay 3,000 in total to the tenpai players, split equally. Honba do not change it.",
+    "see_also": [
+      "noten",
+      "tenpai"
+    ]
+  },
+  {
+    "id": "abortive-draw",
+    "topic": "learn.7",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §9; docs/RULES.md §1, §10",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "abortive draw",
+    "native": "途中流局",
+    "definition": "A hand ended early by a special situation. Many rulesets have them; WRC has none.",
+    "see_also": [
+      "exhaustive-draw"
+    ]
+  },
+  {
+    "id": "temporary-east",
+    "topic": "learn.7",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §6.2.1; docs/RULES.md §12",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "temporary East",
+    "aliases": [
+      "kari-oya"
+    ],
+    "definition": "In the traditional seat draw, the seat found by the first dice roll, used to deal out the winds.",
+    "see_also": [
+      "hanchan"
+    ]
+  },
+  {
+    "id": "agari-yame",
+    "topic": "learn.7",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §10; docs/RULES.md §1, §13",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "agari yame",
+    "native": "あがりやめ",
+    "definition": "Letting a winning dealer end the game early when leading in the last hand. WRC does not allow it.",
+    "see_also": [
+      "renchan"
+    ]
+  },
+  {
+    "id": "bankruptcy",
+    "topic": "learn.7",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §9.3; docs/RULES.md §13",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "bankruptcy",
+    "native": "飛び",
+    "aliases": [
+      "tobi"
+    ],
+    "definition": "Ending the game when a player goes below zero. Not used in WRC: play continues with negative scores.",
+    "see_also": [
+      "hanchan"
+    ]
+  },
+  {
+    "id": "chonbo",
+    "topic": "learn.7",
+    "source": {
+      "kind": "unverified",
+      "citation": "docs/RULES.md §18 only says chonbo resets the hand and that penalties are in WRC Penalties 2025, which has not been summarized."
+    },
+    "needs_review": true,
+    "term": "chonbo",
+    "native": "錯和",
+    "definition": "A penalised mistake such as a false win declaration. WRC resets the hand; the penalties are in a separate document not yet summarized in RULES.md.",
+    "see_also": [
+      "hanchan"
+    ]
+  },
+  {
+    "id": "placement",
+    "topic": "learn.8",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §14, §15"
+    },
+    "needs_review": false,
+    "term": "placement",
+    "native": "順位",
+    "aliases": [
+      "rank"
+    ],
+    "definition": "A player's rank (1st to 4th) at the end of the game, by score. Tied players share the ranks.",
+    "see_also": [
+      "uma"
+    ]
+  },
+  {
+    "id": "starting-points",
+    "topic": "learn.8",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §14"
+    },
+    "needs_review": false,
+    "term": "starting points",
+    "native": "原点",
+    "aliases": [
+      "genten"
+    ],
+    "definition": "The score every player starts with: 30,000 in WRC.",
+    "see_also": [
+      "return-points"
+    ]
+  },
+  {
+    "id": "return-points",
+    "topic": "learn.8",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §14"
+    },
+    "needs_review": false,
+    "term": "return points",
+    "native": "返し",
+    "aliases": [
+      "kaeshi",
+      "break-even"
+    ],
+    "definition": "The break-even score used when computing the final result: 30,000 in WRC.",
+    "see_also": [
+      "starting-points"
+    ]
+  },
+  {
+    "id": "uma",
+    "topic": "learn.8",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §14, §15"
+    },
+    "needs_review": false,
+    "term": "uma",
+    "native": "ウマ",
+    "definition": "A bonus or penalty by placement, in P (1P = 1,000 points). WRC fixed uma: +15, +5, −5, −15. Tied players split the uma of their ranks.",
+    "see_also": [
+      "oka",
+      "hanchan-score",
+      "floating-uma"
+    ]
+  },
+  {
+    "id": "oka",
+    "topic": "learn.8",
+    "source": {
+      "kind": "original",
+      "citation": "docs/RULES.md §14 gives WRC oka = 0; the definition follows the engine (MatchSettings.OkaP). Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "oka",
+    "native": "オカ",
+    "definition": "A bonus for 1st place that arises when the return points are higher than the starting points. WRC has none (0).",
+    "see_also": [
+      "uma",
+      "return-points"
+    ]
+  },
+  {
+    "id": "hanchan-score",
+    "topic": "learn.8",
+    "source": {
+      "kind": "rules-doc",
+      "citation": "docs/RULES.md §14"
+    },
+    "needs_review": false,
+    "term": "hanchan score",
+    "definition": "(final score − 30,000) ÷ 1,000 + uma, unrounded, in P. Example: 41,200 in 1st gives +26.2P.",
+    "see_also": [
+      "uma"
+    ]
+  },
+  {
+    "id": "floating-uma",
+    "topic": "learn.8",
+    "source": {
+      "kind": "unverified",
+      "citation": "docs/RULES.md §17: informal Japanese sources only; no official table."
+    },
+    "needs_review": true,
+    "term": "floating uma",
+    "native": "浮きウマ",
+    "aliases": [
+      "sinking uma"
+    ],
+    "definition": "An uma that depends on how many players finish above the return points, not only on rank. Not part of WRC; the only table found comes from an informal source and none is enabled.",
+    "see_also": [
+      "uma"
+    ]
+  },
+  {
+    "id": "comeback",
+    "topic": "learn.8",
+    "source": {
+      "kind": "original",
+      "citation": "Community term; exam part 4 uses the idea (docs/EXAM.md). Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "comeback",
+    "definition": "A hand played to climb in the final placement, usually the minimum win that passes one player.",
+    "see_also": [
+      "direct-hit",
+      "placement"
+    ]
+  },
+  {
+    "id": "direct-hit",
+    "topic": "learn.8",
+    "source": {
+      "kind": "original",
+      "citation": "Standard community term; not defined in WRC Rules 2025. Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "direct hit",
+    "native": "直撃",
+    "definition": "Winning by ron from a specific player, usually the leader, so you gain what they lose.",
+    "see_also": [
+      "comeback"
+    ]
+  },
+  {
+    "id": "all-last",
+    "topic": "learn.8",
+    "source": {
+      "kind": "original",
+      "citation": "Community term; docs/RULES.md §23 uses it for the solver. Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "all last",
+    "native": "オーラス",
+    "aliases": [
+      "oorasu"
+    ],
+    "definition": "The final hand of the game. The solver assumes the game ends after it.",
+    "see_also": [
+      "comeback"
+    ]
+  },
+  {
+    "id": "safe-tile",
+    "topic": "train.t6",
+    "source": {
+      "kind": "original",
+      "citation": "Follows from WRC §8.11.2 furiten; term is not in WRC. Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "safe tile",
+    "native": "安牌",
+    "aliases": [
+      "genbutsu"
+    ],
+    "definition": "A tile that a certain opponent cannot win on, for example a tile they have already discarded, because they would be furiten on it.",
+    "see_also": [
+      "furiten"
+    ]
+  },
+  {
+    "id": "push-fold",
+    "topic": "train.t6",
+    "source": {
+      "kind": "original",
+      "citation": "Standard community term; not defined in WRC Rules 2025. Definition written for this app: needs_review."
+    },
+    "needs_review": true,
+    "term": "push/fold",
+    "definition": "The decision between continuing to attack (push) and giving up the hand to avoid a big loss (fold).",
+    "see_also": [
+      "safe-tile",
+      "riichi"
+    ]
+  },
+  {
+    "id": "double-wind",
+    "topic": "learn.6",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §11.3, §11.5; docs/RULES.md §2, §3",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "term": "double wind",
+    "native": "連風牌",
+    "aliases": [
+      "renpuuhai"
+    ],
+    "definition": "A wind that is both the seat wind and the round wind. Its triplet scores 2 han and its pair 2 fu in WRC.",
+    "see_also": [
+      "seat-wind",
+      "round-wind"
+    ]
+  },
+  {
+    "id": "karaten",
+    "topic": "learn.6",
+    "source": {
+      "kind": "unverified",
+      "citation": "docs/RULES.md §10 and §20: WRC Rules 2025 does not say."
+    },
+    "needs_review": true,
+    "term": "karaten",
+    "native": "空聴",
+    "aliases": [
+      "pure karaten"
+    ],
+    "definition": "A hand whose only winning tiles are ones you already hold all four of. Whether it counts as tenpai at an exhaustive draw is not settled; this app treats it as noten.",
+    "see_also": [
+      "noten",
+      "tenpai"
+    ]
+  }
+]

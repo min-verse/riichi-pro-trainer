@@ -1,0 +1,63 @@
+{
+  "id": "learn-4-1-complete-vs-winning",
+  "topic": "learn.4",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §3.3 Hands (valid hand, winning hand), §3.5 Scoring (yaku); docs/RULES.md §2",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Complete is not enough: you need a yaku",
+  "order": 11,
+  "unlocks_after": "learn-3-3-reading-the-discards",
+  "introduces_terms": [
+    "yaku",
+    "winning-hand"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "A complete hand is a good start, but it is not enough. To **win**, a hand also needs at least one **yaku**: a scoring pattern the rules recognize. Without a yaku you may not declare a win."
+    },
+    {
+      "type": "text",
+      "markdown": "A complete hand with at least one yaku is a **winning hand**. (The official rules call the shape alone a \"valid hand\" and note that a hand can be valid without having any yaku.)"
+    },
+    {
+      "type": "tiles",
+      "hand": "234567p345s55s",
+      "melds": [
+        {
+          "type": "pon",
+          "tiles": "999m",
+          "called_from": "left"
+        }
+      ],
+      "caption": "Complete: four groups and a pair, 14 tiles. But there is no yaku, so this hand cannot win."
+    },
+    {
+      "type": "tiles",
+      "hand": "234567p345s55s",
+      "melds": [
+        {
+          "type": "pon",
+          "tiles": "666z",
+          "called_from": "left"
+        }
+      ],
+      "caption": "Swap the meld for a triplet of Green dragon and the hand has a yaku (the next lessons name it). Now it can win."
+    },
+    {
+      "type": "text",
+      "markdown": "Two special hands come with a yaku of their own: seven pairs (chiitoitsu) and thirteen orphans (kokushi) are yaku themselves."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-4-1-which-wins"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-4-1-name"
+    }
+  ]
+}

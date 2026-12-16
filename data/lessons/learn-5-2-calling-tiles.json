@@ -1,0 +1,76 @@
+{
+  "id": "learn-5-2-calling-tiles",
+  "topic": "learn.5",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §8.3 Swap-calling, §8.5–8.7 Making groups, §8.12 Displaying groups; docs/RULES.md §1, §18",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Calling tiles: chi, pon and kan",
+  "order": 16,
+  "unlocks_after": "learn-5-1-riichi-and-dama",
+  "introduces_terms": [
+    "chi",
+    "pon",
+    "kan",
+    "swap-calling"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "You may take another player's newest discard to make a group. That is a call, and each kind of call has a name. **Chi**: a sequence, using a discard from the player on your left. **Pon**: a triplet, using a discard from any player. **Kan**: a quad."
+    },
+    {
+      "type": "tiles",
+      "hand": "456p789s11122z",
+      "melds": [
+        {
+          "type": "chi",
+          "tiles": "345m",
+          "called_from": "left"
+        }
+      ],
+      "caption": "Chi. The player on your left discarded 3m; you called it for 345m. The called tile lies sideways on the left, showing where it came from."
+    },
+    {
+      "type": "tiles",
+      "hand": "123m789s11122z",
+      "melds": [
+        {
+          "type": "pon",
+          "tiles": "555p",
+          "called_from": "across"
+        }
+      ],
+      "caption": "Pon. A discard from the player across from you made the triplet 555p. The sideways tile is in the middle."
+    },
+    {
+      "type": "text",
+      "markdown": "A kan comes in three kinds. Called: you take a discard and use three matching tiles from your hand. Promoted: you add the fourth tile to a triplet you already melded by pon. Concealed: all four come from your hand. Every kan takes a replacement tile from the dead wall and turns up a new kan dora indicator."
+    },
+    {
+      "type": "tiles",
+      "hand": "456p789s11122z",
+      "melds": [
+        {
+          "type": "ankan",
+          "tiles": "1111m"
+        }
+      ],
+      "caption": "A concealed quad of 1m: two of its tiles are turned face down."
+    },
+    {
+      "type": "text",
+      "markdown": "You cannot call a tile and put it straight back. **Swap-calling** is forbidden: right after a call you may not discard the same tile you called. After a chi you also may not discard the tile at the other end of the sequence. For example, call a 1 of circles for 123p and you may not discard the 4 of circles."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-5-2-which-chi"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-5-2-swap-call"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "learn-5-4-furiten-and-the-last-tile",
+  "topic": "learn.5",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Furiten",
+  "order": 18,
+  "unlocks_after": "learn-5-3-ron-and-tsumo",
+  "introduces_terms": [
+    "furiten"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "There is a catch to winning by ron. If you missed your chance to win, you are **furiten** and may not win on any discard."
+    },
+    {
+      "type": "text",
+      "markdown": "There are three ways to be furiten. **Furiten**: one of the tiles that would complete your hand is among your own earlier discards. **Temporary furiten**: you did not call ron on a discard that completed your hand; it lasts until your next draw or call. **Riichi furiten**: that happens after you declared riichi, and it lasts until the end of the hand."
+    },
+    {
+      "type": "tiles",
+      "hand": "123m456p789s1122z",
+      "discards": "9m1z4s",
+      "highlight": "1z",
+      "caption": "Your hand needs 1z or 2z. Your own discards (below) include a 1z, so you are furiten."
+    },
+    {
+      "type": "text",
+      "markdown": "A furiten player may not win on any discard, not even a tile that is not the one they discarded. They can still win by drawing the tile themselves (tsumo), call tiles to make groups, and declare quads and riichi."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-5-4-furiten-ron"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-5-4-tsumo"
+    }
+  ]
+}

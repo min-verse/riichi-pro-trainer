@@ -1,0 +1,64 @@
+{
+  "id": "learn-1-1-suits-and-honors",
+  "topic": "learn.1",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §3.1 Tiles, §4.1 Tiles; docs/RULES.md §2; tile code: shared/schemas/README.md",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Suits and honors",
+  "order": 1,
+  "unlocks_after": null,
+  "introduces_terms": [
+    "tile",
+    "suit",
+    "honor",
+    "wind",
+    "dragon"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Mahjong is played with **tiles**. Most tiles carry a number, and the numbered tiles come in three **suits**: characters, circles and bamboo. Each suit runs from 1 to 9."
+    },
+    {
+      "type": "tiles",
+      "hand": "123456789m123456789p123456789s",
+      "interactive": true,
+      "caption": "The 27 numbered tiles. First row: characters. Second row: circles. Third row: bamboo. Tap a tile to hear its name."
+    },
+    {
+      "type": "text",
+      "markdown": "To write tiles quickly, this app uses a short code: the digits, then one letter for the suit. `m` is characters, `p` is circles and `s` is bamboo. So `123m` is the 1, 2 and 3 of characters, and `5p` is the 5 of circles."
+    },
+    {
+      "type": "tiles",
+      "hand": "123m5p",
+      "caption": "`123m5p` is three characters tiles (1, 2, 3) and one circles tile (5)."
+    },
+    {
+      "type": "text",
+      "markdown": "The other tiles carry no number. They are **honor** tiles: four **wind** tiles (East, South, West, North) and three **dragon** tiles (White, Green, Red). In the code they use the letter `z`, numbered 1 to 7 in that order."
+    },
+    {
+      "type": "tiles",
+      "hand": "1234567z",
+      "highlight": "1234z",
+      "interactive": true,
+      "caption": "Honors: 1z East, 2z South, 3z West, 4z North (the winds, highlighted), then 5z White, 6z Green and 7z Red (the dragons)."
+    },
+    {
+      "type": "text",
+      "markdown": "That makes 9 + 9 + 9 + 7 = 34 different tiles."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-1-1-honor-tile"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-1-1-read-code"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ryanmen",
+  "topic": "learn.6",
+  "source": { "kind": "unverified", "citation": "Example only; not checked against docs/RULES.md (R1 not done)." },
+  "needs_review": true,
+  "term": "ryanmen",
+  "native": "両面",
+  "aliases": ["open wait", "two-sided wait"],
+  "definition": "A wait on two tiles that complete a sequence, such as 23 waiting on 1 and 4 of the same suit.",
+  "example_tiles": "23p",
+  "see_also": ["sanmenchan"]
+}

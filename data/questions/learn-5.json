@@ -1,0 +1,396 @@
+[
+  {
+    "id": "q-learn-5-1-who-may-riichi",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.9 Declaring riichi; docs/RULES.md §7",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "Which player can declare riichi?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hand A: closed, 13 tiles",
+        "tiles": "123m456p789s1122z"
+      },
+      {
+        "id": "b",
+        "text": "Hand B: closed, 13 tiles",
+        "tiles": "1357m2468p13579s"
+      },
+      {
+        "id": "c",
+        "text": "Hand C: one group, 123p, was called (not shown); the other 10 tiles are shown",
+        "tiles": "23m456p789s55z"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Riichi needs a closed hand that is tenpai. Hand A is one tile from complete. Hand B is nowhere near complete. Hand C is tenpai but open, because a group was called.",
+    "difficulty": "beginner",
+    "tags": [
+      "riichi"
+    ],
+    "glossary_refs": [
+      "riichi",
+      "tenpai",
+      "closed-hand"
+    ]
+  },
+  {
+    "id": "q-learn-5-1-after-riichi",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.9 Declaring riichi; docs/RULES.md §7",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "After you declare riichi, what may you do with your hand?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Swap any tile for a better one on each turn"
+      },
+      {
+        "id": "b",
+        "text": "Only discard the tile you draw, unless you win or make an allowed concealed quad"
+      },
+      {
+        "id": "c",
+        "text": "Call a discard to make a sequence"
+      },
+      {
+        "id": "d",
+        "text": "Take your deposit back whenever you like"
+      }
+    ],
+    "correct": "b",
+    "explanation": "A riichi hand is locked: you discard the drawn tile, declare a win, or make a concealed quad that does not change the hand. The deposit stays on the table.",
+    "difficulty": "beginner",
+    "tags": [
+      "riichi"
+    ],
+    "glossary_refs": [
+      "riichi",
+      "riichi-deposit"
+    ]
+  },
+  {
+    "id": "q-learn-5-2-which-chi",
+    "topic": "learn.5",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: tile model: a sequence from the called tile and two tiles in hand"
+    },
+    "needs_review": false,
+    "prompt": "The player on your left discards 5m. You hold the tiles shown. Which sequence can you make by calling it?",
+    "prompt_tiles": "34m88p",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sequence A",
+        "tiles": "345m"
+      },
+      {
+        "id": "b",
+        "text": "Sequence B",
+        "tiles": "456m"
+      },
+      {
+        "id": "c",
+        "text": "Sequence C",
+        "tiles": "567m"
+      },
+      {
+        "id": "d",
+        "text": "Sequence D",
+        "tiles": "555m"
+      }
+    ],
+    "correct": "a",
+    "explanation": "You hold 3m and 4m, so 5m completes 345m. 456m would need a 6m, 567m would need 6m and 7m, and 555m is a triplet.",
+    "difficulty": "beginner",
+    "tags": [
+      "chi"
+    ],
+    "glossary_refs": [
+      "chi"
+    ]
+  },
+  {
+    "id": "q-learn-5-2-swap-call",
+    "topic": "learn.5",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: tile model: swap-calling rule"
+    },
+    "needs_review": false,
+    "prompt": "You hold 4p and 5p. The player on your left discards 3p and you call it for the sequence 345p. Which discard is forbidden right after?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The 6 of circles",
+        "tiles": "6p"
+      },
+      {
+        "id": "b",
+        "text": "The 7 of circles",
+        "tiles": "7p"
+      },
+      {
+        "id": "c",
+        "text": "The 2 of circles",
+        "tiles": "2p"
+      },
+      {
+        "id": "d",
+        "text": "The 5 of characters",
+        "tiles": "5m"
+      }
+    ],
+    "correct": "a",
+    "explanation": "After a chi you may not discard the called tile (3p) or the tile at the other end of the sequence (6p). The other tiles are fine.",
+    "difficulty": "beginner",
+    "tags": [
+      "swap-calling",
+      "chi"
+    ],
+    "glossary_refs": [
+      "swap-calling",
+      "chi"
+    ]
+  },
+  {
+    "id": "q-learn-5-3-which-ron",
+    "topic": "learn.5",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Waits (waits.go)"
+    },
+    "needs_review": false,
+    "prompt": "You declared riichi with the tiles shown. Which discard lets you win?",
+    "prompt_tiles": "123m456p789s1122z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The 3z",
+        "tiles": "3z"
+      },
+      {
+        "id": "b",
+        "text": "The 2z",
+        "tiles": "2z"
+      },
+      {
+        "id": "c",
+        "text": "The 4z",
+        "tiles": "4z"
+      },
+      {
+        "id": "d",
+        "text": "The 5p",
+        "tiles": "5p"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Your hand needs a 1z or a 2z. Of the four discards only the 2z completes it.",
+    "difficulty": "beginner",
+    "tags": [
+      "ron"
+    ],
+    "glossary_refs": [
+      "ron",
+      "winning-tile"
+    ]
+  },
+  {
+    "id": "q-learn-5-3-name",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11 Winning by calling a tile; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "Another player discards the tile that completes your winning hand. What do you declare?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ron"
+      },
+      {
+        "id": "b",
+        "text": "Tsumo"
+      },
+      {
+        "id": "c",
+        "text": "Riichi"
+      },
+      {
+        "id": "d",
+        "text": "Pon"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Winning on another player's discard is ron. Tsumo is winning on a tile you drew yourself.",
+    "difficulty": "beginner",
+    "tags": [
+      "ron",
+      "tsumo"
+    ],
+    "glossary_refs": [
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-learn-5-4-furiten-ron",
+    "topic": "learn.5",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Waits (waits.go) against the player's own discards"
+    },
+    "needs_review": false,
+    "prompt": "You hold the tiles shown. Your own earlier discards include a 1z (East wind). An opponent now discards a 2z (South wind). Can you win on it?",
+    "prompt_tiles": "123m456p789s1122z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Your hand needs 1z or 2z, and you discarded a 1z earlier, so you are furiten. A furiten player cannot win on any discard, whichever tile it is.",
+    "difficulty": "beginner",
+    "tags": [
+      "furiten"
+    ],
+    "glossary_refs": [
+      "furiten"
+    ]
+  },
+  {
+    "id": "q-learn-5-4-tsumo",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.11.2 Furiten; docs/RULES.md §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "Which of these can a furiten player still do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Win by drawing the winning tile themselves"
+      },
+      {
+        "id": "b",
+        "text": "Win on any discard except the tile that makes them furiten"
+      },
+      {
+        "id": "c",
+        "text": "Win by robbing a quad"
+      },
+      {
+        "id": "d",
+        "text": "Win on a discard if they are quick enough"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Furiten blocks every win on another player's tile. Winning on your own draw is still allowed.",
+    "difficulty": "beginner",
+    "tags": [
+      "furiten"
+    ],
+    "glossary_refs": [
+      "furiten",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-learn-5-5-double-ron",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.2 Precedence; docs/RULES.md §1, §9",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "Two players both call ron on the same discard. Who wins the hand?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The caller closest to the discarder in turn order"
+      },
+      {
+        "id": "b",
+        "text": "The player who called first"
+      },
+      {
+        "id": "c",
+        "text": "Both players, each is paid in full"
+      },
+      {
+        "id": "d",
+        "text": "The player with the more valuable hand"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Only one player wins. The speed of the call and the hand values do not matter: the caller nearest the discarder in turn order wins.",
+    "difficulty": "beginner",
+    "tags": [
+      "call-priority"
+    ],
+    "glossary_refs": [
+      "call-priority",
+      "ron"
+    ]
+  },
+  {
+    "id": "q-learn-5-5-pon-vs-chi",
+    "topic": "learn.5",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §8.2 Precedence; docs/RULES.md §1",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "One player calls pon and another calls chi on the same discard, at about the same time. Whose call takes precedence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The pon"
+      },
+      {
+        "id": "b",
+        "text": "The chi"
+      },
+      {
+        "id": "c",
+        "text": "The player who is closer to the discarder"
+      },
+      {
+        "id": "d",
+        "text": "Neither: the discard is void"
+      }
+    ],
+    "correct": "a",
+    "explanation": "When calls are about simultaneous, a triplet or quad takes precedence over a sequence.",
+    "difficulty": "beginner",
+    "tags": [
+      "call-priority"
+    ],
+    "glossary_refs": [
+      "call-priority",
+      "pon",
+      "chi"
+    ]
+  }
+]

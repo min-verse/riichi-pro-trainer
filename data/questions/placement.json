@@ -1,0 +1,2638 @@
+[
+  {
+    "id": "q-placement-001",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 4, riichi sticks on the table 1. Scores: South 24,600, West 44,100, You (North) 26,700, East (dealer) 23,600. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by tsumo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 han (haneman)"
+      },
+      {
+        "id": "b",
+        "text": "3 han 50 fu"
+      },
+      {
+        "id": "c",
+        "text": "8 han (baiman)"
+      },
+      {
+        "id": "d",
+        "text": "3 han 60 fu (mangan)"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 26,700 points (hanchan +1.7P). Step 2, what the win does: Tsumo: each opponent pays their share plus 100 per honba, and you take every riichi stick. Step 3, the answer: 6 han (haneman) pays 3000/6000 before honba (400 points of honba and 1,000 points of sticks are added). The scores become South 21,200, West 40,700, You (North) 40,900, East (dealer) 17,200 and you have 40,900 against 40,700 for the player you must beat, ahead by 200. Step 4, a smaller hand fails: 3 han 60 fu (mangan) would leave the scores at South 22,200, West 41,700, You (North) 36,900, East (dealer) 19,200, where you have 36,900 against 41,700 for the player you must beat, short by 4,800. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:min-tsumo",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:24600,44100,26700,23600",
+      "honba:4",
+      "sticks:1",
+      "hero:2",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-002",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 0, riichi sticks on the table 0. Scores: South 39,400, West 11,300, You (North) 30,900, East (dealer) 38,400. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by tsumo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 han (haneman)"
+      },
+      {
+        "id": "b",
+        "text": "3 han 40 fu"
+      },
+      {
+        "id": "c",
+        "text": "3 han 50 fu"
+      },
+      {
+        "id": "d",
+        "text": "3 han 60 fu (mangan)"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 30,900 points (hanchan -4.1P). Step 2, what the win does: Tsumo: each opponent pays their share plus 100 per honba, and you take every riichi stick. Step 3, the answer: 3 han 60 fu (mangan) pays 2000/4000 before honba (0 points of honba and 0 points of sticks are added). The scores become South 37,400, West 9,300, You (North) 38,900, East (dealer) 34,400 and you have 38,900 against 37,400 for the player you must beat, ahead by 1,500. Step 4, a smaller hand fails: 3 han 50 fu would leave the scores at South 37,800, West 9,700, You (North) 37,300, East (dealer) 35,200, where you have 37,300 against 37,800 for the player you must beat, short by 500. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:min-tsumo",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:39400,11300,30900,38400",
+      "honba:0",
+      "sticks:0",
+      "hero:2",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-003",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 0, riichi sticks on the table 2. Scores: You (South) 30,800, West 40,000, North 15,200, East (dealer) 32,000. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by tsumo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3 han 50 fu"
+      },
+      {
+        "id": "b",
+        "text": "2 han 60 fu"
+      },
+      {
+        "id": "c",
+        "text": "3 han 60 fu (mangan)"
+      },
+      {
+        "id": "d",
+        "text": "3 han 40 fu"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 30,800 points (hanchan -4.2P). Step 2, what the win does: Tsumo: each opponent pays their share plus 100 per honba, and you take every riichi stick. Step 3, the answer: 3 han 50 fu pays 1600/3200 before honba (0 points of honba and 2,000 points of sticks are added). The scores become You (South) 39,200, West 38,400, North 13,600, East (dealer) 28,800 and you have 39,200 against 38,400 for the player you must beat, ahead by 800. Step 4, a smaller hand fails: 3 han 40 fu would leave the scores at You (South) 38,000, West 38,700, North 13,900, East (dealer) 29,400, where you have 38,000 against 38,700 for the player you must beat, short by 700. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:min-tsumo",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:30800,40000,15200,32000",
+      "honba:0",
+      "sticks:2",
+      "hero:0",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-004",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 0, riichi sticks on the table 0. Scores: You (South) 41,100, West 45,300, North 29,100, East (dealer) 4,500. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by tsumo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2 han 50 fu"
+      },
+      {
+        "id": "b",
+        "text": "2 han 40 fu"
+      },
+      {
+        "id": "c",
+        "text": "2 han 60 fu"
+      },
+      {
+        "id": "d",
+        "text": "3 han 40 fu"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 41,100 points (hanchan +16.1P). Step 2, what the win does: Tsumo: each opponent pays their share plus 100 per honba, and you take every riichi stick. Step 3, the answer: 2 han 60 fu pays 1000/2000 before honba (0 points of honba and 0 points of sticks are added). The scores become You (South) 45,100, West 44,300, North 28,100, East (dealer) 2,500 and you have 45,100 against 44,300 for the player you must beat, ahead by 800. Step 4, a smaller hand fails: 2 han 50 fu would leave the scores at You (South) 44,300, West 44,500, North 28,300, East (dealer) 2,900, where you have 44,300 against 44,500 for the player you must beat, short by 200. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:min-tsumo",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:41100,45300,29100,4500",
+      "honba:0",
+      "sticks:0",
+      "hero:0",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-005",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 0, riichi sticks on the table 0. Scores: South 20,600, You (West) 31,900, North 39,200, East (dealer) 28,300. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by tsumo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3 han 60 fu (mangan)"
+      },
+      {
+        "id": "b",
+        "text": "3 han 40 fu"
+      },
+      {
+        "id": "c",
+        "text": "3 han 50 fu"
+      },
+      {
+        "id": "d",
+        "text": "2 han 60 fu"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 31,900 points (hanchan +6.9P). Step 2, what the win does: Tsumo: each opponent pays their share plus 100 per honba, and you take every riichi stick. Step 3, the answer: 3 han 50 fu pays 1600/3200 before honba (0 points of honba and 0 points of sticks are added). The scores become South 19,000, You (West) 38,300, North 37,600, East (dealer) 25,100 and you have 38,300 against 37,600 for the player you must beat, ahead by 700. Step 4, a smaller hand fails: 3 han 40 fu would leave the scores at South 19,300, You (West) 37,100, North 37,900, East (dealer) 25,700, where you have 37,100 against 37,900 for the player you must beat, short by 800. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:min-tsumo",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:20600,31900,39200,28300",
+      "honba:0",
+      "sticks:0",
+      "hero:1",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-006",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 0, riichi sticks on the table 1. Scores: South 9,000, West 52,000, North 13,000, You (East, dealer) 45,000. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: lose as little uma as possible, meaning the best uma and oka any single win can give you. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) that gets you that best uma and oka by tsumo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2 han 60 fu"
+      },
+      {
+        "id": "b",
+        "text": "1 han 100 fu"
+      },
+      {
+        "id": "c",
+        "text": "1 han 80 fu"
+      },
+      {
+        "id": "d",
+        "text": "1 han 90 fu"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 45,000 points (hanchan +20.0P). Step 2, what the win does: Tsumo: each opponent pays their share plus 100 per honba, and you take every riichi stick. Step 3, the answer: 1 han 100 fu pays 1600 all before honba (0 points of honba and 1,000 points of sticks are added). The scores become South 7,400, West 50,400, North 11,400, You (East, dealer) 50,800 and you finish place 1 with uma and oka +15.0P. Step 4, a smaller hand fails: 1 han 90 fu would leave the scores at South 7,500, West 50,500, North 11,500, You (East, dealer) 50,500, where you finish place 1 with uma and oka +10.0P. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-tsumo",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:9000,52000,13000,45000",
+      "honba:0",
+      "sticks:1",
+      "hero:3",
+      "goal:uma",
+      "ties:0",
+      "maxfu:0",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-007",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "East 2, honba 2, riichi sticks on the table 0. Scores: North 32,000, East (dealer) 28,600, South 39,000, You (West) 20,400. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie for that place counts. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by tsumo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "8 han (baiman)"
+      },
+      {
+        "id": "b",
+        "text": "3 han 60 fu (mangan)"
+      },
+      {
+        "id": "c",
+        "text": "6 han (haneman)"
+      },
+      {
+        "id": "d",
+        "text": "11 han (sanbaiman)"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 20,400 points (hanchan -24.6P). Step 2, what the win does: Tsumo: each opponent pays their share plus 100 per honba, and you take every riichi stick. Step 3, the answer: 8 han (baiman) pays 4000/8000 before honba (200 points of honba and 0 points of sticks are added). The scores become North 27,800, East (dealer) 20,400, South 34,800, You (West) 37,000 and you have 37,000 against 34,800 for the player you must beat, ahead by 2,200. Step 4, a smaller hand fails: 6 han (haneman) would leave the scores at North 28,800, East (dealer) 22,400, South 35,800, You (West) 33,000, where you have 33,000 against 35,800 for the player you must beat, short by 2,800. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-tsumo",
+      "match:wrc",
+      "round:E",
+      "hand:2",
+      "dealer:1",
+      "scores:32000,28600,39000,20400",
+      "honba:2",
+      "sticks:0",
+      "hero:3",
+      "goal:place1",
+      "ties:1",
+      "maxfu:0",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-008",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 3, honba 1, riichi sticks on the table 0. Scores: West 72,700, You (North) 5,300, East (dealer) 14,100, South 27,900. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: lose as little uma as possible, meaning the best uma and oka any single win can give you. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) that gets you that best uma and oka by tsumo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 han (haneman)"
+      },
+      {
+        "id": "b",
+        "text": "13 han (yonbaiman)"
+      },
+      {
+        "id": "c",
+        "text": "8 han (baiman)"
+      },
+      {
+        "id": "d",
+        "text": "11 han (sanbaiman)"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 5,300 points (hanchan -39.7P). Step 2, what the win does: Tsumo: each opponent pays their share plus 100 per honba, and you take every riichi stick. Step 3, the answer: 11 han (sanbaiman) pays 6000/12000 before honba (100 points of honba and 0 points of sticks are added). The scores become West 66,600, You (North) 29,600, East (dealer) 2,000, South 21,800 and you finish place 2 with uma and oka +5.0P. Step 4, a smaller hand fails: 8 han (baiman) would leave the scores at West 68,600, You (North) 21,600, East (dealer) 6,000, South 23,800, where you finish place 3 with uma and oka -5.0P. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-tsumo",
+      "match:wrc",
+      "round:S",
+      "hand:3",
+      "dealer:2",
+      "scores:72700,5300,14100,27900",
+      "honba:1",
+      "sticks:0",
+      "hero:1",
+      "goal:uma",
+      "ties:0",
+      "maxfu:0",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-009",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 1, honba 0, riichi sticks on the table 0. Scores: You (East, dealer) 21,000, South 40,400, West 23,200, North 35,400. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by tsumo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3 han 60 fu (mangan)"
+      },
+      {
+        "id": "b",
+        "text": "6 han (haneman)"
+      },
+      {
+        "id": "c",
+        "text": "2 han 100 fu"
+      },
+      {
+        "id": "d",
+        "text": "8 han (baiman)"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 21,000 points (hanchan -24.0P). Step 2, what the win does: Tsumo: each opponent pays their share plus 100 per honba, and you take every riichi stick. Step 3, the answer: 6 han (haneman) pays 6000 all before honba (0 points of honba and 0 points of sticks are added). The scores become You (East, dealer) 39,000, South 34,400, West 17,200, North 29,400 and you have 39,000 against 34,400 for the player you must beat, ahead by 4,600. Step 4, a smaller hand fails: 3 han 60 fu (mangan) would leave the scores at You (East, dealer) 33,000, South 36,400, West 19,200, North 31,400, where you have 33,000 against 36,400 for the player you must beat, short by 3,400. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-tsumo",
+      "match:wrc",
+      "round:S",
+      "hand:1",
+      "dealer:0",
+      "scores:21000,40400,23200,35400",
+      "honba:0",
+      "sticks:0",
+      "hero:0",
+      "goal:place1",
+      "ties:0",
+      "maxfu:0",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-010",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 3, honba 0, riichi sticks on the table 0. Scores: You (West) 6,600, North 28,600, East (dealer) 11,000, South 53,800. The time limit has passed, so this is the last hand of the game. Scoring: start 25,000, return 30,000, so a 20P oka goes to 1st; fixed uma +15P/+5P/-5P/-15P; tied players split the uma and oka. Goal: finish in place 3 or better; a tie for that place counts; the hand has at most 60 fu. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by tsumo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2 han 50 fu"
+      },
+      {
+        "id": "b",
+        "text": "1 han 60 fu"
+      },
+      {
+        "id": "c",
+        "text": "2 han 60 fu"
+      },
+      {
+        "id": "d",
+        "text": "2 han 40 fu"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 6,600 points (hanchan -38.4P). Step 2, what the win does: Tsumo: each opponent pays their share plus 100 per honba, and you take every riichi stick. Step 3, the answer: 2 han 50 fu pays 800/1600 before honba (0 points of honba and 0 points of sticks are added). The scores become You (West) 9,800, North 27,800, East (dealer) 9,400, South 53,000 and you have 9,800 against 9,400 for the player you must beat, ahead by 400. Step 4, a smaller hand fails: 2 han 40 fu would leave the scores at You (West) 9,300, North 27,900, East (dealer) 9,700, South 53,100, where you have 9,300 against 9,700 for the player you must beat, short by 400. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-tsumo",
+      "match:oka",
+      "round:S",
+      "hand:3",
+      "dealer:2",
+      "scores:6600,28600,11000,53800",
+      "honba:0",
+      "sticks:0",
+      "hero:0",
+      "goal:place3",
+      "ties:1",
+      "maxfu:60",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-011",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 3, honba 0, riichi sticks on the table 2. Scores: You (West) 27,300, North 14,600, East (dealer) 18,700, South 37,400. The time limit has passed, so this is the last hand of the game. Scoring: start 25,000, return 30,000, so a 20P oka goes to 1st; fixed uma +15P/+5P/-5P/-15P; tied players split the uma and oka. Goal: lose as little uma as possible, meaning the best uma and oka any single win can give you. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) that gets you that best uma and oka by tsumo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2 han 90 fu"
+      },
+      {
+        "id": "b",
+        "text": "3 han 60 fu (mangan)"
+      },
+      {
+        "id": "c",
+        "text": "2 han 100 fu"
+      },
+      {
+        "id": "d",
+        "text": "2 han 110 fu"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 27,300 points (hanchan +2.3P). Step 2, what the win does: Tsumo: each opponent pays their share plus 100 per honba, and you take every riichi stick. Step 3, the answer: 2 han 110 fu pays 1800/3600 before honba (0 points of honba and 2,000 points of sticks are added). The scores become You (West) 36,500, North 12,800, East (dealer) 15,100, South 35,600 and you finish place 1 with uma and oka +35.0P. Step 4, a smaller hand fails: 2 han 100 fu would leave the scores at You (West) 35,700, North 13,000, East (dealer) 15,500, South 35,800, where you finish place 2 with uma and oka +5.0P. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-tsumo",
+      "match:oka",
+      "round:S",
+      "hand:3",
+      "dealer:2",
+      "scores:27300,14600,18700,37400",
+      "honba:0",
+      "sticks:2",
+      "hero:0",
+      "goal:uma",
+      "ties:0",
+      "maxfu:0",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-012",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": true,
+    "prompt": "South 4, honba 2, riichi sticks on the table 1. Scores: South 40,600, West 34,600, North 10,300, You (East, dealer) 33,500. This is the last hand of the game. Scoring: start and return 30,000, no oka; floating uma by how many players finish at or above 30,000: one player +15P/-3P/-5P/-7P, two players +10P/+5P/-5P/-10P, three players +7P/+5P/+3P/-15P; tied players split the uma. Goal: finish 1st; a tie for that place counts; the hand has at most 60 fu. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by tsumo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1 han 60 fu"
+      },
+      {
+        "id": "b",
+        "text": "2 han 50 fu"
+      },
+      {
+        "id": "c",
+        "text": "2 han 40 fu"
+      },
+      {
+        "id": "d",
+        "text": "2 han 60 fu"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 33,500 points (hanchan +6.5P). Step 2, what the win does: Tsumo: each opponent pays their share plus 100 per honba, and you take every riichi stick. Step 3, the answer: 2 han 50 fu pays 1600 all before honba (200 points of honba and 1,000 points of sticks are added). The scores become South 38,800, West 32,800, North 8,500, You (East, dealer) 39,900 and you have 39,900 against 38,800 for the player you must beat, ahead by 1,100. Step 4, a smaller hand fails: 2 han 40 fu would leave the scores at South 39,100, West 33,100, North 8,800, You (East, dealer) 39,000, where you have 39,000 against 39,100 for the player you must beat, short by 100. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "advanced",
+    "tags": [
+      "kind:min-tsumo",
+      "match:float",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:40600,34600,10300,33500",
+      "honba:2",
+      "sticks:1",
+      "hero:3",
+      "goal:place1",
+      "ties:1",
+      "maxfu:60",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-013",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 2, riichi sticks on the table 1. Scores: South 48,200, West 32,800, You (North) 7,200, East (dealer) 30,800. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by ron off South?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "13 han (yonbaiman)"
+      },
+      {
+        "id": "b",
+        "text": "8 han (baiman)"
+      },
+      {
+        "id": "c",
+        "text": "11 han (sanbaiman)"
+      },
+      {
+        "id": "d",
+        "text": "6 han (haneman)"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 7,200 points (hanchan -37.8P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 13 han (yonbaiman) pays 32000 before honba (600 points of honba and 1,000 points of sticks are added). The scores become South 15,600, West 32,800, You (North) 40,800, East (dealer) 30,800 and you have 40,800 against 32,800 for the player you must beat, ahead by 8,000. Step 4, a smaller hand fails: 11 han (sanbaiman) would leave the scores at South 23,600, West 32,800, You (North) 32,800, East (dealer) 30,800, where you tie at 32,800 with the player you must beat. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:min-ron",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:48200,32800,7200,30800",
+      "honba:2",
+      "sticks:1",
+      "hero:2",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:0"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-014",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 4, riichi sticks on the table 0. Scores: You (South) 18,900, West 36,600, North 22,100, East (dealer) 42,400. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by ron off North?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "11 han (sanbaiman)"
+      },
+      {
+        "id": "b",
+        "text": "8 han (baiman)"
+      },
+      {
+        "id": "c",
+        "text": "13 han (yonbaiman)"
+      },
+      {
+        "id": "d",
+        "text": "6 han (haneman)"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 18,900 points (hanchan -26.1P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 11 han (sanbaiman) pays 24000 before honba (1,200 points of honba and 0 points of sticks are added). The scores become You (South) 44,100, West 36,600, North -3,100, East (dealer) 42,400 and you have 44,100 against 42,400 for the player you must beat, ahead by 1,700. Step 4, a smaller hand fails: 8 han (baiman) would leave the scores at You (South) 36,100, West 36,600, North 4,900, East (dealer) 42,400, where you have 36,100 against 42,400 for the player you must beat, short by 6,300. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:min-ron",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:18900,36600,22100,42400",
+      "honba:4",
+      "sticks:0",
+      "hero:0",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-015",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 2, riichi sticks on the table 2. Scores: South 32,000, West 41,700, You (North) 10,500, East (dealer) 33,800. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by ron off West?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "13 han (yonbaiman)"
+      },
+      {
+        "id": "b",
+        "text": "6 han (haneman)"
+      },
+      {
+        "id": "c",
+        "text": "8 han (baiman)"
+      },
+      {
+        "id": "d",
+        "text": "11 han (sanbaiman)"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 10,500 points (hanchan -34.5P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 11 han (sanbaiman) pays 24000 before honba (600 points of honba and 2,000 points of sticks are added). The scores become South 32,000, West 17,100, You (North) 37,100, East (dealer) 33,800 and you have 37,100 against 33,800 for the player you must beat, ahead by 3,300. Step 4, a smaller hand fails: 8 han (baiman) would leave the scores at South 32,000, West 25,100, You (North) 29,100, East (dealer) 33,800, where you have 29,100 against 33,800 for the player you must beat, short by 4,700. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:min-ron",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:32000,41700,10500,33800",
+      "honba:2",
+      "sticks:2",
+      "hero:2",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-016",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 1, riichi sticks on the table 0. Scores: You (South) 35,400, West 10,700, North 47,300, East (dealer) 26,600. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by ron off North?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3 han 40 fu"
+      },
+      {
+        "id": "b",
+        "text": "3 han 60 fu (mangan)"
+      },
+      {
+        "id": "c",
+        "text": "3 han 50 fu"
+      },
+      {
+        "id": "d",
+        "text": "2 han 60 fu"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 35,400 points (hanchan +10.4P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 3 han 50 fu pays 6400 before honba (300 points of honba and 0 points of sticks are added). The scores become You (South) 42,100, West 10,700, North 40,600, East (dealer) 26,600 and you have 42,100 against 40,600 for the player you must beat, ahead by 1,500. Step 4, a smaller hand fails: 3 han 40 fu would leave the scores at You (South) 40,900, West 10,700, North 41,800, East (dealer) 26,600, where you have 40,900 against 41,800 for the player you must beat, short by 900. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:min-ron",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:35400,10700,47300,26600",
+      "honba:1",
+      "sticks:0",
+      "hero:0",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-017",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 0, riichi sticks on the table 2. Scores: You (South) 24,700, West 44,000, North 15,200, East (dealer) 34,100. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by ron off North?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "13 han (yonbaiman)"
+      },
+      {
+        "id": "b",
+        "text": "11 han (sanbaiman)"
+      },
+      {
+        "id": "c",
+        "text": "8 han (baiman)"
+      },
+      {
+        "id": "d",
+        "text": "6 han (haneman)"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 24,700 points (hanchan -10.3P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 11 han (sanbaiman) pays 24000 before honba (0 points of honba and 2,000 points of sticks are added). The scores become You (South) 50,700, West 44,000, North -8,800, East (dealer) 34,100 and you have 50,700 against 44,000 for the player you must beat, ahead by 6,700. Step 4, a smaller hand fails: 8 han (baiman) would leave the scores at You (South) 42,700, West 44,000, North -800, East (dealer) 34,100, where you have 42,700 against 44,000 for the player you must beat, short by 1,300. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:min-ron",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:24700,44000,15200,34100",
+      "honba:0",
+      "sticks:2",
+      "hero:0",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-018",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 1, honba 1, riichi sticks on the table 1. Scores: East (dealer) 34,000, South 23,500, West 36,800, You (North) 24,700. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: lose as little uma as possible, meaning the best uma and oka any single win can give you. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) that gets you that best uma and oka by ron off East (dealer)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 han (haneman)"
+      },
+      {
+        "id": "b",
+        "text": "2 han 100 fu"
+      },
+      {
+        "id": "c",
+        "text": "3 han 60 fu (mangan)"
+      },
+      {
+        "id": "d",
+        "text": "8 han (baiman)"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 24,700 points (hanchan -10.3P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 6 han (haneman) pays 12000 before honba (300 points of honba and 1,000 points of sticks are added). The scores become East (dealer) 21,700, South 23,500, West 36,800, You (North) 38,000 and you finish place 1 with uma and oka +15.0P. Step 4, a smaller hand fails: 3 han 60 fu (mangan) would leave the scores at East (dealer) 25,700, South 23,500, West 36,800, You (North) 34,000, where you finish place 2 with uma and oka +5.0P. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-ron",
+      "match:wrc",
+      "round:S",
+      "hand:1",
+      "dealer:0",
+      "scores:34000,23500,36800,24700",
+      "honba:1",
+      "sticks:1",
+      "hero:3",
+      "goal:uma",
+      "ties:0",
+      "maxfu:0",
+      "from:0"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-019",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 1, riichi sticks on the table 0. Scores: South 37,300, You (West) 20,200, North 42,700, East (dealer) 19,800. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: lose as little uma as possible, meaning the best uma and oka any single win can give you. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) that gets you that best uma and oka by ron off East (dealer)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "11 han (sanbaiman)"
+      },
+      {
+        "id": "b",
+        "text": "13 han (yonbaiman)"
+      },
+      {
+        "id": "c",
+        "text": "8 han (baiman)"
+      },
+      {
+        "id": "d",
+        "text": "6 han (haneman)"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 20,200 points (hanchan -14.8P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 11 han (sanbaiman) pays 24000 before honba (300 points of honba and 0 points of sticks are added). The scores become South 37,300, You (West) 44,500, North 42,700, East (dealer) -4,500 and you finish place 1 with uma and oka +15.0P. Step 4, a smaller hand fails: 8 han (baiman) would leave the scores at South 37,300, You (West) 36,500, North 42,700, East (dealer) 3,500, where you finish place 3 with uma and oka -5.0P. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-ron",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:37300,20200,42700,19800",
+      "honba:1",
+      "sticks:0",
+      "hero:1",
+      "goal:uma",
+      "ties:0",
+      "maxfu:0",
+      "from:3"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-020",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "East 3, honba 0, riichi sticks on the table 0. Scores: You (West) 28,000, North 26,000, East (dealer) 20,000, South 46,000. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: lose as little uma as possible, meaning the best uma and oka any single win can give you. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) that gets you that best uma and oka by ron off East (dealer)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "11 han (sanbaiman)"
+      },
+      {
+        "id": "b",
+        "text": "8 han (baiman)"
+      },
+      {
+        "id": "c",
+        "text": "13 han (yonbaiman)"
+      },
+      {
+        "id": "d",
+        "text": "6 han (haneman)"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 28,000 points (hanchan +3.0P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 11 han (sanbaiman) pays 24000 before honba (0 points of honba and 0 points of sticks are added). The scores become You (West) 52,000, North 26,000, East (dealer) -4,000, South 46,000 and you finish place 1 with uma and oka +15.0P. Step 4, a smaller hand fails: 8 han (baiman) would leave the scores at You (West) 44,000, North 26,000, East (dealer) 4,000, South 46,000, where you finish place 2 with uma and oka +5.0P. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-ron",
+      "match:wrc",
+      "round:E",
+      "hand:3",
+      "dealer:2",
+      "scores:28000,26000,20000,46000",
+      "honba:0",
+      "sticks:0",
+      "hero:0",
+      "goal:uma",
+      "ties:0",
+      "maxfu:0",
+      "from:2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-021",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 1, honba 3, riichi sticks on the table 1. Scores: East (dealer) 20,000, South 19,500, You (West) 30,500, North 49,000. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: lose as little uma as possible, meaning the best uma and oka any single win can give you. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) that gets you that best uma and oka by ron off North?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2 han 90 fu"
+      },
+      {
+        "id": "b",
+        "text": "2 han 80 fu"
+      },
+      {
+        "id": "c",
+        "text": "2 han 100 fu"
+      },
+      {
+        "id": "d",
+        "text": "3 han 60 fu (mangan)"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 30,500 points (hanchan +5.5P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 3 han 60 fu (mangan) pays 8000 before honba (900 points of honba and 1,000 points of sticks are added). The scores become East (dealer) 20,000, South 19,500, You (West) 40,400, North 40,100 and you finish place 1 with uma and oka +15.0P. Step 4, a smaller hand fails: 2 han 100 fu would leave the scores at East (dealer) 20,000, South 19,500, You (West) 38,800, North 41,700, where you finish place 2 with uma and oka +5.0P. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-ron",
+      "match:wrc",
+      "round:S",
+      "hand:1",
+      "dealer:0",
+      "scores:20000,19500,30500,49000",
+      "honba:3",
+      "sticks:1",
+      "hero:2",
+      "goal:uma",
+      "ties:0",
+      "maxfu:0",
+      "from:3"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-022",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 3, honba 1, riichi sticks on the table 0. Scores: West 8,800, You (North) 36,800, East (dealer) 23,800, South 50,600. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by ron off South?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 han (haneman)"
+      },
+      {
+        "id": "b",
+        "text": "3 han 40 fu"
+      },
+      {
+        "id": "c",
+        "text": "3 han 60 fu (mangan)"
+      },
+      {
+        "id": "d",
+        "text": "3 han 50 fu"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 36,800 points (hanchan +11.8P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 3 han 60 fu (mangan) pays 8000 before honba (300 points of honba and 0 points of sticks are added). The scores become West 8,800, You (North) 45,100, East (dealer) 23,800, South 42,300 and you have 45,100 against 42,300 for the player you must beat, ahead by 2,800. Step 4, a smaller hand fails: 3 han 50 fu would leave the scores at West 8,800, You (North) 43,500, East (dealer) 23,800, South 43,900, where you have 43,500 against 43,900 for the player you must beat, short by 400. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-ron",
+      "match:wrc",
+      "round:S",
+      "hand:3",
+      "dealer:2",
+      "scores:8800,36800,23800,50600",
+      "honba:1",
+      "sticks:0",
+      "hero:1",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:3"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-023",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 1, riichi sticks on the table 0. Scores: South 15,800, West 24,600, North 42,200, You (East, dealer) 17,400. This is the last hand of the game. Scoring: start 25,000, return 30,000, so a 20P oka goes to 1st; fixed uma +15P/+5P/-5P/-15P; tied players split the uma and oka. Goal: lose as little uma as possible, meaning the best uma and oka any single win can give you. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) that gets you that best uma and oka by ron off North?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3 han 60 fu (mangan)"
+      },
+      {
+        "id": "b",
+        "text": "2 han 100 fu"
+      },
+      {
+        "id": "c",
+        "text": "8 han (baiman)"
+      },
+      {
+        "id": "d",
+        "text": "6 han (haneman)"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 17,400 points (hanchan -17.6P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 6 han (haneman) pays 18000 before honba (300 points of honba and 0 points of sticks are added). The scores become South 15,800, West 24,600, North 23,900, You (East, dealer) 35,700 and you finish place 1 with uma and oka +35.0P. Step 4, a smaller hand fails: 3 han 60 fu (mangan) would leave the scores at South 15,800, West 24,600, North 29,900, You (East, dealer) 29,700, where you finish place 2 with uma and oka +5.0P. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-ron",
+      "match:oka",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:15800,24600,42200,17400",
+      "honba:1",
+      "sticks:0",
+      "hero:3",
+      "goal:uma",
+      "ties:0",
+      "maxfu:0",
+      "from:2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-024",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 1, riichi sticks on the table 1. Scores: You (South) 19,100, West 20,000, North 39,500, East (dealer) 20,400. This is the last hand of the game. Scoring: start 25,000, return 30,000, so a 20P oka goes to 1st; fixed uma +15P/+5P/-5P/-15P; tied players split the uma and oka. Goal: lose as little uma as possible, meaning the best uma and oka any single win can give you. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) that gets you that best uma and oka by ron off West?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "8 han (baiman)"
+      },
+      {
+        "id": "b",
+        "text": "13 han (yonbaiman)"
+      },
+      {
+        "id": "c",
+        "text": "6 han (haneman)"
+      },
+      {
+        "id": "d",
+        "text": "11 han (sanbaiman)"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 19,100 points (hanchan -25.9P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 11 han (sanbaiman) pays 24000 before honba (300 points of honba and 1,000 points of sticks are added). The scores become You (South) 44,400, West -4,300, North 39,500, East (dealer) 20,400 and you finish place 1 with uma and oka +35.0P. Step 4, a smaller hand fails: 8 han (baiman) would leave the scores at You (South) 36,400, West 3,700, North 39,500, East (dealer) 20,400, where you finish place 2 with uma and oka +5.0P. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-ron",
+      "match:oka",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:19100,20000,39500,20400",
+      "honba:1",
+      "sticks:1",
+      "hero:0",
+      "goal:uma",
+      "ties:0",
+      "maxfu:0",
+      "from:1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-025",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 3, honba 0, riichi sticks on the table 0. Scores: West 43,300, North 30,000, East (dealer) 11,200, You (South) 15,500. The time limit has passed, so this is the last hand of the game. Scoring: start 25,000, return 30,000, so a 20P oka goes to 1st; fixed uma +15P/+5P/-5P/-15P; tied players split the uma and oka. Goal: finish in place 2 or better; a tie does not count. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) with which you reach the goal by ron off North?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2 han 80 fu"
+      },
+      {
+        "id": "b",
+        "text": "2 han 90 fu"
+      },
+      {
+        "id": "c",
+        "text": "3 han 60 fu (mangan)"
+      },
+      {
+        "id": "d",
+        "text": "2 han 100 fu"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 15,500 points (hanchan -19.5P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 3 han 60 fu (mangan) pays 8000 before honba (0 points of honba and 0 points of sticks are added). The scores become West 43,300, North 22,000, East (dealer) 11,200, You (South) 23,500 and you have 23,500 against 22,000 for the player you must beat, ahead by 1,500. Step 4, a smaller hand fails: 2 han 100 fu would leave the scores at West 43,300, North 23,600, East (dealer) 11,200, You (South) 21,900, where you have 21,900 against 23,600 for the player you must beat, short by 1,700. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:min-ron",
+      "match:oka",
+      "round:S",
+      "hand:3",
+      "dealer:2",
+      "scores:43300,30000,11200,15500",
+      "honba:0",
+      "sticks:0",
+      "hero:3",
+      "goal:place2",
+      "ties:0",
+      "maxfu:0",
+      "from:1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-026",
+    "topic": "train.t5.min-hand",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": true,
+    "prompt": "South 3, honba 0, riichi sticks on the table 0. Scores: West 27,700, North 45,900, East (dealer) 24,000, You (South) 22,400. The time limit has passed, so this is the last hand of the game. Scoring: start and return 30,000, no oka; floating uma by how many players finish at or above 30,000: one player +15P/-3P/-5P/-7P, two players +10P/+5P/-5P/-10P, three players +7P/+5P/+3P/-15P; tied players split the uma. Goal: lose as little uma as possible, meaning the best uma and oka any single win can give you. If you win this hand the game ends. What is the smallest hand (han and fu, before honba and sticks) that gets you that best uma and oka by ron off North?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 han (haneman)"
+      },
+      {
+        "id": "b",
+        "text": "8 han (baiman)"
+      },
+      {
+        "id": "c",
+        "text": "11 han (sanbaiman)"
+      },
+      {
+        "id": "d",
+        "text": "3 han 60 fu (mangan)"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 22,400 points (hanchan -14.6P). Step 2, what the win does: Ron: the discarder pays the hand plus 300 per honba, and you take every riichi stick. Step 3, the answer: 8 han (baiman) pays 16000 before honba (0 points of honba and 0 points of sticks are added). The scores become West 27,700, North 29,900, East (dealer) 24,000, You (South) 38,400 and you finish place 1 with uma and oka +15.0P. Step 4, a smaller hand fails: 6 han (haneman) would leave the scores at West 27,700, North 33,900, East (dealer) 24,000, You (South) 34,400, where you finish place 1 with uma and oka +10.0P. The solver tried every hand value in order, so no smaller hand works.",
+    "difficulty": "advanced",
+    "tags": [
+      "kind:min-ron",
+      "match:float",
+      "round:S",
+      "hand:3",
+      "dealer:2",
+      "scores:27700,45900,24000,22400",
+      "honba:0",
+      "sticks:0",
+      "hero:3",
+      "goal:uma",
+      "ties:0",
+      "maxfu:0",
+      "from:1"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-027",
+    "topic": "train.t5.target",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 0, riichi sticks on the table 0. Scores: South 55,700, You (West) 27,800, North -5,800, East (dealer) 42,300. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. Which way of winning needs the smallest hand to reach the goal (compare the hand value, before honba and sticks)? Ways that cannot reach it with any hand are not the answer.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ron off North"
+      },
+      {
+        "id": "b",
+        "text": "Ron off South"
+      },
+      {
+        "id": "c",
+        "text": "Ron off East"
+      },
+      {
+        "id": "d",
+        "text": "Tsumo"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 27,800 points (hanchan -7.2P). Step 2, for each way of winning the solver finds the smallest hand that reaches the goal (honba and sticks included): Tsumo needs 11 han (sanbaiman) (6000/12000); Ron off South needs 8 han (baiman) (16000); Ron off North needs 13 han (yonbaiman) (32000); Ron off East needs 13 han (yonbaiman) (32000). Step 3, the smallest is Ron off South with 8 han (baiman). A ron off the player you must beat also takes points from them, which is why it is often cheapest.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:best-way",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:55700,27800,-5800,42300",
+      "honba:0",
+      "sticks:0",
+      "hero:1",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:-2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-028",
+    "topic": "train.t5.target",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 1, riichi sticks on the table 1. Scores: South 55,600, West 0, You (North) 32,700, East (dealer) 30,700. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. Which way of winning needs the smallest hand to reach the goal (compare the hand value, before honba and sticks)? Ways that cannot reach it with any hand are not the answer.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tsumo"
+      },
+      {
+        "id": "b",
+        "text": "Ron off West"
+      },
+      {
+        "id": "c",
+        "text": "Ron off East"
+      },
+      {
+        "id": "d",
+        "text": "Ron off South"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 32,700 points (hanchan +7.7P). Step 2, for each way of winning the solver finds the smallest hand that reaches the goal (honba and sticks included): Tsumo needs 11 han (sanbaiman) (6000/12000); Ron off South needs 6 han (haneman) (12000); Ron off West needs 11 han (sanbaiman) (24000); Ron off East needs 11 han (sanbaiman) (24000). Step 3, the smallest is Ron off South with 6 han (haneman). A ron off the player you must beat also takes points from them, which is why it is often cheapest.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:best-way",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:55600,0,32700,30700",
+      "honba:1",
+      "sticks:1",
+      "hero:2",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:-2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-029",
+    "topic": "train.t5.target",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 1, riichi sticks on the table 0. Scores: South 27,400, West 26,900, You (North) 29,800, East (dealer) 35,900. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. Which way of winning needs the smallest hand to reach the goal (compare the hand value, before honba and sticks)? Ways that cannot reach it with any hand are not the answer.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ron off South"
+      },
+      {
+        "id": "b",
+        "text": "Ron off West"
+      },
+      {
+        "id": "c",
+        "text": "Tsumo"
+      },
+      {
+        "id": "d",
+        "text": "Ron off East"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 29,800 points (hanchan +4.8P). Step 2, for each way of winning the solver finds the smallest hand that reaches the goal (honba and sticks included): Tsumo needs 2 han 60 fu (1000/2000); Ron off South needs 3 han 50 fu (6400); Ron off West needs 3 han 50 fu (6400); Ron off East needs 2 han 50 fu (3200). Step 3, the smallest is Ron off East with 2 han 50 fu. A ron off the player you must beat also takes points from them, which is why it is often cheapest.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:best-way",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:27400,26900,29800,35900",
+      "honba:1",
+      "sticks:0",
+      "hero:2",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:-2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-030",
+    "topic": "train.t5.target",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 0, riichi sticks on the table 1. Scores: You (South) 22,600, West 45,200, North 14,000, East (dealer) 37,200. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. Which way of winning needs the smallest hand to reach the goal (compare the hand value, before honba and sticks)? Ways that cannot reach it with any hand are not the answer.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tsumo"
+      },
+      {
+        "id": "b",
+        "text": "Ron off East"
+      },
+      {
+        "id": "c",
+        "text": "Ron off North"
+      },
+      {
+        "id": "d",
+        "text": "Ron off West"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 22,600 points (hanchan -12.4P). Step 2, for each way of winning the solver finds the smallest hand that reaches the goal (honba and sticks included): Tsumo needs 11 han (sanbaiman) (6000/12000); Ron off West needs 8 han (baiman) (16000); Ron off North needs 11 han (sanbaiman) (24000); Ron off East needs 11 han (sanbaiman) (24000). Step 3, the smallest is Ron off West with 8 han (baiman). A ron off the player you must beat also takes points from them, which is why it is often cheapest.",
+    "difficulty": "exam",
+    "tags": [
+      "kind:best-way",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:22600,45200,14000,37200",
+      "honba:0",
+      "sticks:1",
+      "hero:0",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:-2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-031",
+    "topic": "train.t5.target",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 1, riichi sticks on the table 0. Scores: South 65,600, West 8,500, You (North) 36,000, East (dealer) 9,900. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. Which way of winning needs the smallest hand to reach the goal (compare the hand value, before honba and sticks)? Ways that cannot reach it with any hand are not the answer.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ron off East"
+      },
+      {
+        "id": "b",
+        "text": "Tsumo"
+      },
+      {
+        "id": "c",
+        "text": "Ron off West"
+      },
+      {
+        "id": "d",
+        "text": "Ron off South"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 36,000 points (hanchan +11.0P). Step 2, for each way of winning the solver finds the smallest hand that reaches the goal (honba and sticks included): Tsumo needs 11 han (sanbaiman) (6000/12000); Ron off South needs 8 han (baiman) (16000); Ron off West needs 13 han (yonbaiman) (32000); Ron off East needs 13 han (yonbaiman) (32000). Step 3, the smallest is Ron off South with 8 han (baiman). A ron off the player you must beat also takes points from them, which is why it is often cheapest.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:best-way",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:65600,8500,36000,9900",
+      "honba:1",
+      "sticks:0",
+      "hero:2",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:-2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-032",
+    "topic": "train.t5.target",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 2, riichi sticks on the table 0. Scores: South 36,800, West 19,600, You (North) 23,400, East (dealer) 40,200. This is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count. If you win this hand the game ends. Which way of winning needs the smallest hand to reach the goal (compare the hand value, before honba and sticks)? Ways that cannot reach it with any hand are not the answer.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ron off South"
+      },
+      {
+        "id": "b",
+        "text": "Ron off West"
+      },
+      {
+        "id": "c",
+        "text": "Tsumo"
+      },
+      {
+        "id": "d",
+        "text": "Ron off East"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 23,400 points (hanchan -11.6P). Step 2, for each way of winning the solver finds the smallest hand that reaches the goal (honba and sticks included): Tsumo needs 6 han (haneman) (3000/6000); Ron off South needs 11 han (sanbaiman) (24000); Ron off West needs 11 han (sanbaiman) (24000); Ron off East needs 8 han (baiman) (16000). Step 3, the smallest is Tsumo with 6 han (haneman). A ron off the player you must beat also takes points from them, which is why it is often cheapest.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:best-way",
+      "match:wrc",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:36800,19600,23400,40200",
+      "honba:2",
+      "sticks:0",
+      "hero:2",
+      "goal:place1",
+      "ties:0",
+      "maxfu:0",
+      "from:-2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-033",
+    "topic": "train.t5.target",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 1, honba 0, riichi sticks on the table 0. Scores: East (dealer) 41,600, South 29,400, You (West) 1,900, North 47,100. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: lose as little uma as possible, meaning the best uma and oka any single win can give you. If you win this hand the game ends. Which way of winning needs the smallest hand to reach the goal (compare the hand value, before honba and sticks)? Ways that cannot reach it with any hand are not the answer.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ron off North"
+      },
+      {
+        "id": "b",
+        "text": "Ron off South"
+      },
+      {
+        "id": "c",
+        "text": "Ron off East"
+      },
+      {
+        "id": "d",
+        "text": "Tsumo"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 1,900 points (hanchan -43.1P). Step 2, for each way of winning the solver finds the smallest hand that reaches the goal (honba and sticks included): Tsumo needs 13 han (yonbaiman) (8000/16000); Ron off East needs 13 han (yonbaiman) (32000); Ron off South needs 8 han (baiman) (16000); Ron off North needs 13 han (yonbaiman) (32000). Step 3, the smallest is Ron off South with 8 han (baiman). A ron off the player you must beat also takes points from them, which is why it is often cheapest.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:best-way",
+      "match:wrc",
+      "round:S",
+      "hand:1",
+      "dealer:0",
+      "scores:41600,29400,1900,47100",
+      "honba:0",
+      "sticks:0",
+      "hero:2",
+      "goal:uma",
+      "ties:0",
+      "maxfu:0",
+      "from:-2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-034",
+    "topic": "train.t5.target",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 3, honba 0, riichi sticks on the table 1. Scores: West 15,800, North 20,100, East (dealer) 47,000, You (South) 36,100. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. Which way of winning needs the smallest hand to reach the goal (compare the hand value, before honba and sticks)? Ways that cannot reach it with any hand are not the answer.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tsumo"
+      },
+      {
+        "id": "b",
+        "text": "Ron off East"
+      },
+      {
+        "id": "c",
+        "text": "Ron off North"
+      },
+      {
+        "id": "d",
+        "text": "Ron off West"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 36,100 points (hanchan +11.1P). Step 2, for each way of winning the solver finds the smallest hand that reaches the goal (honba and sticks included): Tsumo needs 3 han 60 fu (mangan) (2000/4000); Ron off West needs 6 han (haneman) (12000); Ron off North needs 6 han (haneman) (12000); Ron off East needs 3 han 40 fu (5200). Step 3, the smallest is Ron off East with 3 han 40 fu. A ron off the player you must beat also takes points from them, which is why it is often cheapest.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:best-way",
+      "match:wrc",
+      "round:S",
+      "hand:3",
+      "dealer:2",
+      "scores:15800,20100,47000,36100",
+      "honba:0",
+      "sticks:1",
+      "hero:3",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:-2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-035",
+    "topic": "train.t5.target",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 1, riichi sticks on the table 0. Scores: You (South) 21,200, West 18,100, North 35,400, East (dealer) 25,300. This is the last hand of the game. Scoring: start 25,000, return 30,000, so a 20P oka goes to 1st; fixed uma +15P/+5P/-5P/-15P; tied players split the uma and oka. Goal: finish in place 2 or better; a tie for that place counts. If you win this hand the game ends. Which way of winning needs the smallest hand to reach the goal (compare the hand value, before honba and sticks)? Ways that cannot reach it with any hand are not the answer.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ron off North"
+      },
+      {
+        "id": "b",
+        "text": "Tsumo"
+      },
+      {
+        "id": "c",
+        "text": "Ron off West"
+      },
+      {
+        "id": "d",
+        "text": "Ron off East"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 21,200 points (hanchan -13.8P). Step 2, for each way of winning the solver finds the smallest hand that reaches the goal (honba and sticks included): Tsumo needs 1 han 80 fu (700/1300); Ron off West needs 2 han 60 fu (3900); Ron off North needs 2 han 60 fu (3900); Ron off East needs 1 han 60 fu (2000). Step 3, the smallest is Ron off East with 1 han 60 fu. A ron off the player you must beat also takes points from them, which is why it is often cheapest.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:best-way",
+      "match:oka",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:21200,18100,35400,25300",
+      "honba:1",
+      "sticks:0",
+      "hero:0",
+      "goal:place2",
+      "ties:1",
+      "maxfu:0",
+      "from:-2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-036",
+    "topic": "train.t5.target",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "East 2, honba 2, riichi sticks on the table 0. Scores: You (North) 23,100, East (dealer) 23,500, South 18,600, West 34,800. The time limit has passed, so this is the last hand of the game. Scoring: start 25,000, return 30,000, so a 20P oka goes to 1st; fixed uma +15P/+5P/-5P/-15P; tied players split the uma and oka. Goal: finish 1st; a tie does not count. If you win this hand the game ends. Which way of winning needs the smallest hand to reach the goal (compare the hand value, before honba and sticks)? Ways that cannot reach it with any hand are not the answer.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ron off East"
+      },
+      {
+        "id": "b",
+        "text": "Tsumo"
+      },
+      {
+        "id": "c",
+        "text": "Ron off South"
+      },
+      {
+        "id": "d",
+        "text": "Ron off West"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 23,100 points (hanchan -11.9P). Step 2, for each way of winning the solver finds the smallest hand that reaches the goal (honba and sticks included): Tsumo needs 6 han (haneman) (3000/6000); Ron off East needs 6 han (haneman) (12000); Ron off South needs 6 han (haneman) (12000); Ron off West needs 2 han 90 fu (5800). Step 3, the smallest is Ron off West with 2 han 90 fu. A ron off the player you must beat also takes points from them, which is why it is often cheapest.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:best-way",
+      "match:oka",
+      "round:E",
+      "hand:2",
+      "dealer:1",
+      "scores:23100,23500,18600,34800",
+      "honba:2",
+      "sticks:0",
+      "hero:0",
+      "goal:place1",
+      "ties:0",
+      "maxfu:0",
+      "from:-2"
+    ],
+    "glossary_refs": [
+      "honba",
+      "riichi-deposit",
+      "placement",
+      "ron",
+      "tsumo"
+    ]
+  },
+  {
+    "id": "q-placement-037",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 2, honba 0, riichi sticks on the table 1. Scores: North 40,400, You (East, dealer) 22,400, South 24,900, West 31,300. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by a ron off South. How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+25.0P"
+      },
+      {
+        "id": "b",
+        "text": "+35.0P"
+      },
+      {
+        "id": "c",
+        "text": "+30.0P"
+      },
+      {
+        "id": "d",
+        "text": "+40.0P"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 22,400 points (hanchan -22.6P). Step 2, the win: ron with 6 han (haneman) (18000) makes the scores North 40,400, You (East, dealer) 41,400, South 6,900, West 31,300. Step 3, the new result: place 1, uma and oka +15.0P (before -15.0P). Step 4, the change is +30.0P.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:uma-delta",
+      "match:wrc",
+      "round:S",
+      "hand:2",
+      "dealer:1",
+      "scores:40400,22400,24900,31300",
+      "honba:0",
+      "sticks:1",
+      "hero:1",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:2"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-placement-038",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "East 2, honba 2, riichi sticks on the table 2. Scores: North 40,000, East (dealer) 28,000, You (South) 25,600, West 24,400. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish in place 2 or better; a tie does not count. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by a ron off West. How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+15.0P"
+      },
+      {
+        "id": "b",
+        "text": "+10.0P"
+      },
+      {
+        "id": "c",
+        "text": "+5.0P"
+      },
+      {
+        "id": "d",
+        "text": "+20.0P"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 25,600 points (hanchan -9.4P). Step 2, the win: ron with 1 han 30 fu (1000) makes the scores North 40,000, East (dealer) 28,000, You (South) 29,200, West 22,800. Step 3, the new result: place 2, uma and oka +5.0P (before -5.0P). Step 4, the change is +10.0P.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:uma-delta",
+      "match:wrc",
+      "round:E",
+      "hand:2",
+      "dealer:1",
+      "scores:40000,28000,25600,24400",
+      "honba:2",
+      "sticks:2",
+      "hero:2",
+      "goal:place2",
+      "ties:0",
+      "maxfu:0",
+      "from:3"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-placement-039",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "East 3, honba 3, riichi sticks on the table 0. Scores: You (West) 28,200, North 28,900, East (dealer) 34,100, South 28,800. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: lose as little uma as possible, meaning the best uma and oka any single win can give you. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by tsumo. How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+30.0P"
+      },
+      {
+        "id": "b",
+        "text": "+40.0P"
+      },
+      {
+        "id": "c",
+        "text": "+25.0P"
+      },
+      {
+        "id": "d",
+        "text": "+35.0P"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 28,200 points (hanchan -16.8P). Step 2, the win: tsumo with 1 han 100 fu (800/1600) makes the scores You (West) 32,300, North 27,800, East (dealer) 32,200, South 27,700. Step 3, the new result: place 1, uma and oka +15.0P (before -15.0P). Step 4, the change is +30.0P.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:uma-delta",
+      "match:wrc",
+      "round:E",
+      "hand:3",
+      "dealer:2",
+      "scores:28200,28900,34100,28800",
+      "honba:3",
+      "sticks:0",
+      "hero:0",
+      "goal:uma",
+      "ties:0",
+      "maxfu:0",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-placement-040",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "East 4, honba 1, riichi sticks on the table 0. Scores: South 19,100, West 38,900, North 37,000, You (East, dealer) 25,000. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by a ron off North. How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+20.0P"
+      },
+      {
+        "id": "b",
+        "text": "+25.0P"
+      },
+      {
+        "id": "c",
+        "text": "+15.0P"
+      },
+      {
+        "id": "d",
+        "text": "+30.0P"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 25,000 points (hanchan -10.0P). Step 2, the win: ron with 6 han (haneman) (18000) makes the scores South 19,100, West 38,900, North 18,700, You (East, dealer) 43,300. Step 3, the new result: place 1, uma and oka +15.0P (before -5.0P). Step 4, the change is +20.0P.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:uma-delta",
+      "match:wrc",
+      "round:E",
+      "hand:4",
+      "dealer:3",
+      "scores:19100,38900,37000,25000",
+      "honba:1",
+      "sticks:0",
+      "hero:3",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:2"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-placement-041",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 2, honba 1, riichi sticks on the table 1. Scores: North 13,900, East (dealer) 51,200, South 35,800, You (West) 18,100. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie for that place counts; the hand has at most 60 fu. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by a ron off South. How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+30.0P"
+      },
+      {
+        "id": "b",
+        "text": "+20.0P"
+      },
+      {
+        "id": "c",
+        "text": "+25.0P"
+      },
+      {
+        "id": "d",
+        "text": "+15.0P"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 18,100 points (hanchan -16.9P). Step 2, the win: ron with 13 han (yonbaiman) (32000) makes the scores North 13,900, East (dealer) 51,200, South 3,500, You (West) 51,400. Step 3, the new result: place 1, uma and oka +15.0P (before -5.0P). Step 4, the change is +20.0P.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:uma-delta",
+      "match:wrc",
+      "round:S",
+      "hand:2",
+      "dealer:1",
+      "scores:13900,51200,35800,18100",
+      "honba:1",
+      "sticks:1",
+      "hero:3",
+      "goal:place1",
+      "ties:1",
+      "maxfu:60",
+      "from:2"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-placement-042",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "East 4, honba 4, riichi sticks on the table 0. Scores: South 31,300, You (West) 11,100, North 39,600, East (dealer) 38,000. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by tsumo. How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+40.0P"
+      },
+      {
+        "id": "b",
+        "text": "+35.0P"
+      },
+      {
+        "id": "c",
+        "text": "+30.0P"
+      },
+      {
+        "id": "d",
+        "text": "+25.0P"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 11,100 points (hanchan -33.9P). Step 2, the win: tsumo with 11 han (sanbaiman) (6000/12000) makes the scores South 24,900, You (West) 36,300, North 33,200, East (dealer) 25,600. Step 3, the new result: place 1, uma and oka +15.0P (before -15.0P). Step 4, the change is +30.0P.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:uma-delta",
+      "match:wrc",
+      "round:E",
+      "hand:4",
+      "dealer:3",
+      "scores:31300,11100,39600,38000",
+      "honba:4",
+      "sticks:0",
+      "hero:1",
+      "goal:place1",
+      "ties:0",
+      "maxfu:0",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-placement-043",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 2, honba 2, riichi sticks on the table 0. Scores: North 49,500, East (dealer) 16,700, South 27,000, You (West) 26,800. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie for that place counts; the hand has at most 60 fu. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by a ron off South. How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+25.0P"
+      },
+      {
+        "id": "b",
+        "text": "+30.0P"
+      },
+      {
+        "id": "c",
+        "text": "+15.0P"
+      },
+      {
+        "id": "d",
+        "text": "+20.0P"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 26,800 points (hanchan -8.2P). Step 2, the win: ron with 11 han (sanbaiman) (24000) makes the scores North 49,500, East (dealer) 16,700, South 2,400, You (West) 51,400. Step 3, the new result: place 1, uma and oka +15.0P (before -5.0P). Step 4, the change is +20.0P.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:uma-delta",
+      "match:wrc",
+      "round:S",
+      "hand:2",
+      "dealer:1",
+      "scores:49500,16700,27000,26800",
+      "honba:2",
+      "sticks:0",
+      "hero:3",
+      "goal:place1",
+      "ties:1",
+      "maxfu:60",
+      "from:2"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-placement-044",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 3, honba 0, riichi sticks on the table 1. Scores: You (West) 32,300, North 30,700, East (dealer) 21,700, South 34,300. The time limit has passed, so this is the last hand of the game. Scoring (WRC): start and return 30,000, no oka, fixed uma +15P/+5P/-5P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by a ron off South. How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+10.0P"
+      },
+      {
+        "id": "b",
+        "text": "+15.0P"
+      },
+      {
+        "id": "c",
+        "text": "+20.0P"
+      },
+      {
+        "id": "d",
+        "text": "+5.0P"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 32,300 points (hanchan +7.3P). Step 2, the win: ron with 1 han 30 fu (1000) makes the scores You (West) 34,300, North 30,700, East (dealer) 21,700, South 33,300. Step 3, the new result: place 1, uma and oka +15.0P (before +5.0P). Step 4, the change is +10.0P.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:uma-delta",
+      "match:wrc",
+      "round:S",
+      "hand:3",
+      "dealer:2",
+      "scores:32300,30700,21700,34300",
+      "honba:0",
+      "sticks:1",
+      "hero:0",
+      "goal:place1",
+      "ties:0",
+      "maxfu:0",
+      "from:3"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-placement-045",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 1, riichi sticks on the table 0. Scores: South 28,200, West 3,200, North 59,500, You (East, dealer) 9,100. This is the last hand of the game. Scoring: start 25,000, return 30,000, so a 20P oka goes to 1st; fixed uma +15P/+5P/-5P/-15P; tied players split the uma and oka. Goal: finish 1st; a tie for that place counts; the hand has at most 60 fu. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by tsumo. How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+50.0P"
+      },
+      {
+        "id": "b",
+        "text": "+35.0P"
+      },
+      {
+        "id": "c",
+        "text": "+40.0P"
+      },
+      {
+        "id": "d",
+        "text": "+45.0P"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 9,100 points (hanchan -25.9P). Step 2, the win: tsumo with 13 han (yonbaiman) (16000 all) makes the scores South 12,100, West -12,900, North 43,400, You (East, dealer) 57,400. Step 3, the new result: place 1, uma and oka +35.0P (before -5.0P). Step 4, the change is +40.0P.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:uma-delta",
+      "match:oka",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:28200,3200,59500,9100",
+      "honba:1",
+      "sticks:0",
+      "hero:3",
+      "goal:place1",
+      "ties:1",
+      "maxfu:60",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-placement-046",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 4, honba 1, riichi sticks on the table 0. Scores: South 51,200, West 8,900, You (North) 22,300, East (dealer) 17,600. This is the last hand of the game. Scoring: start 25,000, return 30,000, so a 20P oka goes to 1st; fixed uma +15P/+5P/-5P/-15P; tied players split the uma and oka. Goal: finish 1st; a tie for that place counts; the hand has at most 60 fu. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by a ron off South. How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+30.0P"
+      },
+      {
+        "id": "b",
+        "text": "+35.0P"
+      },
+      {
+        "id": "c",
+        "text": "+40.0P"
+      },
+      {
+        "id": "d",
+        "text": "+25.0P"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 22,300 points (hanchan -2.7P). Step 2, the win: ron with 8 han (baiman) (16000) makes the scores South 34,900, West 8,900, You (North) 38,600, East (dealer) 17,600. Step 3, the new result: place 1, uma and oka +35.0P (before +5.0P). Step 4, the change is +30.0P.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:uma-delta",
+      "match:oka",
+      "round:S",
+      "hand:4",
+      "dealer:3",
+      "scores:51200,8900,22300,17600",
+      "honba:1",
+      "sticks:0",
+      "hero:2",
+      "goal:place1",
+      "ties:1",
+      "maxfu:60",
+      "from:0"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-placement-047",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": false,
+    "prompt": "South 3, honba 1, riichi sticks on the table 0. Scores: You (West) 22,800, North 34,100, East (dealer) 24,400, South 18,700. The time limit has passed, so this is the last hand of the game. Scoring: start 25,000, return 30,000, so a 20P oka goes to 1st; fixed uma +15P/+5P/-5P/-15P; tied players split the uma and oka. Goal: finish 1st; a tie does not count. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by a ron off East (dealer). How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+40.0P"
+      },
+      {
+        "id": "b",
+        "text": "+50.0P"
+      },
+      {
+        "id": "c",
+        "text": "+35.0P"
+      },
+      {
+        "id": "d",
+        "text": "+45.0P"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 3rd with 22,800 points (hanchan -12.2P). Step 2, the win: ron with 6 han (haneman) (12000) makes the scores You (West) 35,100, North 34,100, East (dealer) 12,100, South 18,700. Step 3, the new result: place 1, uma and oka +35.0P (before -5.0P). Step 4, the change is +40.0P.",
+    "difficulty": "intermediate",
+    "tags": [
+      "kind:uma-delta",
+      "match:oka",
+      "round:S",
+      "hand:3",
+      "dealer:2",
+      "scores:22800,34100,24400,18700",
+      "honba:1",
+      "sticks:0",
+      "hero:0",
+      "goal:place1",
+      "ties:0",
+      "maxfu:0",
+      "from:2"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-placement-048",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": true,
+    "prompt": "South 1, honba 0, riichi sticks on the table 0. Scores: East (dealer) 41,800, South 27,000, West 19,500, You (North) 31,700. The time limit has passed, so this is the last hand of the game. Scoring: start and return 30,000, no oka; floating uma by how many players finish at or above 30,000: one player +15P/-3P/-5P/-7P, two players +10P/+5P/-5P/-10P, three players +7P/+5P/+3P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by tsumo. How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+5.0P"
+      },
+      {
+        "id": "b",
+        "text": "+15.0P"
+      },
+      {
+        "id": "c",
+        "text": "+0.0P"
+      },
+      {
+        "id": "d",
+        "text": "+10.0P"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 31,700 points (hanchan +6.7P). Step 2, the win: tsumo with 2 han 110 fu (1800/3600) makes the scores East (dealer) 38,200, South 25,200, West 17,700, You (North) 38,900. Step 3, the new result: place 1, uma and oka +10.0P (before +5.0P). Step 4, the change is +5.0P. The floating uma table is an informal source (docs/RULES.md §17), so this question needs review.",
+    "difficulty": "advanced",
+    "tags": [
+      "kind:uma-delta",
+      "match:float",
+      "round:S",
+      "hand:1",
+      "dealer:0",
+      "scores:41800,27000,19500,31700",
+      "honba:0",
+      "sticks:0",
+      "hero:3",
+      "goal:place1",
+      "ties:0",
+      "maxfu:0",
+      "from:-1"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-placement-049",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": true,
+    "prompt": "South 3, honba 0, riichi sticks on the table 1. Scores: West 20,400, North 36,000, You (East, dealer) 34,300, South 28,300. The time limit has passed, so this is the last hand of the game. Scoring: start and return 30,000, no oka; floating uma by how many players finish at or above 30,000: one player +15P/-3P/-5P/-7P, two players +10P/+5P/-5P/-10P, three players +7P/+5P/+3P/-15P; tied players split the uma. Goal: finish 1st; a tie does not count; the hand has at most 60 fu. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by a ron off South. How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+0.0P"
+      },
+      {
+        "id": "b",
+        "text": "+10.0P"
+      },
+      {
+        "id": "c",
+        "text": "+5.0P"
+      },
+      {
+        "id": "d",
+        "text": "+15.0P"
+      }
+    ],
+    "correct": "c",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 2nd with 34,300 points (hanchan +9.3P). Step 2, the win: ron with 1 han 30 fu (1500) makes the scores West 20,400, North 36,000, You (East, dealer) 36,800, South 26,800. Step 3, the new result: place 1, uma and oka +10.0P (before +5.0P). Step 4, the change is +5.0P. The floating uma table is an informal source (docs/RULES.md §17), so this question needs review.",
+    "difficulty": "advanced",
+    "tags": [
+      "kind:uma-delta",
+      "match:float",
+      "round:S",
+      "hand:3",
+      "dealer:2",
+      "scores:20400,36000,34300,28300",
+      "honba:0",
+      "sticks:1",
+      "hero:2",
+      "goal:place1",
+      "ties:0",
+      "maxfu:60",
+      "from:3"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  },
+  {
+    "id": "q-placement-050",
+    "topic": "train.t5.uma",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine Solve (solver.go) on a state from GenerateDrill (gamegen.go); assumptions in docs/RULES.md §23; payments docs/RULES.md §5, §6, §7"
+    },
+    "needs_review": true,
+    "prompt": "East 4, honba 1, riichi sticks on the table 1. Scores: South 47,200, West 31,800, You (North) 15,100, East (dealer) 24,900. The time limit has passed, so this is the last hand of the game. Scoring: start and return 30,000, no oka; floating uma by how many players finish at or above 30,000: one player +15P/-3P/-5P/-7P, two players +10P/+5P/-5P/-10P, three players +7P/+5P/+3P/-15P; tied players split the uma. Goal: finish in place 3 or better; a tie does not count. If you win this hand the game ends. You win with the smallest hand that reaches the goal, by a ron off South. How much does your uma plus oka change compared with the game ending now (raw points not counted)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "+0.0P"
+      },
+      {
+        "id": "b",
+        "text": "+10.0P"
+      },
+      {
+        "id": "c",
+        "text": "+15.0P"
+      },
+      {
+        "id": "d",
+        "text": "+5.0P"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Step 1, where you stand: if the game ended now you would be 4th with 15,100 points (hanchan -24.9P). Step 2, the win: ron with 6 han (haneman) (12000) makes the scores South 34,900, West 31,800, You (North) 28,400, East (dealer) 24,900. Step 3, the new result: place 3, uma and oka -5.0P (before -10.0P). Step 4, the change is +5.0P. The floating uma table is an informal source (docs/RULES.md §17), so this question needs review.",
+    "difficulty": "advanced",
+    "tags": [
+      "kind:uma-delta",
+      "match:float",
+      "round:E",
+      "hand:4",
+      "dealer:3",
+      "scores:47200,31800,15100,24900",
+      "honba:1",
+      "sticks:1",
+      "hero:2",
+      "goal:place3",
+      "ties:0",
+      "maxfu:0",
+      "from:0"
+    ],
+    "glossary_refs": [
+      "uma",
+      "oka",
+      "hanchan-score",
+      "placement"
+    ]
+  }
+]

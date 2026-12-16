@@ -1,0 +1,358 @@
+[
+  {
+    "id": "q-learn-4-1-which-wins",
+    "topic": "learn.4",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Score, ErrNoYaku (score.go)"
+    },
+    "needs_review": false,
+    "prompt": "Each hand below is complete and open: its last group was made with a called tile. Which one can win?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Plus an open triplet of 9 of characters (999m)",
+        "tiles": "234567p345s55s"
+      },
+      {
+        "id": "b",
+        "text": "Plus an open triplet of Green dragon (666z)",
+        "tiles": "234567p345s55s"
+      },
+      {
+        "id": "c",
+        "text": "Plus an open sequence 123 of characters (123m)",
+        "tiles": "234567p345s55s"
+      }
+    ],
+    "correct": "b",
+    "explanation": "A triplet of Green dragon is a yaku. The other two hands are complete but have no yaku, so they cannot win.",
+    "difficulty": "beginner",
+    "tags": [
+      "yaku",
+      "winning-hand"
+    ],
+    "glossary_refs": [
+      "yaku",
+      "winning-hand"
+    ]
+  },
+  {
+    "id": "q-learn-4-1-name",
+    "topic": "learn.4",
+    "source": {
+      "kind": "official",
+      "citation": "WRC Rules 2025 (v20250526) §3.3 Hands (winning hand)",
+      "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+    },
+    "needs_review": false,
+    "prompt": "What is a complete hand with at least one yaku called?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A winning hand"
+      },
+      {
+        "id": "b",
+        "text": "A closed hand"
+      },
+      {
+        "id": "c",
+        "text": "A seven pairs hand"
+      },
+      {
+        "id": "d",
+        "text": "A meld"
+      }
+    ],
+    "correct": "a",
+    "explanation": "A winning hand is a complete (valid) hand that has at least one yaku.",
+    "difficulty": "beginner",
+    "tags": [
+      "winning-hand"
+    ],
+    "glossary_refs": [
+      "winning-hand"
+    ]
+  },
+  {
+    "id": "q-learn-4-2-tanyao",
+    "topic": "learn.4",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Tile.IsSimple (tile.go)"
+    },
+    "needs_review": false,
+    "prompt": "Which of these hands is made only of simples?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hand A",
+        "tiles": "234m567p345s678s55m"
+      },
+      {
+        "id": "b",
+        "text": "Hand B",
+        "tiles": "123m567p345s678s55m"
+      },
+      {
+        "id": "c",
+        "text": "Hand C",
+        "tiles": "234m567p345s678s11z"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Hand B has a 1m, a terminal, and Hand C has honors. Only Hand A uses nothing but 2 to 8.",
+    "difficulty": "beginner",
+    "tags": [
+      "yaku",
+      "tanyao"
+    ],
+    "glossary_refs": [
+      "tanyao",
+      "han"
+    ]
+  },
+  {
+    "id": "q-learn-4-2-yakuhai",
+    "topic": "learn.4",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Tile.IsDragon (tile.go)"
+    },
+    "needs_review": false,
+    "prompt": "Which of these triplets is a triplet of dragons?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Triplet A",
+        "tiles": "111z"
+      },
+      {
+        "id": "b",
+        "text": "Triplet B",
+        "tiles": "222z"
+      },
+      {
+        "id": "c",
+        "text": "Triplet C",
+        "tiles": "666z"
+      },
+      {
+        "id": "d",
+        "text": "Triplet D",
+        "tiles": "999m"
+      }
+    ],
+    "correct": "c",
+    "explanation": "6z is the Green dragon. 111z and 222z are winds, and 999m is a triplet of terminals.",
+    "difficulty": "beginner",
+    "tags": [
+      "yaku",
+      "yakuhai"
+    ],
+    "glossary_refs": [
+      "yakuhai"
+    ]
+  },
+  {
+    "id": "q-learn-4-3-can-it-win",
+    "topic": "learn.4",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Score, ErrNoYaku (score.go)"
+    },
+    "needs_review": false,
+    "prompt": "A hand is complete, has no yaku, and holds three dora tiles. Can it win?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes: three dora are enough"
+      },
+      {
+        "id": "b",
+        "text": "No: it needs a yaku, and dora are not a yaku"
+      },
+      {
+        "id": "c",
+        "text": "Only if the hand is closed"
+      }
+    ],
+    "correct": "b",
+    "explanation": "Dora add han to a hand that already has a yaku. They never count as a yaku themselves.",
+    "difficulty": "beginner",
+    "tags": [
+      "dora",
+      "yaku"
+    ],
+    "glossary_refs": [
+      "dora",
+      "yaku"
+    ]
+  },
+  {
+    "id": "q-learn-4-3-total-han",
+    "topic": "learn.4",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: Score (score.go)"
+    },
+    "needs_review": false,
+    "prompt": "A hand has one yaku worth 1 han (a triplet of Green dragon) and holds three dora tiles. How many han is that in total?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3"
+      },
+      {
+        "id": "b",
+        "text": "4"
+      },
+      {
+        "id": "c",
+        "text": "5"
+      },
+      {
+        "id": "d",
+        "text": "6"
+      }
+    ],
+    "correct": "b",
+    "explanation": "1 han for the yaku plus 1 han for each of the three dora: 4 han.",
+    "difficulty": "beginner",
+    "tags": [
+      "dora",
+      "han"
+    ],
+    "glossary_refs": [
+      "han",
+      "dora"
+    ]
+  },
+  {
+    "id": "q-learn-4-4-wrap",
+    "topic": "learn.4",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: DoraFromIndicator (tile.go)"
+    },
+    "needs_review": false,
+    "prompt": "The dora indicator is the 9 of circles. Which tile is the dora?",
+    "prompt_tiles": "9p",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tile A",
+        "tiles": "8p"
+      },
+      {
+        "id": "b",
+        "text": "Tile B",
+        "tiles": "1p"
+      },
+      {
+        "id": "c",
+        "text": "Tile C",
+        "tiles": "1m"
+      },
+      {
+        "id": "d",
+        "text": "Tile D",
+        "tiles": "9s"
+      }
+    ],
+    "correct": "b",
+    "explanation": "The dora is the next tile in the same suit, and after 9 comes 1 again: 1 of circles.",
+    "difficulty": "beginner",
+    "tags": [
+      "dora",
+      "indicator"
+    ],
+    "glossary_refs": [
+      "dora-indicator"
+    ]
+  },
+  {
+    "id": "q-learn-4-4-dragon",
+    "topic": "learn.4",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: DoraFromIndicator (tile.go)"
+    },
+    "needs_review": false,
+    "prompt": "The dora indicator is the Red dragon. Which tile is the dora?",
+    "prompt_tiles": "7z",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tile A",
+        "tiles": "5z"
+      },
+      {
+        "id": "b",
+        "text": "Tile B",
+        "tiles": "6z"
+      },
+      {
+        "id": "c",
+        "text": "Tile C",
+        "tiles": "1z"
+      },
+      {
+        "id": "d",
+        "text": "Tile D",
+        "tiles": "7z"
+      }
+    ],
+    "correct": "a",
+    "explanation": "Dragons go Green, Red, White, then Green again. After Red comes White, which is 5z.",
+    "difficulty": "beginner",
+    "tags": [
+      "dora",
+      "indicator"
+    ],
+    "glossary_refs": [
+      "dora-indicator"
+    ]
+  },
+  {
+    "id": "q-learn-4-4-two-indicators",
+    "topic": "learn.4",
+    "source": {
+      "kind": "engine",
+      "citation": "api/engine: DoraFromIndicator (tile.go)"
+    },
+    "needs_review": false,
+    "prompt": "Two dora indicators are both the 7 of circles. You hold the tiles shown. How many han do your dora give?",
+    "prompt_tiles": "888p",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2"
+      },
+      {
+        "id": "b",
+        "text": "3"
+      },
+      {
+        "id": "c",
+        "text": "4"
+      },
+      {
+        "id": "d",
+        "text": "6"
+      }
+    ],
+    "correct": "d",
+    "explanation": "Both indicators make 8p the dora. You hold three 8p, and each is worth 1 han for each indicator: 3 × 2 = 6 han.",
+    "difficulty": "beginner",
+    "tags": [
+      "dora",
+      "han"
+    ],
+    "glossary_refs": [
+      "dora",
+      "kan-dora"
+    ]
+  }
+]

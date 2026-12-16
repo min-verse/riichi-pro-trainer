@@ -1,0 +1,60 @@
+{
+  "id": "learn-4-3-dora-is-not-a-yaku",
+  "topic": "learn.4",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §3.5 Scoring (dora), §11.4; docs/RULES.md §8",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Dora are not a yaku",
+  "order": 13,
+  "unlocks_after": "learn-4-2-why-a-yaku-is-required",
+  "introduces_terms": [
+    "dora"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "A **dora** is a bonus tile: each dora tile in your hand adds 1 han. The dora of a hand is chosen by the dora indicator (lesson 4.4 shows how)."
+    },
+    {
+      "type": "text",
+      "markdown": "But a dora is **not** a yaku. Dora add value to a hand that already has a yaku. They can never make a hand able to win on their own."
+    },
+    {
+      "type": "tiles",
+      "hand": "234567p345s55s",
+      "melds": [
+        {
+          "type": "pon",
+          "tiles": "999m",
+          "called_from": "left"
+        }
+      ],
+      "highlight": "555s",
+      "caption": "Suppose the dora is the 5 of bamboo. This hand holds three of them: 3 han of dora, but still no yaku. It cannot win."
+    },
+    {
+      "type": "tiles",
+      "hand": "234567p345s55s",
+      "melds": [
+        {
+          "type": "pon",
+          "tiles": "666z",
+          "called_from": "left"
+        }
+      ],
+      "highlight": "555s",
+      "caption": "With a triplet of Green dragon the hand has a yaku worth 1 han, plus the three dora: 4 han."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-4-3-can-it-win"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-4-3-total-han"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "learn-1-3-terminals-and-simples",
+  "topic": "learn.1",
+  "source": {
+    "kind": "official",
+    "citation": "WRC Rules 2025 (v20250526) §3.1 Tiles",
+    "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
+  },
+  "needs_review": false,
+  "title": "Terminals and simples",
+  "order": 3,
+  "unlocks_after": "learn-1-2-four-copies",
+  "introduces_terms": [
+    "terminal",
+    "simple"
+  ],
+  "steps": [
+    {
+      "type": "text",
+      "markdown": "Two kinds of tiles matter a lot later. **Terminals** are the 1 and the 9 of each suit: six kinds. **Simples** are the numbers 2 to 8 of each suit. (The official rules name them \"inside tiles\".) Honors are neither terminals nor simples."
+    },
+    {
+      "type": "tiles",
+      "hand": "19m19p19s",
+      "caption": "The six terminals: 1 and 9 of each suit."
+    },
+    {
+      "type": "tiles",
+      "hand": "2345678m2345678p2345678s",
+      "interactive": true,
+      "caption": "The 21 simples: 2 to 8 in every suit."
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-1-3-count-terminals"
+    },
+    {
+      "type": "check",
+      "question_id": "q-learn-1-3-simple"
+    }
+  ]
+}
