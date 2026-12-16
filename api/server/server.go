@@ -85,6 +85,7 @@ func (s *Server) Handler() http.Handler {
 	mux.HandleFunc("GET /api/scoring-table", s.scoringTable)
 	mux.HandleFunc("GET /api/yaku", s.yakuList)
 	mux.HandleFunc("GET /api/zodiac/sun-sign", s.sunSign)
+	mux.HandleFunc("POST /api/zodiac/chart", s.chart)
 	mux.HandleFunc("GET /api/progress", s.withUser(s.getProgress))
 	mux.HandleFunc("PUT /api/progress", s.withUser(s.putProgress))
 	mux.HandleFunc("DELETE /api/progress", s.withUser(s.deleteProgress))
@@ -93,13 +94,13 @@ func (s *Server) Handler() http.Handler {
 
 func logRequests(next http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if strings.HasPrefix(r.URL.Path, "/api/zodiac/") {
+			next.ServeHTTP(w, r) // birth data: these routes log nothing
+			return
+		}
 		start := time.Now()
 		next.ServeHTTP(w, r)
-		uri := r.URL.RequestURI()
-		if strings.HasPrefix(r.URL.Path, "/api/zodiac/") {
-			uri = r.URL.Path // the query holds a birth date: do not log it
-		}
-		log.Printf("%s %s %v", r.Method, uri, time.Since(start).Round(time.Microsecond))
+		log.Printf("%s %s %v", r.Method, r.URL.RequestURI(), time.Since(start).Round(time.Microsecond))
 	})
 }
 

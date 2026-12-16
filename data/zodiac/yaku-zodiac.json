@@ -6,7 +6,7 @@
     "start_day": 1,
     "days": 18,
     "tier": "Very common",
-    "start_longitude": 281.1,
+    "start_longitude": 281.1444,
     "keywords": [
       "methodical",
       "patient",
@@ -22,7 +22,7 @@
     "start_day": 19,
     "days": 17,
     "tier": "Very common",
-    "start_longitude": 299.5,
+    "start_longitude": 299.484,
     "keywords": [
       "easygoing",
       "unfussy",
@@ -38,7 +38,7 @@
     "start_day": 5,
     "days": 3,
     "tier": "Rare yakuman",
-    "start_longitude": 316.8,
+    "start_longitude": 316.7558,
     "keywords": [
       "serene",
       "pure",
@@ -54,7 +54,7 @@
     "start_day": 8,
     "days": 16,
     "tier": "Very common",
-    "start_longitude": 319.8,
+    "start_longitude": 319.7951,
     "keywords": [
       "independent",
       "self-made",
@@ -70,7 +70,7 @@
     "start_day": 24,
     "days": 16,
     "tier": "Very common",
-    "start_longitude": 335.9,
+    "start_longitude": 335.9463,
     "keywords": [
       "warm",
       "welcoming",
@@ -86,7 +86,7 @@
     "start_day": 12,
     "days": 15,
     "tier": "Very common",
-    "start_longitude": 352.0,
+    "start_longitude": 351.9788,
     "keywords": [
       "instinctive",
       "quick",
@@ -102,7 +102,7 @@
     "start_day": 27,
     "days": 4,
     "tier": "Common yakuman",
-    "start_longitude": 6.9,
+    "start_longitude": 6.885,
     "keywords": [
       "commanding",
       "charismatic",
@@ -118,7 +118,7 @@
     "start_day": 31,
     "days": 16,
     "tier": "Very common",
-    "start_longitude": 10.8,
+    "start_longitude": 10.8386,
     "keywords": [
       "loyal",
       "principled",
@@ -134,7 +134,7 @@
     "start_day": 16,
     "days": 14,
     "tier": "Common",
-    "start_longitude": 26.6,
+    "start_longitude": 26.5629,
     "keywords": [
       "neat",
       "symmetrical",
@@ -150,7 +150,7 @@
     "start_day": 30,
     "days": 14,
     "tier": "Common",
-    "start_longitude": 40.2,
+    "start_longitude": 40.2075,
     "keywords": [
       "unconventional",
       "collector",
@@ -166,7 +166,7 @@
     "start_day": 14,
     "days": 5,
     "tier": "Common yakuman",
-    "start_longitude": 53.8,
+    "start_longitude": 53.7559,
     "keywords": [
       "stoic",
       "self-sufficient",
@@ -182,7 +182,7 @@
     "start_day": 19,
     "days": 14,
     "tier": "Common",
-    "start_longitude": 58.6,
+    "start_longitude": 58.5741,
     "keywords": [
       "pattern-seeking",
       "harmonizing",
@@ -198,7 +198,7 @@
     "start_day": 2,
     "days": 13,
     "tier": "Common",
-    "start_longitude": 72.0,
+    "start_longitude": 72.0169,
     "keywords": [
       "goal-oriented",
       "direct",
@@ -214,7 +214,7 @@
     "start_day": 15,
     "days": 14,
     "tier": "Common",
-    "start_longitude": 84.5,
+    "start_longitude": 84.4503,
     "keywords": [
       "devoted",
       "focused",
@@ -230,7 +230,7 @@
     "start_day": 29,
     "days": 4,
     "tier": "Common yakuman",
-    "start_longitude": 97.8,
+    "start_longitude": 97.8083,
     "keywords": [
       "traditional",
       "old-soul",
@@ -246,7 +246,7 @@
     "start_day": 3,
     "days": 13,
     "tier": "Common",
-    "start_longitude": 101.6,
+    "start_longitude": 101.6221,
     "keywords": [
       "steadfast",
       "blunt",
@@ -262,7 +262,7 @@
     "start_day": 16,
     "days": 12,
     "tier": "Moderate",
-    "start_longitude": 114.0,
+    "start_longitude": 114.0185,
     "keywords": [
       "adventurous",
       "edge-dwelling",
@@ -278,7 +278,7 @@
     "start_day": 28,
     "days": 12,
     "tier": "Moderate",
-    "start_longitude": 125.5,
+    "start_longitude": 125.4763,
     "keywords": [
       "guarded",
       "quietly strong",
@@ -294,7 +294,7 @@
     "start_day": 9,
     "days": 3,
     "tier": "Rare yakuman",
-    "start_longitude": 137.0,
+    "start_longitude": 136.9639,
     "keywords": [
       "adaptable",
       "wandering",
@@ -310,7 +310,7 @@
     "start_day": 12,
     "days": 11,
     "tier": "Moderate",
-    "start_longitude": 139.8,
+    "start_longitude": 139.8421,
     "keywords": [
       "bold",
       "fearless",
@@ -326,7 +326,7 @@
     "start_day": 23,
     "days": 11,
     "tier": "Moderate",
-    "start_longitude": 150.4,
+    "start_longitude": 150.4223,
     "keywords": [
       "patient",
       "late-blooming",
@@ -342,7 +342,7 @@
     "start_day": 3,
     "days": 11,
     "tier": "Moderate",
-    "start_longitude": 161.1,
+    "start_longitude": 161.0511,
     "keywords": [
       "opportunistic",
       "resourceful",
@@ -358,7 +358,7 @@
     "start_day": 14,
     "days": 5,
     "tier": "Common yakuman",
-    "start_longitude": 171.7,
+    "start_longitude": 171.7365,
     "keywords": [
       "all-in",
       "competitive",
@@ -374,7 +374,7 @@
     "start_day": 19,
     "days": 11,
     "tier": "Moderate",
-    "start_longitude": 176.6,
+    "start_longitude": 176.6139,
     "keywords": [
       "resilient",
       "bold",
@@ -390,7 +390,7 @@
     "start_day": 30,
     "days": 11,
     "tier": "Moderate",
-    "start_longitude": 187.4,
+    "start_longitude": 187.3919,
     "keywords": [
       "disciplined",
       "principled",
@@ -406,7 +406,7 @@
     "start_day": 11,
     "days": 11,
     "tier": "Moderate",
-    "start_longitude": 198.2,
+    "start_longitude": 198.2376,
     "keywords": [
       "pure",
       "devoted",
@@ -422,7 +422,7 @@
     "start_day": 22,
     "days": 3,
     "tier": "Rare yakuman",
-    "start_longitude": 209.2,
+    "start_longitude": 209.1518,
     "keywords": [
       "fresh",
       "natural",
@@ -438,7 +438,7 @@
     "start_day": 25,
     "days": 10,
     "tier": "Uncommon",
-    "start_longitude": 212.1,
+    "start_longitude": 212.1401,
     "keywords": [
       "ambitious",
       "regal-in-training",
@@ -454,7 +454,7 @@
     "start_day": 4,
     "days": 10,
     "tier": "Uncommon",
-    "start_longitude": 222.1,
+    "start_longitude": 222.1359,
     "keywords": [
       "synchronistic",
       "loyal-circled",
@@ -470,7 +470,7 @@
     "start_day": 14,
     "days": 10,
     "tier": "Uncommon",
-    "start_longitude": 232.2,
+    "start_longitude": 232.1823,
     "keywords": [
       "extreme",
       "solitary",
@@ -486,7 +486,7 @@
     "start_day": 24,
     "days": 3,
     "tier": "Rare yakuman",
-    "start_longitude": 242.3,
+    "start_longitude": 242.274,
     "keywords": [
       "uncompromising",
       "stoic",
@@ -502,7 +502,7 @@
     "start_day": 27,
     "days": 10,
     "tier": "Uncommon",
-    "start_longitude": 245.3,
+    "start_longitude": 245.3093,
     "keywords": [
       "meticulous",
       "double-checking",
@@ -518,7 +518,7 @@
     "start_day": 7,
     "days": 9,
     "tier": "Uncommon",
-    "start_longitude": 255.5,
+    "start_longitude": 255.4491,
     "keywords": [
       "lavish",
       "high-investing",
@@ -534,7 +534,7 @@
     "start_day": 16,
     "days": 9,
     "tier": "Uncommon",
-    "start_longitude": 264.6,
+    "start_longitude": 264.5985,
     "keywords": [
       "sharp-eyed",
       "opportunistic",
@@ -550,7 +550,7 @@
     "start_day": 25,
     "days": 2,
     "tier": "Very rare yakuman",
-    "start_longitude": 273.8,
+    "start_longitude": 273.7631,
     "keywords": [
       "worldly",
       "expansive",
@@ -566,7 +566,7 @@
     "start_day": 27,
     "days": 2,
     "tier": "Very rare yakuman",
-    "start_longitude": 275.8,
+    "start_longitude": 275.801,
     "keywords": [
       "quietly fortunate",
       "humble",
@@ -582,7 +582,7 @@
     "start_day": 29,
     "days": 1,
     "tier": "Very rare yakuman",
-    "start_longitude": 277.8,
+    "start_longitude": 277.8391,
     "keywords": [
       "devious",
       "daring",
@@ -598,7 +598,7 @@
     "start_day": 30,
     "days": 2,
     "tier": "Very rare yakuman",
-    "start_longitude": 278.9,
+    "start_longitude": 278.8583,
     "keywords": [
       "blessed",
       "fortunate",

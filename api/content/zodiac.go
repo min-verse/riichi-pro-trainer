@@ -2,14 +2,18 @@ package content
 
 import (
 	"fmt"
+	"math"
 	"time"
+
+	"riichi-pro-trainer/api/astro"
 )
 
 // Sign is one yaku of the Yaku Zodiac wheel (data/zodiac/yaku-zodiac.json,
 // specified in docs/ASTROLOGY.md). For entertainment only.
 //
-// Days is the length in a non-leap year. StartLongitude is the doc's
-// approximate Sun longitude in degrees.
+// Days is the length in a non-leap year. StartLongitude is where the sign's
+// arc of the ecliptic begins: see BoundaryLongitude. Each arc ends where the
+// next sign's begins, and Tenhou's arc ends at Riichi's.
 type Sign struct {
 	ID             string   `json:"id"`
 	Name           string   `json:"name"`
@@ -46,6 +50,21 @@ func LoadZodiac(path string) (*Zodiac, error) {
 	if total != 365 {
 		return nil, fmt.Errorf("%s: sign spans sum to %d days, want 365", path, total)
 	}
+	// The arcs must run forward around the circle exactly once.
+	arcs := 0.0
+	for i, s := range signs {
+		if s.StartLongitude < 0 || s.StartLongitude >= 360 {
+			return nil, fmt.Errorf("%s: sign %q longitude %v is not in [0, 360)", path, s.ID, s.StartLongitude)
+		}
+		w := arcWidth(s.StartLongitude, signs[(i+1)%len(signs)].StartLongitude)
+		if w == 0 || w > 30 {
+			return nil, fmt.Errorf("%s: sign %q has an arc of %v degrees", path, s.ID, w)
+		}
+		arcs += w
+	}
+	if math.Abs(arcs-360) > 1e-6 {
+		return nil, fmt.Errorf("%s: arcs cover %v degrees, want 360", path, arcs)
+	}
 	return &Zodiac{Signs: signs}, nil
 }
 
@@ -66,4 +85,31 @@ func (z *Zodiac) SunSign(month, day int) (sign Sign, ok bool) {
 		sign = s
 	}
 	return sign, true
+}
+
+// BoundaryLongitude is the Sun's apparent ecliptic longitude at 12:00 UTC on a
+// month and day of the non-leap reference year 2001, rounded down to 0.0001°
+// (down, so that noon on the start date always falls inside the sign). It
+// defines where each sign's arc starts (docs/ASTROLOGY.md section 2).
+func BoundaryLongitude(month, day int) float64 {
+	lon := astro.SunLongitude(time.Date(2001, time.Month(month), day, 12, 0, 0, 0, time.UTC))
+	return astro.Norm(math.Floor(lon*1e4) / 1e4)
+}
+
+// arcWidth is how far it is from a forward to b, in [0, 360).
+func arcWidth(a, b float64) float64 { return astro.Norm(b - a) }
+
+// ArcSign returns the sign whose arc of the ecliptic holds a longitude (any
+// angle; it is reduced to 0-360 first). A longitude exactly on a boundary
+// belongs to the sign that starts there. This is the lookup for the moon and
+// rising signs.
+func (z *Zodiac) ArcSign(longitude float64) Sign {
+	lon := astro.Norm(longitude)
+	for i, s := range z.Signs {
+		next := z.Signs[(i+1)%len(z.Signs)].StartLongitude
+		if arcWidth(s.StartLongitude, lon) < arcWidth(s.StartLongitude, next) {
+			return s
+		}
+	}
+	panic("content: zodiac arcs do not cover the circle") // LoadZodiac rules this out
 }

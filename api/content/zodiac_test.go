@@ -1,10 +1,13 @@
 package content
 
 import (
+	"math"
 	"os"
 	"path/filepath"
 	"testing"
 	"time"
+
+	"riichi-pro-trainer/api/astro"
 )
 
 func loadZodiac(t *testing.T) *Zodiac {
@@ -116,5 +119,85 @@ func TestLoadZodiacRejectsGaps(t *testing.T) {
 		if _, err := LoadZodiac(path); err == nil {
 			t.Errorf("%s: loaded without error", name)
 		}
+	}
+}
+
+// The stored boundaries are the Sun formula's values (cmd/genzodiac writes them).
+func TestZodiacLongitudesMatchSun(t *testing.T) {
+	for _, s := range loadZodiac(t).Signs {
+		if want := BoundaryLongitude(s.StartMonth, s.StartDay); s.StartLongitude != want {
+			t.Errorf("%s: stored %v, Sun formula %v (run go run ./cmd/genzodiac)", s.ID, s.StartLongitude, want)
+		}
+	}
+}
+
+func TestArcSignBoundariesAndWraparound(t *testing.T) {
+	z := loadZodiac(t)
+	n := len(z.Signs)
+	for i, s := range z.Signs {
+		prev := z.Signs[(i+n-1)%n]
+		if got := z.ArcSign(s.StartLongitude); got.ID != s.ID {
+			t.Errorf("start of %s (%v) -> %s", s.ID, s.StartLongitude, got.ID)
+		}
+		if got := z.ArcSign(s.StartLongitude - 1e-7); got.ID != prev.ID {
+			t.Errorf("just before %s -> %s, want %s", s.ID, got.ID, prev.ID)
+		}
+	}
+	// Ippatsu's arc (about 352° to 6.9°) holds 0°; Tenhou's ends at Riichi's start.
+	for _, c := range []struct {
+		lon  float64
+		want string
+	}{
+		{0, "ippatsu"}, {360, "ippatsu"}, {-0.0001, "ippatsu"}, {359.9999, "ippatsu"}, {720, "ippatsu"},
+		{6.88, "ippatsu"}, {6.8851, "daisangen"}, {-360 + 6.8851, "daisangen"},
+		{280, "tenhou"}, {281.1443, "tenhou"}, {281.1444, "riichi"}, {277.84, "suukantsu"},
+	} {
+		if got := z.ArcSign(c.lon); got.ID != c.want {
+			t.Errorf("ArcSign(%v) = %s, want %s", c.lon, got.ID, c.want)
+		}
+	}
+	// Sweep the circle: each step lands in exactly one arc, and the arc widths
+	// seen add up to 360°.
+	count := map[string]int{}
+	for k := 0; k < 360000; k++ { // every 0.001°
+		count[z.ArcSign(float64(k)/1e3).ID]++
+	}
+	if len(count) != n {
+		t.Errorf("sweep hit %d signs, want %d", len(count), n)
+	}
+}
+
+// The spec promises the sun sign by date and by longitude agree to within
+// about a day. In 2001 (the reference year) they agree exactly at noon UTC.
+// In other years the Gregorian calendar drifts against the Sun (leap days, and
+// no leap day in 1900 or 2100), so a date's Sun sits at most this many days
+// away from where it sat on the same date in 2001.
+func TestSunSignDateAgreesWithLongitude(t *testing.T) {
+	z := loadZodiac(t)
+	const maxLagDays = 1.75 // measured: 1.50 (Jan 1904, after the skipped 1900 leap day)
+	worst, worstDay := 0.0, ""
+	for year := 1900; year <= 2100; year++ {
+		for d := time.Date(year, 1, 1, 12, 0, 0, 0, time.UTC); d.Year() == year; d = d.AddDate(0, 0, 1) {
+			if year == 2001 {
+				byDate, _ := z.SunSign(int(d.Month()), d.Day())
+				if bySun := z.ArcSign(astro.SunLongitude(d)); bySun.ID != byDate.ID {
+					t.Fatalf("%s: date sign %s, Sun longitude sign %s", d.Format(time.DateOnly), byDate.ID, bySun.ID)
+				}
+			}
+			if d.Month() == 2 && d.Day() == 29 {
+				continue // no 2001 counterpart
+			}
+			ref := time.Date(2001, d.Month(), d.Day(), 12, 0, 0, 0, time.UTC)
+			gap := astro.SunLongitude(d) - astro.SunLongitude(ref)
+			gap = astro.Norm(gap+180) - 180
+			days := gap / 0.9856 // the Sun's mean motion in degrees per day
+			if math.Abs(days) > math.Abs(worst) {
+				worst, worstDay = days, d.Format(time.DateOnly)
+			}
+		}
+	}
+	t.Logf("largest calendar lag 1900-2100: %.2f days (%s)", worst, worstDay)
+	if math.Abs(worst) > maxLagDays {
+		t.Errorf("calendar lag %.2f days on %s, more than %v", worst, worstDay, maxLagDays)
 	}
 }
