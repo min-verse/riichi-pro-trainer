@@ -1,9 +1,10 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { ZodiacResult } from "@/components/ZodiacResult";
-import { CITIES } from "./cities";
+import { readFileSync } from "node:fs";
+import { cityLabel, fold, indexCities, type City, type CityFile } from "./cities";
 import { shareRows, shareText } from "./shareImage";
-import { buildRequest, dateRange, formatOffset, parseOffset, risingBlurb, utcOffsetMinutes, type Chart, type Sign } from "./zodiac";
+import { buildRequest, dateRange, formatOffset, parseOffset, risingBlurb, utcOffsetMinutes, zoneOffset, type Chart, type Sign } from "./zodiac";
 
 const sign = (name: string, over: Partial<Sign> = {}): Sign => ({
   id: name.toLowerCase(), name, start_month: 2, start_day: 24, days: 16, tier: "Very common", start_longitude: 335.9,
@@ -21,23 +22,49 @@ describe("time zones", () => {
     expect(utcOffsetMinutes("America/New_York", "2024-03-10", "01:30")).toBe(-300);
     expect(utcOffsetMinutes("America/New_York", "2024-03-10", "03:30")).toBe(-240);
   });
-  it("knows every listed zone, within the API's limits", () => {
-    for (const c of CITIES) {
-      expect(Math.abs(utcOffsetMinutes(c.zone, "1995-06-15")), c.name).toBeLessThanOrEqual(840);
-      expect(Math.abs(c.lat), c.name).toBeLessThanOrEqual(90);
-      expect(Math.abs(c.lon), c.name).toBeLessThanOrEqual(180);
-    }
-    expect(new Set(CITIES.map((c) => c.id)).size).toBe(CITIES.length);
-  });
   it("reads and writes manual offsets", () => {
     expect([parseOffset("+09:00"), parseOffset("-3:30"), parseOffset("−05:00"), parseOffset("5")]).toEqual([540, -210, -300, 300]);
     for (const bad of ["", "abc", "+15:00", "+09:75"]) expect(parseOffset(bad), bad).toBeNull();
     for (const m of [0, 540, -210, 345]) expect(parseOffset(formatOffset(m))).toBe(m);
   });
-  it("builds the request from a city or a manual offset", () => {
-    const tokyo = CITIES.find((c) => c.name === "Tokyo, Japan")!;
-    expect(buildRequest("2000-01-01", "21:00", tokyo, 0)).toEqual({ date: "2000-01-01", time: "21:00", utc_offset_minutes: 540, lat: 35.69, lon: 139.69 });
+  it("builds the request from a city or a manual offset, without the city's name", () => {
+    const tokyo: City = { name: "Tokyo", region: "Tokyo", country: "Japan", lat: 35.69, lon: 139.69, zone: "Asia/Tokyo" };
+    expect(buildRequest("2000-01-01", "21:00", tokyo)).toEqual({ date: "2000-01-01", time: "21:00", utc_offset_minutes: 540, lat: 35.69, lon: 139.69 });
+    expect(buildRequest("2000-01-01", "21:00", tokyo, 0).utc_offset_minutes).toBe(0); // manual wins, place kept
     expect(buildRequest("2000-01-01", "", undefined, -300)).toEqual({ date: "2000-01-01", utc_offset_minutes: -300 });
+    expect(zoneOffset("Nowhere/Town", "2000-01-01")).toBeUndefined();
+    expect(() => buildRequest("2000-01-01", "", { ...tokyo, zone: "Nowhere/Town" })).toThrow();
+  });
+});
+
+describe("offline city search", () => {
+  const file: CityFile = JSON.parse(readFileSync(new URL("../public/data/cities.json", import.meta.url), "utf8"));
+  const index = indexCities(file);
+  const first = (q: string) => { const [c] = index.search(q); return c && cityLabel(c); };
+
+  it("holds the whole cities15000 list, with usable places and zones", () => {
+    expect(file.rows.length).toBeGreaterThan(30000);
+    for (const [name, , , admin, lat, lon, zone] of file.rows) {
+      if (!(Math.abs(lat) <= 90 && Math.abs(lon) <= 180 && file.zones[zone] && file.admins[admin] !== undefined)) throw new Error(`bad row ${name}`);
+    }
+    for (const z of file.zones) expect(zoneOffset(z, "1995-06-15"), z).toBeDefined();
+  });
+  it("ranks by match, then population, ignoring accents and punctuation", () => {
+    expect(first("tokyo")).toBe("Tokyo, Japan");
+    expect(first("london")).toBe("London, England, United Kingdom");
+    expect(first("sao pau")).toMatch(/^São Paulo, .*Brazil$/);
+    expect(first("TROMSO")).toMatch(/^Tromsø, .*Norway$/);
+    expect(fold("  Saint-Étienne ")).toBe("saint etienne");
+  });
+  it("narrows by region or country after a comma", () => {
+    expect(first("london, canada")).toBe("London, Ontario, Canada");
+    expect(first("paris, texas")).toBe("Paris, Texas, United States");
+    expect(index.search("paris, texas")[0].zone).toBe("America/Chicago");
+  });
+  it("returns a short list, and nothing for one letter or nonsense", () => {
+    expect(index.search("san")).toHaveLength(10);
+    expect(index.search("a")).toEqual([]);
+    expect(index.search("qqqqzz")).toEqual([]);
   });
 });
 

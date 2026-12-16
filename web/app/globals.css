@@ -349,3 +349,11 @@ h1, h2, h3, p, li { overflow-wrap: anywhere; }
 .zodiac-label { font-weight: 600; font-size: 0.95rem; display: block; }
 .zodiac-meta { margin: 0; font-size: 0.9rem; }
 .zodiac-today { color: var(--accent); }
+.city-picker { max-width: 28rem; margin-top: 0.75rem; }
+.city-picker label { display: block; font-weight: 600; margin-bottom: 0.25rem; }
+.city-picker input { width: 100%; }
+.city-list { list-style: none; margin: 0.25rem 0 0; padding: 0.25rem; max-height: 16rem; overflow-y: auto; background: var(--surface); border: 2px solid var(--control); border-radius: 12px; }
+.city-list li { padding: 0.5rem 0.75rem; border-radius: 8px; cursor: pointer; min-height: 44px; }
+.city-list li:hover { text-decoration: underline; }
+.city-list li[aria-selected="true"] { background: var(--accent); color: var(--accent-text); }
+.city-status { margin: 0.25rem 0; font-size: 0.9rem; }

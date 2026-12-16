@@ -1,7 +1,8 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { CITIES } from "@/lib/cities";
-import { buildRequest, dateRange, fetchChart, fetchSunSign, formatOffset, parseOffset, type Chart, type Sign } from "@/lib/zodiac";
+import { cityLabel, type City } from "@/lib/cities";
+import { buildRequest, dateRange, fetchChart, fetchSunSign, formatOffset, parseOffset, zoneOffset, type Chart, type Sign } from "@/lib/zodiac";
+import { CityPicker } from "./CityPicker";
 import { ZodiacResult } from "./ZodiacResult";
 import { ZodiacShare } from "./ZodiacShare";
 
@@ -37,7 +38,9 @@ function Today() {
 export function Zodiac() {
   const [date, setDate] = useState("");
   const [time, setTime] = useState("");
-  const [cityId, setCityId] = useState("");
+  const [cityText, setCityText] = useState("");
+  const [city, setCity] = useState<City>();
+  const [ownOffset, setOwnOffset] = useState(false);
   const [offset, setOffset] = useState("+00:00");
   const [chart, setChart] = useState<Chart>();
   const [error, setError] = useState("");
@@ -52,19 +55,26 @@ export function Zodiac() {
   useEffect(() => { if (chart) heading.current?.focus(); }, [chart]);
 
   /** An answer for details that have since been edited must not be shown. */
-  const edit = (set: (v: string) => void) => (e: { target: { value: string } }) => {
-    set(e.target.value);
+  function changed() {
     latest.current++;
     setChart(undefined);
     setError("");
     setBusy(false);
+  }
+  const edit = (set: (v: string) => void) => (e: { target: { value: string } }) => {
+    set(e.target.value);
+    changed();
   };
+
+  const manual = ownOffset || !city;
+  const resolved = city && date ? zoneOffset(city.zone, date, time) : undefined;
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
-    const city = CITIES.find((c) => c.id === cityId);
-    const minutes = city ? 0 : parseOffset(offset);
+    const minutes = manual ? parseOffset(offset) : undefined;
     if (!date) return setError("Enter your birth date.");
+    if (cityText.trim() && !city) return setError("Pick your city from the list, or clear the city box.");
+    if (!manual && resolved === undefined) return setError("This browser does not know that city’s time zone. Set the UTC offset yourself.");
     if (minutes === null) return setError("Enter the UTC offset like +09:00 or -05:00, between -14:00 and +14:00.");
     const request = ++latest.current;
     setError("");
@@ -94,23 +104,43 @@ export function Zodiac() {
             Birth time (optional)
             <input type="time" autoComplete="off" value={time} onChange={edit(setTime)} />
           </label>
-          <label>
-            Birth city (optional)
-            <select value={cityId} onChange={edit(setCityId)}>
-              <option value="">Not listed or not saying</option>
-              {CITIES.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
-            </select>
-          </label>
-          {!cityId && (
+        </div>
+        <CityPicker
+          text={cityText}
+          city={city}
+          onText={(t) => { setCityText(t); setCity(undefined); changed(); }}
+          onPick={(c) => { setCity(c); setCityText(cityLabel(c)); changed(); }}
+        />
+        {city && (
+          <>
+            {!ownOffset && (
+              <p className="muted">
+                Time zone: {city.zone}
+                {resolved !== undefined && <>, UTC{formatOffset(resolved)} on your birth date</>}
+              </p>
+            )}
+            <label className="chip">
+              <input type="checkbox" checked={ownOffset} onChange={(e) => {
+                // Start from the zone's own answer, so only a correction needs typing.
+                if (e.target.checked && resolved !== undefined) setOffset(formatOffset(resolved));
+                setOwnOffset(e.target.checked);
+                changed();
+              }} />
+              Set the UTC offset myself
+            </label>
+          </>
+        )}
+        {manual && (
+          <div className="row fields">
             <label>
               UTC offset where you were born
               <input type="text" inputMode="text" autoComplete="off" value={offset} onChange={edit(setOffset)} aria-describedby="offset-help" />
             </label>
-          )}
-        </div>
+          </div>
+        )}
         <p className="muted">
           Without a time, you get the moon signs for that whole day and no rising sign. The rising sign also needs a city.
-          {!cityId && <span id="offset-help"> The offset starts as this device’s: change it if you were born in another time zone, remembering summer time.</span>}
+          {manual && <span id="offset-help"> Write the offset like +09:00 or -05:00, remembering summer time.{!city && " It starts as this device’s."}</span>}
         </p>
         <p className="bad" role="alert">{error}</p>
         <button type="submit" className="btn" disabled={busy}>{busy ? "Reading the wall…" : "Show my signs"}</button>

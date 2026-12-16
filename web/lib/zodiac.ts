@@ -73,6 +73,15 @@ export function utcOffsetMinutes(zone: string, date: string, time = "12:00"): nu
   return offsetAt(zone, local - first * 60000);
 }
 
+/** The city's offset on a date, or undefined if this browser does not know the zone. */
+export function zoneOffset(zone: string, date: string, time = ""): number | undefined {
+  try {
+    return utcOffsetMinutes(zone, date, time || "12:00");
+  } catch {
+    return undefined; // RangeError: unknown zone, or an unreadable date
+  }
+}
+
 /** "+09:00", "-03:30" -> minutes; null if unreadable or beyond ±14 h. */
 export function parseOffset(text: string): number | null {
   const m = /^\s*([+-−]?)\s*(\d{1,2})(?::([0-5]\d))?\s*$/.exec(text.replace("−", "-"));
@@ -87,11 +96,17 @@ export function formatOffset(minutes: number): string {
   return `${minutes < 0 ? "-" : "+"}${two(Math.floor(abs / 60))}:${two(abs % 60)}`;
 }
 
-export function buildRequest(date: string, time: string, city: City | undefined, offset: number): ChartRequest {
+/**
+ * The request for the server. It carries no city name: only the coordinates and
+ * the offset. A manual offset, when given, wins over the city's time zone.
+ */
+export function buildRequest(date: string, time: string, city: City | undefined, manualOffset?: number): ChartRequest {
+  const offset = manualOffset ?? (city ? zoneOffset(city.zone, date, time) : undefined);
+  if (offset === undefined) throw new Error("no UTC offset");
   return {
     date,
     ...(time ? { time } : {}),
-    utc_offset_minutes: city ? utcOffsetMinutes(city.zone, date, time || "12:00") : offset,
+    utc_offset_minutes: offset,
     ...(city ? { lat: city.lat, lon: city.lon } : {}),
   };
 }

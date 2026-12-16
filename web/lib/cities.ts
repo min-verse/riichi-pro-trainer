@@ -1,91 +1,92 @@
-// A short, built-in city list for the Yaku Zodiac birth form, so no place name
-// ever leaves the browser. Coordinates are city-centre values to about 0.01°
-// (hand-entered; far finer than the rising sign needs). Step A4 of
-// docs/ASTROLOGY.md replaces this with a GeoNames cities15000 subset.
+// Offline city search for the Yaku Zodiac birth form. The whole list
+// (public/data/cities.json, built by scripts/build-cities.mjs) is downloaded
+// once and searched in the browser, so what someone types is never sent anywhere.
+// City data: GeoNames (https://www.geonames.org), CC BY 4.0.
 
 export interface City {
-  id: string;
-  name: string; // "City, Country"
+  name: string;
+  region: string; // state or province; may be ""
+  country: string; // English name
   lat: number; // degrees north
   lon: number; // degrees east
   zone: string; // IANA time zone
 }
 
-const rows: [string, number, number, string][] = [
-  ["Accra, Ghana", 5.6, -0.19, "Africa/Accra"],
-  ["Amsterdam, Netherlands", 52.37, 4.9, "Europe/Amsterdam"],
-  ["Anchorage, United States", 61.22, -149.9, "America/Anchorage"],
-  ["Athens, Greece", 37.98, 23.73, "Europe/Athens"],
-  ["Auckland, New Zealand", -36.85, 174.76, "Pacific/Auckland"],
-  ["Bangkok, Thailand", 13.76, 100.5, "Asia/Bangkok"],
-  ["Beijing, China", 39.9, 116.41, "Asia/Shanghai"],
-  ["Berlin, Germany", 52.52, 13.41, "Europe/Berlin"],
-  ["Bogotá, Colombia", 4.71, -74.07, "America/Bogota"],
-  ["Boston, United States", 42.36, -71.06, "America/New_York"],
-  ["Brisbane, Australia", -27.47, 153.03, "Australia/Brisbane"],
-  ["Buenos Aires, Argentina", -34.6, -58.38, "America/Argentina/Buenos_Aires"],
-  ["Cairo, Egypt", 30.04, 31.24, "Africa/Cairo"],
-  ["Cape Town, South Africa", -33.92, 18.42, "Africa/Johannesburg"],
-  ["Chicago, United States", 41.88, -87.63, "America/Chicago"],
-  ["Copenhagen, Denmark", 55.68, 12.57, "Europe/Copenhagen"],
-  ["Dallas, United States", 32.78, -96.8, "America/Chicago"],
-  ["Delhi, India", 28.61, 77.21, "Asia/Kolkata"],
-  ["Denver, United States", 39.74, -104.99, "America/Denver"],
-  ["Dubai, United Arab Emirates", 25.2, 55.27, "Asia/Dubai"],
-  ["Dublin, Ireland", 53.35, -6.26, "Europe/Dublin"],
-  ["Fukuoka, Japan", 33.59, 130.4, "Asia/Tokyo"],
-  ["Hanoi, Vietnam", 21.03, 105.85, "Asia/Bangkok"],
-  ["Helsinki, Finland", 60.17, 24.94, "Europe/Helsinki"],
-  ["Ho Chi Minh City, Vietnam", 10.82, 106.63, "Asia/Ho_Chi_Minh"],
-  ["Hong Kong", 22.32, 114.17, "Asia/Hong_Kong"],
-  ["Honolulu, United States", 21.31, -157.86, "Pacific/Honolulu"],
-  ["Istanbul, Turkey", 41.01, 28.98, "Europe/Istanbul"],
-  ["Jakarta, Indonesia", -6.21, 106.85, "Asia/Jakarta"],
-  ["Johannesburg, South Africa", -26.2, 28.05, "Africa/Johannesburg"],
-  ["Karachi, Pakistan", 24.86, 67.01, "Asia/Karachi"],
-  ["Kuala Lumpur, Malaysia", 3.14, 101.69, "Asia/Kuala_Lumpur"],
-  ["Lagos, Nigeria", 6.52, 3.38, "Africa/Lagos"],
-  ["Lima, Peru", -12.05, -77.04, "America/Lima"],
-  ["Lisbon, Portugal", 38.72, -9.14, "Europe/Lisbon"],
-  ["London, United Kingdom", 51.51, -0.13, "Europe/London"],
-  ["Los Angeles, United States", 34.05, -118.24, "America/Los_Angeles"],
-  ["Madrid, Spain", 40.42, -3.7, "Europe/Madrid"],
-  ["Manila, Philippines", 14.6, 120.98, "Asia/Manila"],
-  ["Melbourne, Australia", -37.81, 144.96, "Australia/Melbourne"],
-  ["Mexico City, Mexico", 19.43, -99.13, "America/Mexico_City"],
-  ["Miami, United States", 25.76, -80.19, "America/New_York"],
-  ["Montreal, Canada", 45.5, -73.57, "America/Toronto"],
-  ["Moscow, Russia", 55.76, 37.62, "Europe/Moscow"],
-  ["Mumbai, India", 19.08, 72.88, "Asia/Kolkata"],
-  ["Nagoya, Japan", 35.18, 136.91, "Asia/Tokyo"],
-  ["Nairobi, Kenya", -1.29, 36.82, "Africa/Nairobi"],
-  ["New York, United States", 40.71, -74.01, "America/New_York"],
-  ["Osaka, Japan", 34.69, 135.5, "Asia/Tokyo"],
-  ["Oslo, Norway", 59.91, 10.75, "Europe/Oslo"],
-  ["Paris, France", 48.86, 2.35, "Europe/Paris"],
-  ["Perth, Australia", -31.95, 115.86, "Australia/Perth"],
-  ["Reykjavík, Iceland", 64.15, -21.94, "Atlantic/Reykjavik"],
-  ["Rome, Italy", 41.9, 12.5, "Europe/Rome"],
-  ["San Francisco, United States", 37.77, -122.42, "America/Los_Angeles"],
-  ["Santiago, Chile", -33.45, -70.67, "America/Santiago"],
-  ["São Paulo, Brazil", -23.55, -46.63, "America/Sao_Paulo"],
-  ["Sapporo, Japan", 43.06, 141.35, "Asia/Tokyo"],
-  ["Seattle, United States", 47.61, -122.33, "America/Los_Angeles"],
-  ["Seoul, South Korea", 37.57, 126.98, "Asia/Seoul"],
-  ["Shanghai, China", 31.23, 121.47, "Asia/Shanghai"],
-  ["Singapore", 1.35, 103.82, "Asia/Singapore"],
-  ["Stockholm, Sweden", 59.33, 18.07, "Europe/Stockholm"],
-  ["Sydney, Australia", -33.87, 151.21, "Australia/Sydney"],
-  ["Taipei, Taiwan", 25.03, 121.57, "Asia/Taipei"],
-  ["Tehran, Iran", 35.69, 51.39, "Asia/Tehran"],
-  ["Tokyo, Japan", 35.69, 139.69, "Asia/Tokyo"],
-  ["Toronto, Canada", 43.65, -79.38, "America/Toronto"],
-  ["Tromsø, Norway", 69.65, 18.96, "Europe/Oslo"],
-  ["Vancouver, Canada", 49.28, -123.12, "America/Vancouver"],
-  ["Vienna, Austria", 48.21, 16.37, "Europe/Vienna"],
-  ["Warsaw, Poland", 52.23, 21.01, "Europe/Warsaw"],
-  ["Washington, D.C., United States", 38.91, -77.04, "America/New_York"],
-  ["Zurich, Switzerland", 47.38, 8.54, "Europe/Zurich"],
-];
+/** The file's compact form. Rows are sorted by population, largest first. */
+export interface CityFile {
+  zones: string[];
+  admins: string[];
+  rows: [name: string, ascii: string, country: string, admin: number, lat: number, lon: number, zone: number][];
+}
 
-export const CITIES: City[] = rows.map(([name, lat, lon, zone]) => ({ id: name, name, lat, lon, zone }));
+export interface CityIndex {
+  search(query: string, limit?: number): City[];
+}
+
+/** Lower case, without accents or punctuation, so "sao paulo" finds "São Paulo". */
+export function fold(s: string): string {
+  return s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[’'.]/g, "").replace(/[-\s]+/g, " ").trim();
+}
+
+export function indexCities(file: CityFile): CityIndex {
+  const regionNames = new Intl.DisplayNames(["en"], { type: "region" });
+  const countries = new Map<string, string>();
+  const countryName = (code: string) => {
+    let n = countries.get(code);
+    if (n === undefined) countries.set(code, (n = regionNames.of(code) ?? code));
+    return n;
+  };
+  const keys = file.rows.map(([name, ascii]) => (ascii ? [fold(name), fold(ascii)] : [fold(name)]));
+
+  return {
+    search(query, limit = 10) {
+      // "paris, texas" or "london, ca": the part before the comma is the city.
+      const [wanted, ...rest] = query.split(",").map(fold);
+      if (wanted.length < 2) return [];
+      const filters = rest.filter(Boolean);
+      // Exact names first, then names starting with the text, then a later word
+      // starting with it. Within each group the file's population order stands.
+      const groups: number[][] = [[], [], []];
+      for (let i = 0; i < file.rows.length; i++) {
+        let best = 3;
+        for (const k of keys[i]) {
+          if (k === wanted) best = 0;
+          else if (k.startsWith(wanted)) best = Math.min(best, 1);
+          else if (k.includes(" " + wanted)) best = Math.min(best, 2);
+        }
+        if (best === 3) continue;
+        if (filters.length) {
+          const [, , code, admin] = file.rows[i];
+          const places = [fold(countryName(code)), code.toLowerCase(), fold(file.admins[admin])];
+          if (!filters.every((f) => places.some((p) => p.startsWith(f)))) continue;
+        }
+        groups[best].push(i);
+      }
+      return groups.flat().slice(0, limit).map((i) => {
+        const [name, , code, admin, lat, lon, zone] = file.rows[i];
+        return { name, region: file.admins[admin], country: countryName(code), lat, lon, zone: file.zones[zone] };
+      });
+    },
+  };
+}
+
+export function cityLabel(c: City): string {
+  return [c.name, c.region === c.name ? "" : c.region, c.country].filter(Boolean).join(", ");
+}
+
+let loading: Promise<CityIndex> | undefined;
+
+/** Downloads and indexes the list once; a failed download can be retried. */
+export function loadCities(): Promise<CityIndex> {
+  loading ??= fetch("/data/cities.json")
+    .then((res) => {
+      if (!res.ok) throw new Error(`cities: ${res.status}`);
+      return res.json() as Promise<CityFile>;
+    })
+    .then(indexCities)
+    .catch((err) => {
+      loading = undefined;
+      throw err;
+    });
+  return loading;
+}

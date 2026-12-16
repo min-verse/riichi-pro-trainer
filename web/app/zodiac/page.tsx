@@ -12,10 +12,15 @@ export default function Page() {
           <strong>Just for fun.</strong> This is a game built on riichi mahjong, not real astrology, and not advice of any kind.
         </p>
         <p className="muted">
-          Your birth details are sent to this app’s server only to work out the signs. They are not saved or logged, here or in your browser.
+          The city search and time zones run on your device, so the city’s name is never sent. To work out the signs, your date, time, UTC offset
+          and the city’s coordinates go to this app’s own server, and to no one else. The app does not save or log them.
         </p>
       </aside>
       <Zodiac />
+      <p className="muted">
+        City data from <a href="https://www.geonames.org">GeoNames</a>, licensed{" "}
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (reduced to the columns this form needs).
+      </p>
     </>
   );
 }
