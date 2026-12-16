@@ -1,0 +1,610 @@
+[
+  {
+    "id": "riichi",
+    "name": "Riichi",
+    "start_month": 1,
+    "start_day": 1,
+    "days": 18,
+    "tier": "Very common",
+    "start_longitude": 281.1,
+    "keywords": [
+      "methodical",
+      "patient",
+      "committed"
+    ],
+    "core": "You plan quietly, commit once, and then trust the process. People rely on your calm focus.",
+    "shadow": "Once you declare, you can't change course, and you can be rigid about it."
+  },
+  {
+    "id": "tanyao",
+    "name": "Tanyao",
+    "start_month": 1,
+    "start_day": 19,
+    "days": 17,
+    "tier": "Very common",
+    "start_longitude": 299.5,
+    "keywords": [
+      "easygoing",
+      "unfussy",
+      "grounded"
+    ],
+    "core": "You keep it simple. Nothing extreme, no loose ends, and you're content with a modest, steady life that doesn't need much to be happy.",
+    "shadow": "With few big wants you can drift, and others may mistake your contentment for a lack of ambition."
+  },
+  {
+    "id": "chuuren-poutou",
+    "name": "Chuuren Poutou",
+    "start_month": 2,
+    "start_day": 5,
+    "days": 3,
+    "tier": "Rare yakuman",
+    "start_longitude": 316.8,
+    "keywords": [
+      "serene",
+      "pure",
+      "devoted"
+    ],
+    "core": "Nine Gates: one suit in perfect balance. You are calm and devoted, almost monk-like, with a hidden harmony.",
+    "shadow": "It only works when everything is pure, so you shy away from compromise."
+  },
+  {
+    "id": "menzen-tsumo",
+    "name": "Menzen Tsumo",
+    "start_month": 2,
+    "start_day": 8,
+    "days": 16,
+    "tier": "Very common",
+    "start_longitude": 319.8,
+    "keywords": [
+      "independent",
+      "self-made",
+      "private"
+    ],
+    "core": "You win on your own draw and keep your door closed. You'd rather earn it yourself than lean on anyone.",
+    "shadow": "Asking for help feels like losing."
+  },
+  {
+    "id": "pinfu",
+    "name": "Pinfu",
+    "start_month": 2,
+    "start_day": 24,
+    "days": 16,
+    "tier": "Very common",
+    "start_longitude": 335.9,
+    "keywords": [
+      "warm",
+      "welcoming",
+      "reliable"
+    ],
+    "core": "Open and honest, no tricks: you build everything from plain sequences and leave your wait wide open. Friends know exactly what they're getting, and it's good.",
+    "shadow": "You can play it too safe and undersell yourself because you don't chase flash."
+  },
+  {
+    "id": "ippatsu",
+    "name": "Ippatsu",
+    "start_month": 3,
+    "start_day": 12,
+    "days": 15,
+    "tier": "Very common",
+    "start_longitude": 352.0,
+    "keywords": [
+      "instinctive",
+      "quick",
+      "well-timed"
+    ],
+    "core": "You strike within one fast go-around. Great instincts, great timing, and you thrive when things move quickly.",
+    "shadow": "You can lean on luck and get impatient when the moment doesn't come right away."
+  },
+  {
+    "id": "daisangen",
+    "name": "Daisangen",
+    "start_month": 3,
+    "start_day": 27,
+    "days": 4,
+    "tier": "Common yakuman",
+    "start_longitude": 6.9,
+    "keywords": [
+      "commanding",
+      "charismatic",
+      "sovereign"
+    ],
+    "core": "All three dragons: you lead naturally and people follow.",
+    "shadow": "Domineering, and you may expect others to carry your burdens (hello, pao)."
+  },
+  {
+    "id": "yakuhai",
+    "name": "Yakuhai",
+    "start_month": 3,
+    "start_day": 31,
+    "days": 16,
+    "tier": "Very common",
+    "start_longitude": 10.8,
+    "keywords": [
+      "loyal",
+      "principled",
+      "dutiful"
+    ],
+    "core": "You know your role, whether dragon, seat wind or round wind, and you play it with pride. You hold to your values.",
+    "shadow": "Duty can turn into stubbornness when circumstances change."
+  },
+  {
+    "id": "iipeikou",
+    "name": "Iipeikou",
+    "start_month": 4,
+    "start_day": 16,
+    "days": 14,
+    "tier": "Common",
+    "start_longitude": 26.6,
+    "keywords": [
+      "neat",
+      "symmetrical",
+      "tidy-minded"
+    ],
+    "core": "You like things in matching pairs and clean repetition, and you quietly build comfort out of small, orderly doubles.",
+    "shadow": "A perfectionist streak, and you keep your hand closed to protect the tidy arrangement."
+  },
+  {
+    "id": "chiitoitsu",
+    "name": "Chiitoitsu",
+    "start_month": 4,
+    "start_day": 30,
+    "days": 14,
+    "tier": "Common",
+    "start_longitude": 40.2,
+    "keywords": [
+      "unconventional",
+      "collector",
+      "paired-up"
+    ],
+    "core": "You skip the standard path: seven pairs, seven little partnerships. You collect friends and interests, and you love a good duo.",
+    "shadow": "You need every piece to find its partner, and you can fixate on one narrow wait."
+  },
+  {
+    "id": "suuankou",
+    "name": "Suuankou",
+    "start_month": 5,
+    "start_day": 14,
+    "days": 5,
+    "tier": "Common yakuman",
+    "start_longitude": 53.8,
+    "keywords": [
+      "stoic",
+      "self-sufficient",
+      "formidable"
+    ],
+    "core": "Four hidden triplets: a fortress built entirely on your own. Quiet and powerfully capable.",
+    "shadow": "Closed off, and you can end up waiting on a single tile."
+  },
+  {
+    "id": "sanshoku-doujun",
+    "name": "Sanshoku Doujun",
+    "start_month": 5,
+    "start_day": 19,
+    "days": 14,
+    "tier": "Common",
+    "start_longitude": 58.6,
+    "keywords": [
+      "pattern-seeking",
+      "harmonizing",
+      "bridge-building"
+    ],
+    "core": "You see the same shape in three different places and connect them. A natural bridge between groups.",
+    "shadow": "Obsessed with symmetry and coincidence; you can chase a pattern that isn't there."
+  },
+  {
+    "id": "ittsu",
+    "name": "Ittsu",
+    "start_month": 6,
+    "start_day": 2,
+    "days": 13,
+    "tier": "Common",
+    "start_longitude": 72.0,
+    "keywords": [
+      "goal-oriented",
+      "direct",
+      "steady"
+    ],
+    "core": "You walk one clear road from 1 to 9. Ambitious, straightforward, and sure of where you're heading.",
+    "shadow": "Tunnel vision: you resent detours."
+  },
+  {
+    "id": "honitsu",
+    "name": "Honitsu",
+    "start_month": 6,
+    "start_day": 15,
+    "days": 14,
+    "tier": "Common",
+    "start_longitude": 84.5,
+    "keywords": [
+      "devoted",
+      "focused",
+      "themed"
+    ],
+    "core": "One suit plus honors: you pick a lane and commit. Deep expertise and strong taste.",
+    "shadow": "Predictable to others and narrow in your tastes."
+  },
+  {
+    "id": "tsuuiisou",
+    "name": "Tsuuiisou",
+    "start_month": 6,
+    "start_day": 29,
+    "days": 4,
+    "tier": "Common yakuman",
+    "start_longitude": 97.8,
+    "keywords": [
+      "traditional",
+      "old-soul",
+      "aristocratic"
+    ],
+    "core": "Only honors: you have rarefied tastes, respect tradition, and carry an old-world dignity.",
+    "shadow": "Aloof, and unimpressed by the ordinary."
+  },
+  {
+    "id": "toitoi",
+    "name": "Toitoi",
+    "start_month": 7,
+    "start_day": 3,
+    "days": 13,
+    "tier": "Common",
+    "start_longitude": 101.6,
+    "keywords": [
+      "steadfast",
+      "blunt",
+      "tough"
+    ],
+    "core": "Triplet after triplet: you are dependable, direct, and hard to move. You build with solid pieces and brute strength.",
+    "shadow": "Inflexible, and sometimes a bulldozer."
+  },
+  {
+    "id": "chanta",
+    "name": "Chanta",
+    "start_month": 7,
+    "start_day": 16,
+    "days": 12,
+    "tier": "Moderate",
+    "start_longitude": 114.0,
+    "keywords": [
+      "adventurous",
+      "edge-dwelling",
+      "restless"
+    ],
+    "core": "Every set touches an edge. You live on the borders of things and are comfortable near extremes without going all the way.",
+    "shadow": "You never quite settle in the middle."
+  },
+  {
+    "id": "sanankou",
+    "name": "Sanankou",
+    "start_month": 7,
+    "start_day": 28,
+    "days": 12,
+    "tier": "Moderate",
+    "start_longitude": 125.5,
+    "keywords": [
+      "guarded",
+      "quietly strong",
+      "secretive"
+    ],
+    "core": "Three hidden triplets: you keep your strength out of view, steady and private until it counts.",
+    "shadow": "Hard to know, and slow to share."
+  },
+  {
+    "id": "shousuushii",
+    "name": "Shousuushii",
+    "start_month": 8,
+    "start_day": 9,
+    "days": 3,
+    "tier": "Rare yakuman",
+    "start_longitude": 137.0,
+    "keywords": [
+      "adaptable",
+      "wandering",
+      "free"
+    ],
+    "core": "Three winds and a wind pair: you go wherever the wind takes you and feel at home anywhere.",
+    "shadow": "Scattered, and slow to commit to a direction."
+  },
+  {
+    "id": "double-riichi",
+    "name": "Double Riichi",
+    "start_month": 8,
+    "start_day": 12,
+    "days": 11,
+    "tier": "Moderate",
+    "start_longitude": 139.8,
+    "keywords": [
+      "bold",
+      "fearless",
+      "fast"
+    ],
+    "core": "You declare on the very first turn. You commit instantly and never second-guess a head start.",
+    "shadow": "You act before you've seen the whole table."
+  },
+  {
+    "id": "haitei-raoyue",
+    "name": "Haitei Raoyue",
+    "start_month": 8,
+    "start_day": 23,
+    "days": 11,
+    "tier": "Moderate",
+    "start_longitude": 150.4,
+    "keywords": [
+      "patient",
+      "late-blooming",
+      "a finisher"
+    ],
+    "core": "You win with the last tile in the wall. You outlast everyone and shine at the very end.",
+    "shadow": "A slow starter who leaves things to the final moment."
+  },
+  {
+    "id": "houtei-raoyui",
+    "name": "Houtei Raoyui",
+    "start_month": 9,
+    "start_day": 3,
+    "days": 11,
+    "tier": "Moderate",
+    "start_longitude": 161.1,
+    "keywords": [
+      "opportunistic",
+      "resourceful",
+      "well-timed"
+    ],
+    "core": "You win off the very last discard. You're resourceful and profit when others let their guard slip at the end.",
+    "shadow": "You can depend on other people's timing."
+  },
+  {
+    "id": "kokushi-musou",
+    "name": "Kokushi Musou",
+    "start_month": 9,
+    "start_day": 14,
+    "days": 5,
+    "tier": "Common yakuman",
+    "start_longitude": 171.7,
+    "keywords": [
+      "all-in",
+      "competitive",
+      "lone wolf"
+    ],
+    "core": "Thirteen Orphans: you collect the extremes and bet everything on a long shot. Competitive, and ready to risk it all.",
+    "shadow": "You ignore defense and can end up isolated."
+  },
+  {
+    "id": "rinshan-kaihou",
+    "name": "Rinshan Kaihou",
+    "start_month": 9,
+    "start_day": 19,
+    "days": 11,
+    "tier": "Moderate",
+    "start_longitude": 176.6,
+    "keywords": [
+      "resilient",
+      "bold",
+      "lucky-after-risk"
+    ],
+    "core": "You pay a price (a kan), then draw a win from the dead wall. You turn investments and setbacks into breakthroughs.",
+    "shadow": "A gambler's streak, and the costs add up."
+  },
+  {
+    "id": "junchan",
+    "name": "Junchan",
+    "start_month": 9,
+    "start_day": 30,
+    "days": 11,
+    "tier": "Moderate",
+    "start_longitude": 187.4,
+    "keywords": [
+      "disciplined",
+      "principled",
+      "edgy"
+    ],
+    "core": "Terminals in every set and not a single honor: pure of purpose and unimpressed by frills. You hold a high standard.",
+    "shadow": "A hard-liner who is difficult to please."
+  },
+  {
+    "id": "chinitsu",
+    "name": "Chinitsu",
+    "start_month": 10,
+    "start_day": 11,
+    "days": 11,
+    "tier": "Moderate",
+    "start_longitude": 198.2,
+    "keywords": [
+      "pure",
+      "devoted",
+      "single-minded"
+    ],
+    "core": "A whole hand in one suit: you pour yourself into one craft, passion, or person.",
+    "shadow": "A one-note obsession, with no backup if it fails."
+  },
+  {
+    "id": "ryuuiisou",
+    "name": "Ryuuiisou",
+    "start_month": 10,
+    "start_day": 22,
+    "days": 3,
+    "tier": "Rare yakuman",
+    "start_longitude": 209.2,
+    "keywords": [
+      "fresh",
+      "natural",
+      "growth-minded"
+    ],
+    "core": "All green: a nature lover, a grower and a renewer, with a vivid, unmistakable color.",
+    "shadow": "A narrow palette: you only thrive in the right conditions."
+  },
+  {
+    "id": "shousangen",
+    "name": "Shousangen",
+    "start_month": 10,
+    "start_day": 25,
+    "days": 10,
+    "tier": "Uncommon",
+    "start_longitude": 212.1,
+    "keywords": [
+      "ambitious",
+      "regal-in-training",
+      "bold"
+    ],
+    "core": "Two dragon triplets and a dragon pair: you aren't the ruler yet, but you're clearly in the royal court.",
+    "shadow": "So near the throne that you get restless about it."
+  },
+  {
+    "id": "sanshoku-doukou",
+    "name": "Sanshoku Doukou",
+    "start_month": 11,
+    "start_day": 4,
+    "days": 10,
+    "tier": "Uncommon",
+    "start_longitude": 222.1,
+    "keywords": [
+      "synchronistic",
+      "loyal-circled",
+      "fated"
+    ],
+    "core": "The same triplet in three suits: you attract coincidences and cherish a tight, matching circle.",
+    "shadow": "Superstitious, and you read fate into everything."
+  },
+  {
+    "id": "honroutou",
+    "name": "Honroutou",
+    "start_month": 11,
+    "start_day": 14,
+    "days": 10,
+    "tier": "Uncommon",
+    "start_longitude": 232.2,
+    "keywords": [
+      "extreme",
+      "solitary",
+      "tough"
+    ],
+    "core": "Only terminals and honors: you live at the extremes and on the fringes, and you're unbothered by being the outsider.",
+    "shadow": "All-or-nothing, and sometimes isolated."
+  },
+  {
+    "id": "chinroutou",
+    "name": "Chinroutou",
+    "start_month": 11,
+    "start_day": 24,
+    "days": 3,
+    "tier": "Rare yakuman",
+    "start_longitude": 242.3,
+    "keywords": [
+      "uncompromising",
+      "stoic",
+      "elemental"
+    ],
+    "core": "Only terminals: no frills, no honors, no half-measures. Hard, honest, and enduring.",
+    "shadow": "Unyielding."
+  },
+  {
+    "id": "ryanpeikou",
+    "name": "Ryanpeikou",
+    "start_month": 11,
+    "start_day": 27,
+    "days": 10,
+    "tier": "Uncommon",
+    "start_longitude": 245.3,
+    "keywords": [
+      "meticulous",
+      "double-checking",
+      "polished"
+    ],
+    "core": "Two matched pairs of sequences: you notice every detail and then notice it again. Your work is immaculate.",
+    "shadow": "A bottomless perfectionist, and very private."
+  },
+  {
+    "id": "sankantsu",
+    "name": "Sankantsu",
+    "start_month": 12,
+    "start_day": 7,
+    "days": 9,
+    "tier": "Uncommon",
+    "start_longitude": 255.5,
+    "keywords": [
+      "lavish",
+      "high-investing",
+      "expansive"
+    ],
+    "core": "Three kans: you invest big, build big, and own a lot, and it's all on display.",
+    "shadow": "Overextended, and exposed to everyone else's gains."
+  },
+  {
+    "id": "chankan",
+    "name": "Chankan",
+    "start_month": 12,
+    "start_day": 16,
+    "days": 9,
+    "tier": "Uncommon",
+    "start_longitude": 264.6,
+    "keywords": [
+      "sharp-eyed",
+      "opportunistic",
+      "quick"
+    ],
+    "core": "You watch what everyone else does and pounce the instant someone reveals their plan: robbing the kan.",
+    "shadow": "You take advantage of others' moves and can be suspicious of everyone at the table."
+  },
+  {
+    "id": "daisuushii",
+    "name": "Daisuushii",
+    "start_month": 12,
+    "start_day": 25,
+    "days": 2,
+    "tier": "Very rare yakuman",
+    "start_longitude": 273.8,
+    "keywords": [
+      "worldly",
+      "expansive",
+      "dominant"
+    ],
+    "core": "All four winds: you hold every direction and sit at the center of everything.",
+    "shadow": "Overbearing: you dominate the room and others pay for it (pao again)."
+  },
+  {
+    "id": "chiihou",
+    "name": "Chiihou",
+    "start_month": 12,
+    "start_day": 27,
+    "days": 2,
+    "tier": "Very rare yakuman",
+    "start_longitude": 275.8,
+    "keywords": [
+      "quietly fortunate",
+      "humble",
+      "grounded"
+    ],
+    "core": "Earthly Blessing: you win on your first draw without the dealer's advantage. Your luck arrives early and you carry it humbly.",
+    "shadow": "You might not realize how lucky you've been."
+  },
+  {
+    "id": "suukantsu",
+    "name": "Suukantsu",
+    "start_month": 12,
+    "start_day": 29,
+    "days": 1,
+    "tier": "Very rare yakuman",
+    "start_longitude": 277.8,
+    "keywords": [
+      "devious",
+      "daring",
+      "hoarding"
+    ],
+    "core": "Four kans: you gather everything and play for a bigger prize than anyone sees, which makes you daring and a little sly.",
+    "shadow": "You risk it all, and the table might call the whole thing off."
+  },
+  {
+    "id": "tenhou",
+    "name": "Tenhou",
+    "start_month": 12,
+    "start_day": 30,
+    "days": 2,
+    "tier": "Very rare yakuman",
+    "start_longitude": 278.9,
+    "keywords": [
+      "blessed",
+      "fortunate",
+      "golden"
+    ],
+    "core": "Heavenly Blessing: you win on the first deal as dealer. Things just go your way, and you seem born into good fortune.",
+    "shadow": "You never learned how to lose."
+  }
+]

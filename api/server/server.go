@@ -31,6 +31,7 @@ type Server struct {
 	questions []content.Question
 	questBy   map[string]content.Question
 	glossary  []content.Term
+	zodiac    *content.Zodiac
 
 	// Optional server-side progress (see progress.go). nil means "off".
 	progress store.Store
@@ -50,6 +51,9 @@ func New(dataDir string) (*Server, error) {
 		return nil, err
 	}
 	if s.glossary, err = content.LoadGlossary(dataDir + "/glossary.json"); err != nil {
+		return nil, err
+	}
+	if s.zodiac, err = content.LoadZodiac(dataDir + "/zodiac/yaku-zodiac.json"); err != nil {
 		return nil, err
 	}
 	sort.SliceStable(s.lessons, func(i, j int) bool { return s.lessons[i].Order < s.lessons[j].Order })
@@ -80,6 +84,7 @@ func (s *Server) Handler() http.Handler {
 	mux.HandleFunc("GET /api/drills/table", s.tableDrill)
 	mux.HandleFunc("GET /api/scoring-table", s.scoringTable)
 	mux.HandleFunc("GET /api/yaku", s.yakuList)
+	mux.HandleFunc("GET /api/zodiac/sun-sign", s.sunSign)
 	mux.HandleFunc("GET /api/progress", s.withUser(s.getProgress))
 	mux.HandleFunc("PUT /api/progress", s.withUser(s.putProgress))
 	mux.HandleFunc("DELETE /api/progress", s.withUser(s.deleteProgress))
@@ -90,7 +95,11 @@ func logRequests(next http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		start := time.Now()
 		next.ServeHTTP(w, r)
-		log.Printf("%s %s %v", r.Method, r.URL.RequestURI(), time.Since(start).Round(time.Microsecond))
+		uri := r.URL.RequestURI()
+		if strings.HasPrefix(r.URL.Path, "/api/zodiac/") {
+			uri = r.URL.Path // the query holds a birth date: do not log it
+		}
+		log.Printf("%s %s %v", r.Method, uri, time.Since(start).Round(time.Microsecond))
 	})
 }
 
