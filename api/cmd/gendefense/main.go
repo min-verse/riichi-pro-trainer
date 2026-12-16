@@ -244,7 +244,7 @@ func (b *builder) unseen() {
 			PromptTiles:  hand.String(),
 			Tags:         []string{"unseen", "defense", "target:" + tileStr(target), "indicator:" + tileStr(ind), "discards:" + strings.Join(codes, ",")},
 			GlossaryRefs: []string{"discard-pile", "dora-indicator"}}
-		q.Explanation = fmt.Sprintf("There are four copies. You hold %d, the discards show %d and the indicator shows %d, so %d could be unseen.",
+		q.Explanation = fmt.Sprintf("There are four copies. You hold %d, the discards show %d, and the indicator shows %d, so %d could be unseen.",
 			held, seen-held-btoi(ind == target), btoi(ind == target), answer)
 		ordered(&q, fmt.Sprint(answer), []string{"0", "1", "2", "3"})
 		b.add(q)
@@ -416,7 +416,7 @@ func evPrompt(c evCase) string {
 	if c.oppDealer {
 		opp = "the dealer"
 	}
-	return fmt.Sprintf("You are a non-dealer and tenpai for %d han %d fu by ron. %s has declared riichi with a hand worth %d han %d fu. If you keep pushing, you estimate a %d%% chance to win and a %d%% chance to pay %s for a ron. Folding costs nothing. Ignoring placement, riichi sticks and honba, which choice has the higher expected value?",
+	return fmt.Sprintf("You are a non-dealer and tenpai for %d han %d fu by ron. %s has declared riichi with a hand worth %d han %d fu. If you keep pushing, you estimate a %d%% chance to win and a %d%% chance to pay %s for a ron. Folding costs nothing. Ignoring placement, riichi sticks, and honba, which choice has the higher expected value?",
 		c.winHan, c.winFu, strings.ToUpper(opp[:1])+opp[1:], c.oppHan, c.oppFu, c.pWin, c.pDeal, opp)
 }
 

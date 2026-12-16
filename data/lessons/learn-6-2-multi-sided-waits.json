@@ -27,14 +27,14 @@
     },
     {
       "type": "text",
-      "markdown": "Seven tiles in a row, 2m to 8m, wait on three tiles: 2m, 5m and 8m. A wait on three different tiles is a **sanmenchan** (three-sided wait)."
+      "markdown": "Seven tiles in a row, 2m to 8m, wait on three tiles: 2m, 5m, and 8m. A wait on three different tiles is a **sanmenchan** (three-sided wait)."
     },
     {
       "type": "tiles",
       "hand": "2345678m123p789s",
       "highlight": "2345678m",
       "interactive": true,
-      "caption": "2345678m waits on 2m, 5m and 8m."
+      "caption": "2345678m waits on 2m, 5m, and 8m."
     },
     {
       "type": "text",
@@ -45,7 +45,7 @@
       "hand": "4445m123456p789s",
       "highlight": "4445m",
       "interactive": true,
-      "caption": "4445m waits on 3m, 5m and 6m."
+      "caption": "4445m waits on 3m, 5m, and 6m."
     },
     {
       "type": "text",

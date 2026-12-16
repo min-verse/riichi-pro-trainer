@@ -376,7 +376,7 @@
       }
     ],
     "correct": "b",
-    "explanation": "South becomes East, and the other players become South, West and North in turn.",
+    "explanation": "South becomes East, and the other players become South, West, and North in turn.",
     "difficulty": "beginner",
     "tags": [
       "static",
@@ -644,7 +644,7 @@
       }
     ],
     "correct": "a",
-    "explanation": "After the draw, South sits on East's right, West across and North on East's left.",
+    "explanation": "After the draw, South sits on East's right, West across, and North on East's left.",
     "difficulty": "beginner",
     "tags": [
       "static",
@@ -666,19 +666,19 @@
     "choices": [
       {
         "id": "a",
-        "text": "+30P, +10P, -10P and -30P"
+        "text": "+30P, +10P, -10P, and -30P"
       },
       {
         "id": "b",
-        "text": "+12P, +4P, -4P and -12P"
+        "text": "+12P, +4P, -4P, and -12P"
       },
       {
         "id": "c",
-        "text": "+15P, +5P, -5P and -15P for 1st to 4th"
+        "text": "+15P, +5P, -5P, and -15P for 1st to 4th"
       },
       {
         "id": "d",
-        "text": "+20P, +10P, -10P and -20P"
+        "text": "+20P, +10P, -10P, and -20P"
       }
     ],
     "correct": "c",
@@ -1300,7 +1300,7 @@
       },
       {
         "id": "b",
-        "text": "East, South and West rounds"
+        "text": "East, South, and West rounds"
       },
       {
         "id": "c",

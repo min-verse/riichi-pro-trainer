@@ -1,6 +1,6 @@
 # Review list (R17, 2026-12-15)
 
-What a human must still check, decide or build. Source of detail: `../PROGRESS.md` (open questions per step), `docs/RULES.md` §20-§23.
+What a human must still check, decide, or build. Source of detail: `../PROGRESS.md` (open questions per step), `docs/RULES.md` §20-§23.
 
 ## A. Needs review: content (counted by script from `data/`)
 
@@ -49,9 +49,9 @@ What a human must still check, decide or build. Source of detail: `../PROGRESS.m
 - **Standalone repo:** `scripts/export-standalone.sh <folder>` builds the new repo layout; nothing pushed.
 - `/demo` is still reachable by URL (hidden from search, not linked); delete it or keep it as a developer gallery.
 
-- **Penalties** section, lessons and questions (see C2).
+- **Penalties** section, lessons, and questions (see C2).
 - Glossary links inside lessons and questions (glossary page exists, links do not).
-- Terms cut from the 120-term glossary: chanta, junchan, honroutou, sanshoku doukou, tenhou, chihou and other rare yaku/yakuman (T2 may need them).
+- Terms cut from the 120-term glossary: chanta, junchan, honroutou, sanshoku doukou, tenhou, chihou, and other rare yaku/yakuman (T2 may need them).
 - Tenpai-payment (3,000 noten) is a constant in a test, not an engine function.
 - The engine does not record which player a meld was called from (melds draw "left").
 - Drill responses include the answer key (fine for self-study, not a graded exam).

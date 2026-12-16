@@ -4,7 +4,7 @@ import { ZodiacResult } from "@/components/ZodiacResult";
 import { readFileSync } from "node:fs";
 import { cityLabel, fold, indexCities, type City, type CityFile } from "./cities";
 import { shareRows, shareText } from "./shareImage";
-import { buildRequest, dateRange, formatOffset, parseOffset, risingBlurb, utcOffsetMinutes, zoneOffset, type Chart, type Sign } from "./zodiac";
+import { buildRequest, dateRange, formatOffset, listOf, parseOffset, risingBlurb, utcOffsetMinutes, zoneOffset, type Chart, type Sign } from "./zodiac";
 
 const sign = (name: string, over: Partial<Sign> = {}): Sign => ({
   id: name.toLowerCase(), name, start_month: 2, start_day: 24, days: 16, tier: "Very common", start_longitude: 335.9,
@@ -83,8 +83,9 @@ describe("result", () => {
     expect(html).toContain("Pinfu core.");
     expect(html).toContain("Toitoi shadow.");
     expect(html).not.toContain("Toitoi core.");
-    expect(html).toContain("come across as methodical, patient and committed.");
+    expect(html).toContain("come across as methodical, patient, and committed.");
     expect(risingBlurb(sign("X", { keywords: ["a", "b"] }))).toContain("a and b.");
+    expect(listOf(["a", "b", "c"], "or")).toBe("a, b, or c");
     expect(shareRows(chart).map((r) => r.label)).toEqual(["Sun", "Moon", "Rising"]);
   });
   it("shows a moon range and no rising sign when the time is unknown", () => {
@@ -98,5 +99,28 @@ describe("result", () => {
   it("explains a polar birthplace", () => {
     const html = renderToStaticMarkup(<ZodiacResult chart={{ sun: sign("Pinfu"), moon: { sign: sign("Toitoi"), longitude: 1 }, rising_unavailable: "polar" }} />);
     expect(html).toContain("polar circles");
+  });
+});
+
+describe("example hands", () => {
+  const data: Sign[] = JSON.parse(readFileSync(new URL("../../data/zodiac/yaku-zodiac.json", import.meta.url), "utf8"));
+  const draw = (id: string) => renderToStaticMarkup(<ZodiacResult chart={{ sun: data.find((s) => s.id === id)! }} />);
+  const count = (html: string, part: RegExp) => html.match(part)?.length ?? 0;
+
+  it("draws every sign's hand", () => {
+    for (const s of data) expect(draw(s.id), s.id).toContain(`Example hand for ${s.name}`);
+  });
+  it("greys out only what the yaku does not need", () => {
+    expect(count(draw("pinfu"), /class="dim"|example-group dim/g)).toBe(0);
+    const dragons = draw("daisangen");
+    expect(count(dragons, /class="dim"/g)).toBe(5); // 234m and the pair
+    expect(count(dragons, /example-group dim/g)).toBe(0); // the three dragon pons stay bright
+  });
+  it("rings only the winning tile for a yaku about how the hand was won", () => {
+    const html = draw("haitei-raoyue");
+    expect(html).toContain("winning one");
+    expect(count(html, /stroke="var\(--focus\)"/g)).toBe(1);
+    expect(count(html, /class="dim"/g)).toBe(10); // all but the winner of the 11 tiles in hand
+    expect(count(html, /example-group dim/g)).toBe(1); // the called sequence
   });
 });

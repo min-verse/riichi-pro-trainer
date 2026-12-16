@@ -6,7 +6,7 @@ Status: accepted. Decided in step R0. No version numbers or hosting terms were c
 - A **rules engine** (hand decomposition, waits, yaku, fu, payments, requirements solver) that is the source of truth for every answer. It is CPU-bound, pure logic, and heavily tested.
 - **Batch generation** of random hands and game states with verified answer keys.
 - A **thin API**: serve content JSON, store progress (behind an interface), later add login.
-- An interactive, accessible, mobile-friendly **UI** with SVG tiles, lessons, drills and progress tracking.
+- An interactive, accessible, mobile-friendly **UI** with SVG tiles, lessons, drills, and progress tracking.
 - Runs in **Docker Compose** locally, deploys on **free tiers**.
 - The owner wants to **learn Go**.
 
@@ -17,18 +17,18 @@ Pros
 - Static types and fast, compiled code suit a pure-logic engine with table-driven tests and invariant tests over thousands of generated cases (`go test` is built in).
 - Goroutines fit the real parallel work here: batch generation of hands and game states, and parallel test harnesses.
 - Compiles to a single small binary, so Docker images are tiny and start fast. That helps on free tiers with cold starts and small memory limits.
-- Standard library covers HTTP, JSON and testing, so little framework is needed for a thin API.
+- Standard library covers HTTP, JSON, and testing, so little framework is needed for a thin API.
 - Matches the stated goal of learning Go and standing up a Go backend.
 
 Cons
 - The owner is new to it, so early progress is slower.
-- Fewer batteries than Rails (no built-in auth, ORM or admin). Login and persistence are hand-built, though both are stubbed behind interfaces anyway.
+- Fewer batteries than Rails (no built-in auth, ORM, or admin). Login and persistence are hand-built, though both are stubbed behind interfaces anyway.
 - Error handling is verbose, and there is no sum type for things like win type or yaku results (use typed constants and small structs).
 - Shares no types with the TypeScript frontend, so API types are duplicated or generated from the JSON schemas.
 
 ### Rails
 Pros
-- Fastest path to auth, database, migrations and an admin screen.
+- Fastest path to auth, database, migrations, and an admin screen.
 - Very productive for CRUD apps, with strong conventions.
 
 Cons
@@ -39,7 +39,7 @@ Cons
 
 ### Node (TypeScript)
 Pros
-- One language across engine, API and UI. Types and the engine could even run in the browser.
+- One language across engine, API, and UI. Types and the engine could even run in the browser.
 - Large ecosystem, easy hosting, and fast iteration.
 
 Cons
@@ -57,7 +57,7 @@ Concurrency policy: goroutines only for batch generation and parallel test harne
 
 ### Next.js
 Pros
-- Routing, layouts, code splitting and a build pipeline come out of the box (lessons, train pages, glossary, per-user home pages are naturally routes).
+- Routing, layouts, code splitting, and a build pipeline come out of the box (lessons, train pages, glossary, per-user home pages are naturally routes).
 - Static generation for content pages (lessons, glossary) gives fast loads and good mobile behavior, and works well with accessible, semantic HTML.
 - Clear path to server-rendered pages later (login, per-user home pages).
 - Large community and first-class free-tier hosting options.
@@ -76,7 +76,7 @@ Pros
 - Less framework magic.
 
 Cons
-- Routing, code splitting, head and metadata management, and SSR/static generation must be chosen and assembled by hand.
+- Routing, code splitting, head, and metadata management, and SSR/static generation must be chosen and assembled by hand.
 - If login and per-user pages are added later, server rendering or a BFF means adopting a framework then, causing rework.
 - Slower first load for content pages without static generation unless added manually.
 
@@ -123,9 +123,9 @@ Cons
 
 ### Decision
 
-- **Repository: keep the monorepo.** Content, engine, schemas and web app change together (a rules change touches `RULES.md`, the engine, `data/` and the lessons in one commit). Splitting repos would only add coordination.
+- **Repository: keep the monorepo.** Content, engine, schemas, and web app change together (a rules change touches `RULES.md`, the engine, `data/`, and the lessons in one commit). Splitting repos would only add coordination.
 - **Default deployment: two services from the one repo** (docs/RUN-AND-DEPLOY.md section 4), because it matches local Docker Compose and keeps the parts independent.
-- **Supported alternative: one service**, built and tested locally (`Dockerfile.single`: health, home page and `/learn` answered through one port; the API port not reachable from outside), not tested on a host. **Prefer it** if any of these become true: you want to stay on one free host, the Vercel non-commercial rule gets in the way, or two cold starts annoy learners. This is a configuration choice, not a rewrite: the code does not change.
+- **Supported alternative: one service**, built and tested locally (`Dockerfile.single`: health, home page, and `/learn` answered through one port; the API port not reachable from outside), not tested on a host. **Prefer it** if any of these become true: you want to stay on one free host, the Vercel non-commercial rule gets in the way, or two cold starts annoy learners. This is a configuration choice, not a rewrite: the code does not change.
 - Revisit when: the API gets a second client, traffic needs separate scaling, or a paid plan removes the free-tier reasons above.
 
 Sources: Render free-tier and compute-plan pages and the Vercel Hobby and fair-use pages, read by web search on 2026-12-15 (links in docs/RUN-AND-DEPLOY.md section 4). The hours arithmetic (744 and 1,488) is a 31-day month at 24 hours.

@@ -7,7 +7,7 @@
     "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
   },
   "needs_review": false,
-  "title": "Sequences, triplets and pairs",
+  "title": "Sequences, triplets, and pairs",
   "order": 4,
   "unlocks_after": "learn-1-3-terminals-and-simples",
   "introduces_terms": [
@@ -52,7 +52,7 @@
       "type": "tiles",
       "hand": "345p555s77z",
       "interactive": true,
-      "caption": "Tap each part: the sequence 345p, the triplet 555s and the pair 77z."
+      "caption": "Tap each part: the sequence 345p, the triplet 555s, and the pair 77z."
     },
     {
       "type": "check",

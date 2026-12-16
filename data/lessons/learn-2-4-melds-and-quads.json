@@ -7,7 +7,7 @@
     "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
   },
   "needs_review": false,
-  "title": "Melds, quads and open hands",
+  "title": "Melds, quads, and open hands",
   "order": 7,
   "unlocks_after": "learn-2-3-chiitoitsu-kokushi",
   "introduces_terms": [
@@ -39,7 +39,7 @@
           "called_from": "left"
         }
       ],
-      "caption": "The meld 123m was made with a called tile, so it lies face up. The rest of the hand is concealed: 456p, 789s, 111z and the pair 22z."
+      "caption": "The meld 123m was made with a called tile, so it lies face up. The rest of the hand is concealed: 456p, 789s, 111z, and the pair 22z."
     },
     {
       "type": "text",
@@ -54,7 +54,7 @@
           "tiles": "1111m"
         }
       ],
-      "caption": "A concealed quad of 1m (two tiles face down), then 456p, 789s, 111z and the pair 22z."
+      "caption": "A concealed quad of 1m (two tiles face down), then 456p, 789s, 111z, and the pair 22z."
     },
     {
       "type": "text",

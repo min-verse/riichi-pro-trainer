@@ -3,10 +3,10 @@ import Link from "next/link";
 export const metadata = { title: "Train · Riichi Pro Trainer" };
 
 const DRILLS = [
-  { href: "/train/waits", title: "Waits", text: "Pick every tile that completes a hand: simple, complex and chinitsu waits." },
-  { href: "/train/scoring", title: "Hand scoring", text: "Name the yaku, han, fu and payment of a hand, then see the working." },
+  { href: "/train/waits", title: "Waits", text: "Pick every tile that completes a hand: simple, complex, and chinitsu waits." },
+  { href: "/train/scoring", title: "Hand scoring", text: "Name the yaku, han, fu, and payment of a hand, then see the working." },
   { href: "/train/table", title: "Scoring table", text: "Memorize what each han and fu pays, for dealer and non-dealer, ron and tsumo." },
-  { href: "/train/state", title: "Game states", text: "Given the scores, round and honba, find the smallest hand that reaches a target placement." },
+  { href: "/train/state", title: "Game states", text: "Given the scores, round, and honba, find the smallest hand that reaches a target placement." },
 ];
 
 export default function TrainHome() {

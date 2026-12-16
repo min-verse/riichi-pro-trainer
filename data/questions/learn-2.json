@@ -101,7 +101,7 @@
       }
     ],
     "correct": "a",
-    "explanation": "123m, 456p and 789s are sequences, 111z is a triplet and 22z is the pair: four groups and a pair.",
+    "explanation": "123m, 456p, and 789s are sequences, 111z is a triplet, and 22z is the pair: four groups and a pair.",
     "difficulty": "beginner",
     "tags": [
       "complete-hand"
@@ -131,7 +131,7 @@
       }
     ],
     "correct": "b",
-    "explanation": "After 123m, 456p, 789s and 111z, the tiles 2z and 3z are left. They are not a pair, so the hand is not complete.",
+    "explanation": "After 123m, 456p, 789s, and 111z, the tiles 2z and 3z are left. They are not a pair, so the hand is not complete.",
     "difficulty": "beginner",
     "tags": [
       "complete-hand"

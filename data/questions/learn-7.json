@@ -28,7 +28,7 @@
       }
     ],
     "correct": "c",
-    "explanation": "East 1 to East 4 use up the first four hands, with players 1 to 4 as dealer. South 1 is player 1 again, South 2 is player 2 and South 3 is player 3.",
+    "explanation": "East 1 to East 4 use up the first four hands, with players 1 to 4 as dealer. South 1 is player 1 again, South 2 is player 2, and South 3 is player 3.",
     "difficulty": "beginner",
     "tags": [
       "dealer",
@@ -57,7 +57,7 @@
       },
       {
         "id": "b",
-        "text": "East, South and West rounds"
+        "text": "East, South, and West rounds"
       },
       {
         "id": "c",

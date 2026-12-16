@@ -7,7 +7,7 @@
     "url": "https://worldriichi.org/s/WRC-Rules-2025-42fx.pdf"
   },
   "needs_review": false,
-  "title": "Seats, dealer and rounds",
+  "title": "Seats, dealer, and rounds",
   "order": 27,
   "unlocks_after": "learn-6-7-yakuman-and-liability",
   "introduces_terms": [
@@ -17,7 +17,7 @@
   "steps": [
     {
       "type": "text",
-      "markdown": "Four players sit at the table, each with a seat wind: East, South, West or North. The East player is the **dealer** for the hand. After the seats are chosen, South sits on East's right, West across and North on East's left."
+      "markdown": "Four players sit at the table, each with a seat wind: East, South, West, or North. The East player is the **dealer** for the hand. After the seats are chosen, South sits on East's right, West across, and North on East's left."
     },
     {
       "type": "tiles",
@@ -28,7 +28,7 @@
     },
     {
       "type": "text",
-      "markdown": "When a hand ends and the payments are made, the seat winds either stay or rotate. When they rotate, the South player becomes East, and the others become South, West and North, turning counter-clockwise. The next lesson explains which results make them stay."
+      "markdown": "When a hand ends and the payments are made, the seat winds either stay or rotate. When they rotate, the South player becomes East, and the others become South, West, and North, turning counter-clockwise. The next lesson explains which results make them stay."
     },
     {
       "type": "text",

@@ -78,7 +78,7 @@ Answer format:
 - Dealer tsumo: `xxxx all`
 - Non-dealer tsumo: `xxxx/xxxx`
 
-Only the **payment** is graded, not yaku, han or fu, which are worked out internally. Win type and seat wind both change yaku and fu: tsumo vs ron, menzen tsumo, a closed-ron +10 fu, and East-seat vs South-seat wind triplets and pairs.
+Only the **payment** is graded, not yaku, han, or fu, which are worked out internally. Win type and seat wind both change yaku and fu: tsumo vs ron, menzen tsumo, a closed-ron +10 fu, and East-seat vs South-seat wind triplets and pairs.
 
 ### Part 3: Chinitsu
 Instructions [X]:
@@ -133,7 +133,7 @@ Mapped to the tracks in riichi-pro-trainer/CLAUDE.md.
 | Exam part | App track | Requirements found |
 |---|---|---|
 | Part 1 Rules & Procedures | T4, T6 | Multiple choice in WRC 2025 rules, **including penalties**. |
-| Part 2 Scoring | T2, T3 | Drill mode that matches the exam: E1, 0 honba, no riichi/dora, dealer = East and non-dealer = South, and the user answers **4 payments per hand** in the exam's formats (`xxxx`, `xxxx all`, `xxxx/xxxx`). Keep the existing yaku/han/fu mode as a learning step. |
+| Part 2 Scoring | T2, T3 | Drill mode that matches the exam: E1, 0 honba, no riichi/dora, dealer = East, and non-dealer = South, and the user answers **4 payments per hand** in the exam's formats (`xxxx`, `xxxx all`, `xxxx/xxxx`). Keep the existing yaku/han/fu mode as a learning step. |
 | Part 3 Chinitsu | T1 | Answer is ascending wait digits. **Exclude tiles of which the hand already holds all 4.** The engine needs this as an option of wait detection. |
 | Part 4 Comeback | T5 | Solver mode: all-last, goal = **sole** 1st (a tie fails even though WRC splits uma), **fu ≤ 60**, minimum hand reported as the **base payment before honba/deposits**, three cases (direct hit on the leader / direct hit on others / tsumo), honba and deposits counted in the reachability check. |
 | Timing | all | A 45-minute timer and a **timed mock-exam mode** (4 parts, 86 points, auto-checked formatting). |

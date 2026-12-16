@@ -10,7 +10,7 @@ import { useSession } from "./useSession";
 const FU = [20, 25, 30, 40, 50, 60, 70, 80, 90, 100, 110];
 const mark = (ok: boolean) => (ok ? "✓ Right" : "✗ Not right");
 
-/** Scoring: name the yaku, han, fu and payment of a generated winning hand. */
+/** Scoring: name the yaku, han, fu, and payment of a generated winning hand. */
 export function ScoringDrill() {
   const [d, setD] = useState<HandDrill | null>(null);
   const [lists, setLists] = useState<YakuLists | null>(null);

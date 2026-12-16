@@ -21,7 +21,7 @@
     },
     {
       "type": "text",
-      "markdown": "At the end of the hanchan the players are ranked by score: the highest score is **1st place**, then 2nd, 3rd and 4th. This is the **placement**. Sticks still on the table at the end go to no one."
+      "markdown": "At the end of the hanchan the players are ranked by score: the highest score is **1st place**, then 2nd, 3rd, and 4th. This is the **placement**. Sticks still on the table at the end go to no one."
     },
     {
       "type": "text",
@@ -29,7 +29,7 @@
     },
     {
       "type": "text",
-      "markdown": "Example: final scores 35,000, 35,000, 30,000 and 20,000. The first two players are tied for 1st, the third is 3rd and the fourth is 4th."
+      "markdown": "Example: final scores 35,000, 35,000, 30,000 and 20,000. The first two players are tied for 1st, the third is 3rd, and the fourth is 4th."
     },
     {
       "type": "check",

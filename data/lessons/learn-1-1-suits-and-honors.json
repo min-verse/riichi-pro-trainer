@@ -20,7 +20,7 @@
   "steps": [
     {
       "type": "text",
-      "markdown": "Mahjong is played with **tiles**. Most tiles carry a number, and the numbered tiles come in three **suits**: characters, circles and bamboo. Each suit runs from 1 to 9."
+      "markdown": "Mahjong is played with **tiles**. Most tiles carry a number, and the numbered tiles come in three **suits**: characters, circles, and bamboo. Each suit runs from 1 to 9."
     },
     {
       "type": "tiles",
@@ -30,7 +30,7 @@
     },
     {
       "type": "text",
-      "markdown": "To write tiles quickly, this app uses a short code: the digits, then one letter for the suit. `m` is characters, `p` is circles and `s` is bamboo. So `123m` is the 1, 2 and 3 of characters, and `5p` is the 5 of circles."
+      "markdown": "To write tiles quickly, this app uses a short code: the digits, then one letter for the suit. `m` is characters, `p` is circles, and `s` is bamboo. So `123m` is the 1, 2, and 3 of characters, and `5p` is the 5 of circles."
     },
     {
       "type": "tiles",
@@ -46,7 +46,7 @@
       "hand": "1234567z",
       "highlight": "1234z",
       "interactive": true,
-      "caption": "Honors: 1z East, 2z South, 3z West, 4z North (the winds, highlighted), then 5z White, 6z Green and 7z Red (the dragons)."
+      "caption": "Honors: 1z East, 2z South, 3z West, 4z North (the winds, highlighted), then 5z White, 6z Green, and 7z Red (the dragons)."
     },
     {
       "type": "text",

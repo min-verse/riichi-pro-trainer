@@ -143,7 +143,7 @@ Fields: keywords (used for the rising-sign line, 'first impression'), core (used
 
 ### 8. Yakuhai
 - Keywords: loyal, principled, dutiful
-- Core: You know your role, whether dragon, seat wind or round wind, and you play it with pride. You hold to your values.
+- Core: You know your role, whether dragon, seat wind, or round wind, and you play it with pride. You hold to your values.
 - Shadow: Duty can turn into stubbornness when circumstances change.
 
 ### 9. Iipeikou
@@ -238,7 +238,7 @@ Fields: keywords (used for the rising-sign line, 'first impression'), core (used
 
 ### 27. Ryuuiisou
 - Keywords: fresh, natural, growth-minded
-- Core: All green: a nature lover, a grower and a renewer, with a vivid, unmistakable color.
+- Core: All green: a nature lover, a grower, and a renewer, with a vivid, unmistakable color.
 - Shadow: A narrow palette: you only thrive in the right conditions.
 
 ### 28. Shousangen

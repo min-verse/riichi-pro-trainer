@@ -26,7 +26,7 @@ docker build -f Dockerfile.single -t riichi-single .
 docker run --rm -p 3000:3000 -e PROGRESS_STORE=memory riichi-single
 ```
 
-Open <http://localhost:3000>. Checked on 2026-12-15: `/api/health` returned `status: ok` with 33 lessons, 271 questions and 120 glossary terms; `/` and `/learn` returned 200; port 8080 from the host did not answer.
+Open <http://localhost:3000>. Checked on 2026-12-15: `/api/health` returned `status: ok` with 33 lessons, 271 questions, and 120 glossary terms; `/` and `/learn` returned 200; port 8080 from the host did not answer.
 
 Use `PROGRESS_STORE=off` for browser-only storage, or `DATABASE_URL` and a database store after following `docs/PERSISTENCE.md`.
 

@@ -21,7 +21,7 @@ export const MODULE_TITLES: Record<number, string> = {
   1: "Tiles and suits",
   2: "Sets and hands",
   3: "The wall and the discard pile",
-  4: "Complete hand, valid hand and dora",
+  4: "Complete hand, valid hand, and dora",
   5: "Riichi, calls and winning",
   6: "Waits, yaku and scoring",
   7: "The match",

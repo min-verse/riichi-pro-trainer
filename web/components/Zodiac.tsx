@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { cityLabel, type City } from "@/lib/cities";
 import { buildRequest, dateRange, fetchChart, fetchSunSign, formatOffset, parseOffset, zoneOffset, type Chart, type Sign } from "@/lib/zodiac";
 import { CityPicker } from "./CityPicker";
-import { ZodiacResult } from "./ZodiacResult";
+import { ZodiacResult, ZodiacSkeleton } from "./ZodiacResult";
 import { ZodiacShare } from "./ZodiacShare";
 
 /** Which sign the sun is in today, by the visitor's own calendar. */
@@ -34,7 +34,7 @@ function Today() {
   );
 }
 
-/** The birth form and the result. Nothing typed here is saved. */
+/** Today's sign, the signs box and the birth form. Nothing typed here is saved. */
 export function Zodiac() {
   const [date, setDate] = useState("");
   const [time, setTime] = useState("");
@@ -45,6 +45,8 @@ export function Zodiac() {
   const [chart, setChart] = useState<Chart>();
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  // The details were edited after the signs on screen were worked out.
+  const [stale, setStale] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const latest = useRef(0);
 
@@ -54,10 +56,10 @@ export function Zodiac() {
   // Move focus to the result, so keyboard and screen-reader users land on it.
   useEffect(() => { if (chart) heading.current?.focus(); }, [chart]);
 
-  /** An answer for details that have since been edited must not be shown. */
+  /** An answer on its way for details that have since been edited must not be shown. */
   function changed() {
     latest.current++;
-    setChart(undefined);
+    setStale(true);
     setError("");
     setBusy(false);
   }
@@ -82,7 +84,10 @@ export function Zodiac() {
     setBusy(true);
     try {
       const result = await fetchChart(buildRequest(date, time, city, minutes));
-      if (request === latest.current) setChart(result);
+      if (request === latest.current) {
+        setChart(result);
+        setStale(false);
+      }
     } catch {
       if (request === latest.current) setError("Your chart could not be worked out just now. Please try again.");
     } finally {
@@ -93,6 +98,19 @@ export function Zodiac() {
   return (
     <>
       <Today />
+      <section className="card" aria-labelledby="result-title" aria-busy={busy}>
+        <h2 id="result-title" ref={heading} tabIndex={-1} className="h3">Your signs</h2>
+        {chart ? (
+          <>
+            {stale && <p role="status"><strong>You have changed your details.</strong> Press “Show my signs” to update.</p>}
+            <ZodiacResult chart={chart} />
+            <h3 className="h3">Share</h3>
+            <ZodiacShare chart={chart} />
+          </>
+        ) : (
+          <ZodiacSkeleton busy={busy} />
+        )}
+      </section>
       <form className="card score-form" onSubmit={submit} noValidate aria-labelledby="form-title">
         <h2 id="form-title" className="h3">Your birth details</h2>
         <div className="row fields">
@@ -145,14 +163,6 @@ export function Zodiac() {
         <p className="bad" role="alert">{error}</p>
         <button type="submit" className="btn" disabled={busy}>{busy ? "Reading the wall…" : "Show my signs"}</button>
       </form>
-      {chart && (
-        <section aria-labelledby="result-title">
-          <h2 id="result-title" ref={heading} tabIndex={-1}>Your signs</h2>
-          <ZodiacResult chart={chart} />
-          <h2 className="h3">Share</h2>
-          <ZodiacShare chart={chart} />
-        </section>
-      )}
     </>
   );
 }

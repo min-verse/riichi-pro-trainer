@@ -40,8 +40,8 @@ export const TOPIC_LABELS: Record<string, string> = {
   "learn.2": "Lessons: sets and hands",
   "learn.3": "Lessons: the wall and discards",
   "learn.4": "Lessons: complete and valid hands",
-  "learn.5": "Lessons: riichi, calls and winning",
-  "learn.6": "Lessons: waits, yaku and scoring",
+  "learn.5": "Lessons: riichi, calls, and winning",
+  "learn.6": "Lessons: waits, yaku, and scoring",
   "learn.7": "Lessons: the match",
   "learn.8": "Lessons: scoring a game",
 };

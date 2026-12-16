@@ -1,6 +1,6 @@
 // The share image: a 1200×630 picture drawn on a canvas in the browser. It
 // shows sign names and keywords only, never the birth date, time or place.
-import type { Chart, Sign } from "./zodiac";
+import { listOf, type Chart, type Sign } from "./zodiac";
 
 export interface ShareRow { label: string; name: string; detail: string }
 
@@ -9,7 +9,7 @@ export function shareRows(chart: Chart): ShareRow[] {
   const rows: ShareRow[] = [{ label: "Sun", name: chart.sun.name, detail: words(chart.sun) }];
   if (chart.moon) rows.push({ label: "Moon", name: chart.moon.sign.name, detail: words(chart.moon.sign) });
   else if (chart.moon_range?.length) {
-    rows.push({ label: "Moon", name: chart.moon_range.map((s) => s.name).join(" or "), detail: "birth time unknown" });
+    rows.push({ label: "Moon", name: listOf(chart.moon_range.map((s) => s.name), "or"), detail: "birth time unknown" });
   }
   if (chart.rising) rows.push({ label: "Rising", name: chart.rising.sign.name, detail: words(chart.rising.sign) });
   return rows;

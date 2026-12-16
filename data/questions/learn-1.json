@@ -184,7 +184,7 @@
       }
     ],
     "correct": "b",
-    "explanation": "The terminals are 1m, 9m and 9p. The 1z, 2z and 3z are honors, not terminals.",
+    "explanation": "The terminals are 1m, 9m, and 9p. The 1z, 2z, and 3z are honors, not terminals.",
     "difficulty": "beginner",
     "tags": [
       "tiles",

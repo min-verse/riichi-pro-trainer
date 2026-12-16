@@ -31,5 +31,5 @@ func Open(kind, filePath string) (Store, error) {
 	case "postgres", "hosted":
 		return nil, fmt.Errorf("PROGRESS_STORE=%s is not implemented yet: see api/store/%s_stub.go and docs/STORAGE.md", kind, kind)
 	}
-	return nil, fmt.Errorf("unknown PROGRESS_STORE %q (use off, memory or file)", kind)
+	return nil, fmt.Errorf("unknown PROGRESS_STORE %q (use off, memory, or file)", kind)
 }

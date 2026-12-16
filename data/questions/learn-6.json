@@ -75,7 +75,7 @@
       }
     ],
     "correct": "b",
-    "explanation": "Hand B is a ryanmen wait on 1m and 4m. Hand A (kanchan), Hand C (tanki) and Hand D (penchan) each wait on one tile.",
+    "explanation": "Hand B is a ryanmen wait on 1m and 4m. Hand A (kanchan), Hand C (tanki), and Hand D (penchan) each wait on one tile.",
     "difficulty": "beginner",
     "tags": [
       "waits"
@@ -114,7 +114,7 @@
       }
     ],
     "correct": "c",
-    "explanation": "2m, 5m and 8m each complete it. 2345678m is a three-sided wait.",
+    "explanation": "2m, 5m, and 8m each complete it. 2345678m is a three-sided wait.",
     "difficulty": "beginner",
     "tags": [
       "waits",
@@ -157,7 +157,7 @@
       }
     ],
     "correct": "d",
-    "explanation": "Adding a 4m gives 44445m, which cannot be split into groups and a pair. The hand is waiting on 3m, 5m and 6m.",
+    "explanation": "Adding a 4m gives 44445m, which cannot be split into groups and a pair. The hand is waiting on 3m, 5m, and 6m.",
     "difficulty": "beginner",
     "tags": [
       "waits"
@@ -259,7 +259,7 @@
       }
     ],
     "correct": "a",
-    "explanation": "123456789m is a full straight: 123, 456 and 789 in one suit.",
+    "explanation": "123456789m is a full straight: 123, 456, and 789 in one suit.",
     "difficulty": "beginner",
     "tags": [
       "yaku",

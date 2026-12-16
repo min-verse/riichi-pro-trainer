@@ -5,7 +5,7 @@ import { groupByModule, lessonNumber, lessonStatus, nextLesson } from "@/lib/unl
 import { useProgress } from "./ProgressProvider";
 import { ProgressBar } from "./ProgressBar";
 
-/** The Learn track: modules and lessons, each marked complete, open or locked. */
+/** The Learn track: modules and lessons, each marked complete, open, or locked. */
 export function LessonList({ lessons }: { lessons: LessonSummary[] }) {
   const { progress, ready, reset } = useProgress();
   const groups = groupByModule(lessons);

@@ -24,7 +24,7 @@
     },
     "needs_review": false,
     "term": "suit",
-    "definition": "One of the three groups of numbered tiles: characters (m), circles (p) and bamboo (s). Each suit runs from 1 to 9.",
+    "definition": "One of the three groups of numbered tiles: characters (m), circles (p), and bamboo (s). Each suit runs from 1 to 9.",
     "example_tiles": "123456789m",
     "see_also": [
       "tile",
@@ -61,7 +61,7 @@
     },
     "needs_review": false,
     "term": "wind",
-    "definition": "An honor tile: East (1z), South (2z), West (3z) or North (4z). Winds also name seats and rounds.",
+    "definition": "An honor tile: East (1z), South (2z), West (3z), or North (4z). Winds also name seats and rounds.",
     "example_tiles": "1234z",
     "see_also": [
       "seat-wind",
@@ -78,7 +78,7 @@
     },
     "needs_review": false,
     "term": "dragon",
-    "definition": "An honor tile: White (5z), Green (6z) or Red (7z). A triplet of dragons is always a value honor.",
+    "definition": "An honor tile: White (5z), Green (6z), or Red (7z). A triplet of dragons is always a value honor.",
     "example_tiles": "567z",
     "see_also": [
       "yakuhai"
@@ -170,7 +170,7 @@
       "set",
       "mentsu"
     ],
-    "definition": "A sequence, a triplet or a quad. A pair is not a group. Also called a set.",
+    "definition": "A sequence, a triplet, or a quad. A pair is not a group. Also called a set.",
     "see_also": [
       "sequence",
       "triplet",
@@ -347,7 +347,7 @@
     },
     "needs_review": false,
     "term": "call",
-    "definition": "Taking another player's newest discard to make a group (chi, pon or kan), or to win (ron).",
+    "definition": "Taking another player's newest discard to make a group (chi, pon, or kan), or to win (ron).",
     "see_also": [
       "chi",
       "pon",
@@ -672,7 +672,7 @@
     "aliases": [
       "value honor"
     ],
-    "definition": "Value honors: a triplet or quad of a dragon, of your seat wind or of the round wind. 1 han each. A double wind scores twice.",
+    "definition": "Value honors: a triplet or quad of a dragon, of your seat wind, or of the round wind. 1 han each. A double wind scores twice.",
     "example_tiles": "666z",
     "see_also": [
       "dragon",
@@ -770,7 +770,7 @@
     "needs_review": false,
     "term": "riichi",
     "native": "立直",
-    "definition": "Declaring a closed tenpai hand: say \"riichi\", discard sideways and pay a 1,000-point deposit. The hand can no longer change. 1 han, and it enables ura dora.",
+    "definition": "Declaring a closed tenpai hand: say \"riichi\", discard sideways, and pay a 1,000-point deposit. The hand can no longer change. 1 han, and it enables ura dora.",
     "see_also": [
       "dama",
       "riichi-deposit",
@@ -869,7 +869,7 @@
       "shouminkan",
       "ankan"
     ],
-    "definition": "Declaring a quad: called (from a discard), promoted (a fourth tile added to a pon) or concealed. Each takes a replacement tile and reveals a kan dora indicator.",
+    "definition": "Declaring a quad: called (from a discard), promoted (a fourth tile added to a pon), or concealed. Each takes a replacement tile and reveals a kan dora indicator.",
     "see_also": [
       "quad",
       "kan-dora"
@@ -958,7 +958,7 @@
     "needs_review": false,
     "term": "furiten",
     "native": "振聴",
-    "definition": "The state of having missed a win: a furiten player cannot win on any discard (ron), but can still tsumo. There are three kinds: permanent (a winning tile is in your own discards), temporary and riichi.",
+    "definition": "The state of having missed a win: a furiten player cannot win on any discard (ron), but can still tsumo. There are three kinds: permanent (a winning tile is in your own discards), temporary, and riichi.",
     "see_also": [
       "temporary-furiten",
       "riichi-furiten"
@@ -1145,7 +1145,7 @@
     "aliases": [
       "three-sided wait"
     ],
-    "definition": "A wait on three different tiles, such as 2345678 waiting on 2, 5 and 8.",
+    "definition": "A wait on three different tiles, such as 2345678 waiting on 2, 5, and 8.",
     "example_tiles": "2345678m",
     "see_also": [
       "multi-sided-wait",
@@ -1161,7 +1161,7 @@
     },
     "needs_review": true,
     "term": "multi-sided wait",
-    "definition": "A hand waiting on more than the obvious tile, such as 3456 waiting on 3 and 6, or 4445 waiting on 3, 5 and 6.",
+    "definition": "A hand waiting on more than the obvious tile, such as 3456 waiting on 3 and 6, or 4445 waiting on 3, 5, and 6.",
     "example_tiles": "3456m",
     "see_also": [
       "sanmenchan",
@@ -1308,7 +1308,7 @@
     "needs_review": false,
     "term": "ittsu",
     "native": "一気通貫",
-    "definition": "Full straight: 123, 456 and 789 of one suit. 2 han closed, 1 han open.",
+    "definition": "Full straight: 123, 456, and 789 of one suit. 2 han closed, 1 han open.",
     "example_tiles": "123456789m"
   },
   {
@@ -1397,7 +1397,7 @@
     "aliases": [
       "minipoints"
     ],
-    "definition": "Minipoints from the shape of a hand: 20 for winning, plus extras for closed ron, tsumo, waits, triplets, quads and value pairs; rounded up to 10 (seven pairs is 25).",
+    "definition": "Minipoints from the shape of a hand: 20 for winning, plus extras for closed ron, tsumo, waits, triplets, quads, and value pairs; rounded up to 10 (seven pairs is 25).",
     "see_also": [
       "han",
       "base-points"
@@ -1579,7 +1579,7 @@
     "aliases": [
       "pao"
     ],
-    "definition": "Payment responsibility for feeding the last group of Big Dragons, Big Winds or Four Quads. On tsumo the liable player pays everything; on ron they split with the discarder.",
+    "definition": "Payment responsibility for feeding the last group of Big Dragons, Big Winds, or Four Quads. On tsumo the liable player pays everything; on ron they split with the discarder.",
     "see_also": [
       "pao",
       "yakuman"
@@ -1599,7 +1599,7 @@
     "aliases": [
       "pao liability"
     ],
-    "definition": "The Japanese name for liability: the player who feeds the last set of Big Dragons, Big Winds or Four Quads pays for the winner's yakuman.",
+    "definition": "The Japanese name for liability: the player who feeds the last set of Big Dragons, Big Winds, or Four Quads pays for the winner's yakuman.",
     "see_also": [
       "liability"
     ]

@@ -81,7 +81,7 @@ type Win struct {
 	// Tenhou (dealer) and Chihou (non-dealer) mark a tsumo on the winner's
 	// first draw, with no calls or concealed quads before (s11.5.6).
 	Tenhou, Chihou bool
-	// Liability (pao) for a fed Big Dragons, Big Winds or Four Quads.
+	// Liability (pao) for a fed Big Dragons, Big Winds, or Four Quads.
 	Liability *Liability
 
 	DoraIndicators []Tile // initial and kan dora indicators
@@ -173,20 +173,20 @@ func (w Win) Validate() error {
 	case w.Haitei && !w.Tsumo, w.Rinshan && !w.Tsumo:
 		return errors.New("haitei and rinshan are tsumo wins")
 	case w.Houtei && w.Tsumo, w.Chankan && w.Tsumo, w.Renhou && w.Tsumo:
-		return errors.New("houtei, chankan and renhou are ron wins")
+		return errors.New("houtei, chankan, and renhou are ron wins")
 	case w.Rinshan && quads == 0:
 		return errors.New("rinshan needs a declared quad")
 	case w.Renhou && !w.Closed():
 		return errors.New("renhou requires a closed hand")
 	case (w.Tenhou || w.Chihou) && (!w.Tsumo || len(w.Melds) > 0 || w.riichi() || w.Renhou):
-		return errors.New("tenhou and chihou are tsumo wins on the first draw, with no calls, quads or riichi")
+		return errors.New("tenhou and chihou are tsumo wins on the first draw, with no calls, quads, or riichi")
 	case w.Tenhou && !w.IsDealer(), w.Chihou && w.IsDealer():
 		return errors.New("tenhou is the dealer's first-draw win; chihou a non-dealer's")
 	}
 	if l := w.Liability; l != nil {
 		switch {
 		case l.Yakuman != YDaisangen && l.Yakuman != YDaisuushii && l.Yakuman != YSuukantsu:
-			return fmt.Errorf("liability applies only to big dragons, big winds and four quads, not %q", l.Yakuman)
+			return fmt.Errorf("liability applies only to big dragons, big winds, and four quads, not %q", l.Yakuman)
 		case !l.Liable.IsWind() || l.Liable == w.SeatWind:
 			return errors.New("the liable player must be another seat")
 		case !w.Tsumo && (!l.Discarder.IsWind() || l.Discarder == w.SeatWind):

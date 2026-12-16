@@ -17,14 +17,14 @@ Lessons introduce terms with definitions and use interactive tile visuals plus a
 5. Riichi vs dama; chi, pon, kan; showing called tiles; declaring ron and tsumo.
 6. Reading common waits; common yaku.
 7. Match format: seat selection, dealer and rotation, honba, renchan, how a game ends.
-8. Scoring a game: starting points, uma and oka, why placement matters beyond raw points.
+8. Scoring a game: starting points, uma, and oka, why placement matters beyond raw points.
 
 ## Track 2: Train (advanced, pro exam)
 - T1 Waits: complex waits, chinitsu (full flush) waits.
 - T2 Hand scoring: randomized complete, valid hands (open or closed) showing seat wind, table wind, ron or tsumo, dora, riichi. User finds yaku, han, fu, and exact payments (dealer vs non-dealer; ron vs tsumo split).
 - T3 Scoring table memorization.
 - T4 Match rules: floating vs regular uma, seat selection methods, honba, renchan.
-- T5 Game-state awareness: given scores, round (e.g. South 4), dealer, honba, riichi sticks and uma/oka settings, find the minimum hand (han/fu, tsumo vs ron, direct hit on whom) to reach a target placement or to minimize uma loss. Answers depend on fu, honba, sticks, dealer status and tie-breaks, so they are always computed by the solver, never hard-coded.
+- T5 Game-state awareness: given scores, round (e.g. South 4), dealer, honba, riichi sticks, and uma/oka settings, find the minimum hand (han/fu, tsumo vs ron, direct hit on whom) to reach a target placement or to minimize uma loss. Answers depend on fu, honba, sticks, dealer status, and tie-breaks, so they are always computed by the solver, never hard-coded.
 - T6 Exam-topic questions: offense, defense, push/fold, rules.
 - Quiz questions use riichi terms WITHOUT inline definitions; the glossary page is reference only.
 

@@ -35,7 +35,7 @@ Older study material based on WRC 2022 differs on these points. The clarificatio
 Quoted or condensed from the Abstract [R §2 p6–7].
 
 - Open tanyao (kuitan) and ato-zuke allowed. Swap-calling (kuikae) forbidden.
-- Dora, ura dora, kan dora and kan ura dora are used. **No red fives.**
+- Dora, ura dora, kan dora, and kan ura dora are used. **No red fives.**
 - Tenpai renchan. Continuance counters (honba) are worth 300 points.
 - Noten penalty is 3,000 points, divided among noten players.
 - Start 30,000, break-even 30,000, **no oka**. Uma +15P / +5P / −5P / −15P, **split in case of tie**.
@@ -44,7 +44,7 @@ Quoted or condensed from the Abstract [R §2 p6–7].
 - **No agari yame.** **No abortive draws.** No limit on the game continuing after four quads, but no fifth quad.
 - Riichi is allowed below 1,000 points, while furiten, and with fewer than four tiles in the live wall (including none [C]).
 - Leftover riichi deposits at the end of the hanchan go to no one.
-- Liability (pao) for Big Dragons, Big Winds and Four Quads only.
+- Liability (pao) for Big Dragons, Big Winds, and Four Quads only.
 - **Kiriage mangan**: 4 han 30 fu and 3 han 60 fu are mangan.
 - 13+ han without a yakuman yaku scores **yonbaiman** (same value as one yakuman, but does not stack).
 - **No double yakuman for specific waits.** Different yakuman yaku do stack.
@@ -71,7 +71,7 @@ A closed hand won by ron is still closed. The last group or pair is treated as m
 | Pinfu | Pinfu | 1 | — | Four sequences and a non-value pair, won on a two-sided wait. Always 20 fu tsumo / 30 fu ron. Lost if the winning tile is ambiguous [R §11.1]. |
 | Twin Sequences | Iipeikou | 1 | — | |
 | All Inside | Tanyao | 1 | 1 | Open allowed. |
-| Value Honor | Yakuhai | 1 each | 1 each | Triplet or quad of a dragon, seat wind or round wind. A double wind (seat = round) scores twice. |
+| Value Honor | Yakuhai | 1 each | 1 each | Triplet or quad of a dragon, seat wind, or round wind. A double wind (seat = round) scores twice. |
 | Robbing a Quad | Chankan | 1 | 1 | Only on a promoted quad. Concealed quads can't be robbed, even for kokushi. |
 | After a Quad | Rinshan kaihou | 1 | 1 | Counts as tsumo (2 fu awarded). |
 | Last Tile Draw | Haitei | 1 | 1 | Not combined with After a Quad if the last tile is a replacement tile. |
@@ -251,7 +251,7 @@ Multiple yakuman multiply the base (16,000 / 24,000 / 32,000) [R §11.2].
 
 ### Liability payment (pao)
 From [R §9.1.1 p34, §11.2.1–11.2.2 p41–42]:
-- Applies only to **Big Dragons, Big Winds and Four Quads**. It applies when a player feeds (by discard) the last triplet or quad while the others are visible (melded or concealed quad), and the fed player wins with that yakuman.
+- Applies only to **Big Dragons, Big Winds, and Four Quads**. It applies when a player feeds (by discard) the last triplet or quad while the others are visible (melded or concealed quad), and the fed player wins with that yakuman.
 - **Tsumo:** the liable player pays the whole hand, including all honba.
 - **Ron:** the liable player and the discarder split the yakuman equally. Only the discarder pays honba.
 - **Multiple yakuman:** liability covers only the fed yakuman. Other yakuman are paid normally, and honba are paid once.
@@ -509,7 +509,7 @@ Test sources used for R3a, with their rule differences, are documented in `api/e
 These are the choices made in `api/engine` (step R3b: yakuman, liability, special fu). Each one is marked **needs_review**.
 
 1. **A yakuman replaces everything else.** When any reading has a yakuman yaku, that reading scores only its yakuman (base 8,000 each). Other yaku and dora are ignored [R §11.2]. If a yakuman reading and a 13+ han reading have the same value, the engine reports the yakuman, because only a real yakuman can carry liability [R §11.2.2 example 5].
-2. **No double yakuman for waits.** Thirteen-sided kokushi, nine-sided chuuren and suuankou on a pair wait each count as one yakuman [R §2 p7]. Big winds is also one yakuman. Different yakuman yaku stack; for example, suuankou + suukantsu is a double yakuman.
+2. **No double yakuman for waits.** Thirteen-sided kokushi, nine-sided chuuren, and suuankou on a pair wait each count as one yakuman [R §2 p7]. Big winds is also one yakuman. Different yakuman yaku stack; for example, suuankou + suukantsu is a double yakuman.
 3. **All Honors as seven pairs.** [R §11.5.6] defines All Honors as "a hand composed entirely of honor tiles". It doesn't exclude seven pairs, so seven pairs of honors scores All Honors. Some rules call this hand "big seven stars", a local yakuman that isn't in WRC; the engine scores it as one yakuman. All Green and Perfect Terminals can't be seven pairs, because there are too few tile kinds.
 4. **Suuankou by ron.** A triplet completed by ron isn't concealed, so a shanpon ron never makes suuankou. Only tsumo, or ron on the pair, does [R §11.5.6].
 5. **Tenhou and chihou.** The engine trusts the caller's flag. It rejects the flag unless the win is a tsumo with no melds and no riichi by the winner, on the dealer seat for tenhou and a non-dealer seat for chihou. Before the first draw, a riichi declaration or a quad is impossible anyway.
@@ -527,7 +527,7 @@ These are the choices made in `api/engine` (step R3b: yakuman, liability, specia
 
 ## 23. Game-state model and requirements solver (R3c): assumptions — needs_review
 
-`api/engine/gamestate.go` and `solver.go`. [X] = the WRPM 2025 Practice Exam A, as cited in EXAM.md (part 4 instructions). Rule values come from §5, §6, §11, §13–15 and §17. The items below are the engine's own choices, not stated in [R].
+`api/engine/gamestate.go` and `solver.go`. [X] = the WRPM 2025 Practice Exam A, as cited in EXAM.md (part 4 instructions). Rule values come from §5, §6, §11, §13–15, and §17. The items below are the engine's own choices, not stated in [R].
 
 **Game-state model**
 1. **Players p1–p4** are fixed for the match, and p1 started as East. In hand *n* of a round the dealer is p*n* [R §9.6]. The model rejects a dealer that doesn't match the hand number.
@@ -540,7 +540,7 @@ These are the choices made in `api/engine` (step R3b: yakuman, liability, specia
 **Solver**
 7. **All last:** the solver assumes the game ends right after the hand. When the hero is the dealer, WRC continues play after a dealer win (no agari yame [R §10]); the solver still reports the position right after that hand.
 8. **The hero wins the hand.** Only tsumo, and ron from each opponent, are solved. Draws (tenpai payments), other players' wins and liability payments are not modeled.
-9. **Hand values considered**, cheapest first: every han/fu cell from 1–4 han and 20–110 fu, then mangan, haneman, baiman, sanbaiman and one yakuman (or 13+ han). Combinations that can't occur are left out, matching the grayed cells of the WRC chart:
+9. **Hand values considered**, cheapest first: every han/fu cell from 1–4 han and 20–110 fu, then mangan, haneman, baiman, sanbaiman, and one yakuman (or 13+ han). Combinations that can't occur are left out, matching the grayed cells of the WRC chart:
    - 20 fu: tsumo only, and 2+ han (pinfu tsumo).
    - 25 fu: 2+ han by ron; 3+ han by tsumo (seven pairs plus menzen tsumo).
    - 1 han 110 fu: only by ron with a 4-fu double-wind pair, which WRC doesn't use (ja.wikipedia 麻雀の得点計算 §110符以上).
@@ -567,5 +567,5 @@ These are the choices made in `api/engine` (step R3b: yakuman, liability, specia
     - Honba 0–4 and sticks 0–2 match the ranges in the WRPM practice exam [X], with 0 most likely.
     - Goals:
       - **Default mode:** mostly 1st place. Sometimes one place up, sometimes with ties counting, and half of them with the 60 fu limit. About 1 in 5 are minimize-uma-loss.
-      - **Exam mode:** always South 4, a non-dealer hero, sole 1st and at most 60 fu.
+      - **Exam mode:** always South 4, a non-dealer hero, sole 1st, and at most 60 fu.
 19. **Skipped drills:** the generator skips a drill where the hero already meets the goal, or where no way of winning can reach it.

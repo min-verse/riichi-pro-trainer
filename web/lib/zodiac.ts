@@ -1,6 +1,16 @@
 // Yaku Zodiac (docs/ASTROLOGY.md): types, API calls and the small pure helpers
 // behind the page. For fun only. Birth details are never stored.
 import type { City } from "./cities";
+import type { MeldType } from "./tiles";
+
+/** A winning hand that shows a sign's yaku. Key groups are what the yaku needs. */
+export interface Example {
+  groups: { tiles: string; meld?: MeldType; key?: boolean }[];
+  win: string;
+  tsumo?: boolean;
+  show_win?: boolean; // ring the winning tile: the yaku is about how it was won
+  note?: string;
+}
 
 export interface Sign {
   id: string;
@@ -13,6 +23,7 @@ export interface Sign {
   keywords: string[];
   core: string;
   shadow: string;
+  example?: Example;
 }
 
 export interface Placement { sign: Sign; longitude: number }
@@ -124,11 +135,16 @@ export function dateRange(s: Sign): string {
 /** The moon line: the shadow text, framed as the spec's "under stress or in private". */
 export const moonBlurb = (s: Sign) => `Under stress or in private: ${s.shadow}`;
 
+/** "a", "a or b", "a, b, or c": with the serial (Oxford) comma. */
+export function listOf(items: string[], word: "and" | "or"): string {
+  if (items.length < 3) return items.join(` ${word} `);
+  return `${items.slice(0, -1).join(", ")}, ${word} ${items[items.length - 1]}`;
+}
+
 /** The rising line: built from the keywords, as a first impression. */
 export function risingBlurb(s: Sign): string {
   const [a, b, c] = s.keywords;
-  const list = c ? `${a}, ${b} and ${c}` : b ? `${a} and ${b}` : a;
-  return `First impression: you come across as ${list}.`;
+  return `First impression: you come across as ${listOf([a, b, c].filter(Boolean), "and")}.`;
 }
 
 export const RISING_NOTE: Record<NonNullable<Chart["rising_unavailable"]>, string> = {

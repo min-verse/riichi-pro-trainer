@@ -40,7 +40,7 @@ export function ZodiacShare({ chart }: { chart: Chart }) {
     <figure className="sheet">
       <img src={image.url} width={1200} height={630} alt={shareText(chart)} />
       <figcaption>
-        <p className="muted">The picture shows your signs only, not your birth date, time or city.</p>
+        <p className="muted">The picture shows your signs only, not your birth date, time, or city.</p>
         <span className="row">
           <a className="btn" href={image.url} download={FILE}>Download image</a>
           {canShare && (

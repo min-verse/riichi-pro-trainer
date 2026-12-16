@@ -3,11 +3,11 @@ import Link from "next/link";
 // The home page is plain static content: nothing here depends on the backend.
 const SECTIONS = [
   { href: "/learn", title: "Learn", text: "Start from zero. Short, visual lessons build up from tiles and sets to scoring a whole game, one step at a time." },
-  { href: "/train", title: "Train", text: "Drills for the WRC pro exam: waits, hand scoring, the scoring table and game-state puzzles with worked answers." },
-  { href: "/quiz", title: "Quiz", text: "Exam-style questions on waits, rules, placement strategy and defense. Missed questions come back for review." },
-  { href: "/reference", title: "Cheat sheets", text: "Printable one-page sheets for tiles, yaku and the scoring table, to keep beside you while you practice." },
+  { href: "/train", title: "Train", text: "Drills for the WRC pro exam: waits, hand scoring, the scoring table, and game-state puzzles with worked answers." },
+  { href: "/quiz", title: "Quiz", text: "Exam-style questions on waits, rules, placement strategy, and defense. Missed questions come back for review." },
+  { href: "/reference", title: "Cheat sheets", text: "Printable one-page sheets for tiles, yaku, and the scoring table, to keep beside you while you practice." },
   { href: "/glossary", title: "Glossary", text: "Every riichi term in plain words, with the original Japanese and example tiles." },
-  { href: "/zodiac", title: "Yaku Zodiac", text: "Just for fun: find your sun, moon and rising yaku from your birth date." },
+  { href: "/zodiac", title: "Yaku Zodiac", text: "Just for fun: find your sun, moon, and rising yaku from your birth date." },
   { href: "/progress", title: "Progress", text: "See what you have finished, which topics need work, and the questions you marked for review." },
 ];
 

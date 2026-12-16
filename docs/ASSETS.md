@@ -27,8 +27,8 @@ What is bundled, where it came from, and the license. Checked 2026-12-15. This i
 
 ## Our own
 
-- Tile artwork (`web/components/Tile.tsx`), the palette and the placeholder logo are original. See `docs/BRANDING.md`.
+- Tile artwork (`web/components/Tile.tsx`), the palette, and the placeholder logo are original. See `docs/BRANDING.md`.
 
 ## City list (Yaku Zodiac)
 
-`web/public/data/cities.json` is built from [GeoNames](https://www.geonames.org) `cities15000` and `admin1CodesASCII` (downloaded 2026-12-16), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: historical, abandoned and destroyed places removed; only name, ASCII name, country, region, coordinates (rounded to 0.01°) and time zone kept. The credit is shown on the Zodiac page. Rebuild with `node scripts/build-cities.mjs <folder>` (steps in the script).
+`web/public/data/cities.json` is built from [GeoNames](https://www.geonames.org) `cities15000` and `admin1CodesASCII` (downloaded 2026-12-16), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: historical, abandoned, and destroyed places removed; only name, ASCII name, country, region, coordinates (rounded to 0.01°), and time zone kept. The credit is shown on the Zodiac page. Rebuild with `node scripts/build-cities.mjs <folder>` (steps in the script).

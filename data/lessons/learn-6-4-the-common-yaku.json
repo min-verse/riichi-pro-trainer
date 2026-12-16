@@ -53,7 +53,7 @@
     },
     {
       "type": "text",
-      "markdown": "**Ittsu** (full straight): 123, 456 and 789 in one suit. **Sanshoku doujun** (mixed sequences): the same sequence in all three suits. Both are 2 han closed and 1 han open."
+      "markdown": "**Ittsu** (full straight): 123, 456, and 789 in one suit. **Sanshoku doujun** (mixed sequences): the same sequence in all three suits. Both are 2 han closed and 1 han open."
     },
     {
       "type": "tiles",
@@ -65,7 +65,7 @@
       "type": "tiles",
       "hand": "123m123p123s456p99s",
       "highlight": "123m123p123s",
-      "caption": "Sanshoku doujun: 123m, 123p and 123s, 2 han closed, 1 han open."
+      "caption": "Sanshoku doujun: 123m, 123p, and 123s, 2 han closed, 1 han open."
     },
     {
       "type": "text",

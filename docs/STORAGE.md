@@ -1,4 +1,4 @@
-# Storage, login and per-user pages (R15)
+# Storage, login, and per-user pages (R15)
 
 Progress (lessons done, answers, marks, drill results) is stored behind **one interface on each side**, so changing where it lives is a small change. This file says what exists now, what is only a commented-out stub or design, and the steps to switch each on.
 

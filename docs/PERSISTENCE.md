@@ -33,8 +33,8 @@ The code is in `api/store/postgres_stub.go`, fully commented out, and `api/store
    ```
 3. **Add the driver.** From `api/`: `go get github.com/jackc/pgx/v5`. (Neon's Go guide uses this driver; one Neon page said the newest pgx needs a recent Go, and this repo's `go.mod` is on 1.27, so check `go build` after adding it.)
 4. **Uncomment the stub.** In `api/store/postgres_stub.go` remove the leading `// ` from the code (keep the explanatory header comments), add the `import` block it shows, and run `gofmt -w`.
-5. **Wire it.** In `api/store/open.go`, split the `"postgres", "hosted"` case so `postgres` returns `NewPostgres(os.Getenv("DATABASE_URL"))`. Also update the "use off, memory or file" error text.
-6. **Test it with the shared contract.** In `api/store/store_test.go` add Postgres to the list `TestStoreContract` runs, pointed at a **throw-away** database (a second Neon branch or project), skipped when `TEST_DATABASE_URL` is unset. It checks isolation, copies, validation, deletion and concurrency, the same as the file store. Run `go test -race ./store/`.
+5. **Wire it.** In `api/store/open.go`, split the `"postgres", "hosted"` case so `postgres` returns `NewPostgres(os.Getenv("DATABASE_URL"))`. Also update the "use off, memory, or file" error text.
+6. **Test it with the shared contract.** In `api/store/store_test.go` add Postgres to the list `TestStoreContract` runs, pointed at a **throw-away** database (a second Neon branch or project), skipped when `TEST_DATABASE_URL` is unset. It checks isolation, copies, validation, deletion, and concurrency, the same as the file store. Run `go test -race ./store/`.
 7. **Configure.** Set `PROGRESS_STORE=postgres` and `DATABASE_URL=...` on the API only:
    - locally: uncomment `DATABASE_URL` in `docker-compose.yml`'s `api` service and export both before `docker compose up`;
    - on Render: Environment tab, mark `DATABASE_URL` as a secret. Never commit it, and never give it to the web app.
@@ -71,6 +71,6 @@ Login replaces the random browser id with an account, so progress follows a pers
 
 ## 5. What was not verified
 
-- Nothing here ran against Neon, Supabase or any sign-in provider.
+- Nothing here ran against Neon, Supabase, or any sign-in provider.
 - The free-tier numbers are from search results on 2026-12-15 and conflict between Neon's old and new pages.
 - Supabase's connection-string choice for a server, free-tier card requirements, and email-sending free tiers were not checked.

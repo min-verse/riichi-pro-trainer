@@ -25,6 +25,27 @@ type Sign struct {
 	Keywords       []string `json:"keywords"`
 	Core           string   `json:"core"`
 	Shadow         string   `json:"shadow"`
+	Example        *Example `json:"example,omitempty"`
+}
+
+// Example is a complete winning hand that shows a sign's yaku.
+// content.TestZodiacExampleHands scores each one with the engine.
+type Example struct {
+	Groups []ExampleGroup `json:"groups"`
+	Win    string         `json:"win"` // the winning tile
+	Tsumo  bool           `json:"tsumo,omitempty"`
+	// ShowWin marks yaku that depend on how the hand was won: the winning tile
+	// is picked out.
+	ShowWin bool   `json:"show_win,omitempty"`
+	Note    string `json:"note,omitempty"`
+}
+
+// ExampleGroup is one set or pair. Key tiles are the ones the yaku needs; the
+// rest are drawn greyed out.
+type ExampleGroup struct {
+	Tiles string `json:"tiles"`
+	Meld  string `json:"meld,omitempty"` // chi, pon, minkan or ankan; "" is in hand
+	Key   bool   `json:"key,omitempty"`
 }
 
 // Zodiac is the loaded wheel, in calendar order from January 1.

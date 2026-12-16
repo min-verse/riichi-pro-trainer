@@ -13,7 +13,29 @@
       "committed"
     ],
     "core": "You plan quietly, commit once, and then trust the process. People rely on your calm focus.",
-    "shadow": "Once you declare, you can't change course, and you can be rigid about it."
+    "shadow": "Once you declare, you can't change course, and you can be rigid about it.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123m"
+        },
+        {
+          "tiles": "456p"
+        },
+        {
+          "tiles": "789s"
+        },
+        {
+          "tiles": "234s"
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p",
+      "show_win": true,
+      "note": "Riichi is a declaration: any closed hand one tile from winning can make it."
+    }
   },
   {
     "id": "tanyao",
@@ -29,7 +51,32 @@
       "grounded"
     ],
     "core": "You keep it simple. Nothing extreme, no loose ends, and you're content with a modest, steady life that doesn't need much to be happy.",
-    "shadow": "With few big wants you can drift, and others may mistake your contentment for a lack of ambition."
+    "shadow": "With few big wants you can drift, and others may mistake your contentment for a lack of ambition.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "234m",
+          "key": true
+        },
+        {
+          "tiles": "567m",
+          "key": true
+        },
+        {
+          "tiles": "345p",
+          "key": true
+        },
+        {
+          "tiles": "678s",
+          "key": true
+        },
+        {
+          "tiles": "22p",
+          "key": true
+        }
+      ],
+      "win": "2p"
+    }
   },
   {
     "id": "chuuren-poutou",
@@ -45,7 +92,36 @@
       "devoted"
     ],
     "core": "Nine Gates: one suit in perfect balance. You are calm and devoted, almost monk-like, with a hidden harmony.",
-    "shadow": "It only works when everything is pure, so you shy away from compromise."
+    "shadow": "It only works when everything is pure, so you shy away from compromise.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "111m",
+          "key": true
+        },
+        {
+          "tiles": "234m",
+          "key": true
+        },
+        {
+          "tiles": "567m",
+          "key": true
+        },
+        {
+          "tiles": "8m",
+          "key": true
+        },
+        {
+          "tiles": "999m",
+          "key": true
+        },
+        {
+          "tiles": "5m",
+          "key": true
+        }
+      ],
+      "win": "5m"
+    }
   },
   {
     "id": "menzen-tsumo",
@@ -61,7 +137,30 @@
       "private"
     ],
     "core": "You win on your own draw and keep your door closed. You'd rather earn it yourself than lean on anyone.",
-    "shadow": "Asking for help feels like losing."
+    "shadow": "Asking for help feels like losing.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123m"
+        },
+        {
+          "tiles": "456p"
+        },
+        {
+          "tiles": "789s"
+        },
+        {
+          "tiles": "234s"
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p",
+      "tsumo": true,
+      "show_win": true,
+      "note": "A closed hand that draws its own winning tile."
+    }
   },
   {
     "id": "pinfu",
@@ -77,7 +176,32 @@
       "reliable"
     ],
     "core": "Open and honest, no tricks: you build everything from plain sequences and leave your wait wide open. Friends know exactly what they're getting, and it's good.",
-    "shadow": "You can play it too safe and undersell yourself because you don't chase flash."
+    "shadow": "You can play it too safe and undersell yourself because you don't chase flash.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123m",
+          "key": true
+        },
+        {
+          "tiles": "567p",
+          "key": true
+        },
+        {
+          "tiles": "345s",
+          "key": true
+        },
+        {
+          "tiles": "678s",
+          "key": true
+        },
+        {
+          "tiles": "99m",
+          "key": true
+        }
+      ],
+      "win": "5p"
+    }
   },
   {
     "id": "ippatsu",
@@ -93,7 +217,29 @@
       "well-timed"
     ],
     "core": "You strike within one fast go-around. Great instincts, great timing, and you thrive when things move quickly.",
-    "shadow": "You can lean on luck and get impatient when the moment doesn't come right away."
+    "shadow": "You can lean on luck and get impatient when the moment doesn't come right away.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123m"
+        },
+        {
+          "tiles": "456p"
+        },
+        {
+          "tiles": "789s"
+        },
+        {
+          "tiles": "234s"
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p",
+      "show_win": true,
+      "note": "Winning within one go-around of declaring riichi."
+    }
   },
   {
     "id": "daisangen",
@@ -109,7 +255,33 @@
       "sovereign"
     ],
     "core": "All three dragons: you lead naturally and people follow.",
-    "shadow": "Domineering, and you may expect others to carry your burdens (hello, pao)."
+    "shadow": "Domineering, and you may expect others to carry your burdens (hello, pao).",
+    "example": {
+      "groups": [
+        {
+          "tiles": "555z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "666z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "777z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "234m"
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p"
+    }
   },
   {
     "id": "yakuhai",
@@ -124,8 +296,30 @@
       "principled",
       "dutiful"
     ],
-    "core": "You know your role, whether dragon, seat wind or round wind, and you play it with pride. You hold to your values.",
-    "shadow": "Duty can turn into stubbornness when circumstances change."
+    "core": "You know your role, whether dragon, seat wind, or round wind, and you play it with pride. You hold to your values.",
+    "shadow": "Duty can turn into stubbornness when circumstances change.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "555z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "123m"
+        },
+        {
+          "tiles": "456p"
+        },
+        {
+          "tiles": "789s"
+        },
+        {
+          "tiles": "22s"
+        }
+      ],
+      "win": "2s"
+    }
   },
   {
     "id": "iipeikou",
@@ -141,7 +335,29 @@
       "tidy-minded"
     ],
     "core": "You like things in matching pairs and clean repetition, and you quietly build comfort out of small, orderly doubles.",
-    "shadow": "A perfectionist streak, and you keep your hand closed to protect the tidy arrangement."
+    "shadow": "A perfectionist streak, and you keep your hand closed to protect the tidy arrangement.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "234s",
+          "key": true
+        },
+        {
+          "tiles": "234s",
+          "key": true
+        },
+        {
+          "tiles": "678m"
+        },
+        {
+          "tiles": "999p"
+        },
+        {
+          "tiles": "55m"
+        }
+      ],
+      "win": "5m"
+    }
   },
   {
     "id": "chiitoitsu",
@@ -157,7 +373,40 @@
       "paired-up"
     ],
     "core": "You skip the standard path: seven pairs, seven little partnerships. You collect friends and interests, and you love a good duo.",
-    "shadow": "You need every piece to find its partner, and you can fixate on one narrow wait."
+    "shadow": "You need every piece to find its partner, and you can fixate on one narrow wait.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "22m",
+          "key": true
+        },
+        {
+          "tiles": "55m",
+          "key": true
+        },
+        {
+          "tiles": "77p",
+          "key": true
+        },
+        {
+          "tiles": "99p",
+          "key": true
+        },
+        {
+          "tiles": "33s",
+          "key": true
+        },
+        {
+          "tiles": "88s",
+          "key": true
+        },
+        {
+          "tiles": "11z",
+          "key": true
+        }
+      ],
+      "win": "1z"
+    }
   },
   {
     "id": "suuankou",
@@ -173,7 +422,32 @@
       "formidable"
     ],
     "core": "Four hidden triplets: a fortress built entirely on your own. Quiet and powerfully capable.",
-    "shadow": "Closed off, and you can end up waiting on a single tile."
+    "shadow": "Closed off, and you can end up waiting on a single tile.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "222m",
+          "key": true
+        },
+        {
+          "tiles": "555p",
+          "key": true
+        },
+        {
+          "tiles": "888s",
+          "key": true
+        },
+        {
+          "tiles": "444z",
+          "key": true
+        },
+        {
+          "tiles": "77m",
+          "key": true
+        }
+      ],
+      "win": "7m"
+    }
   },
   {
     "id": "sanshoku-doujun",
@@ -189,7 +463,30 @@
       "bridge-building"
     ],
     "core": "You see the same shape in three different places and connect them. A natural bridge between groups.",
-    "shadow": "Obsessed with symmetry and coincidence; you can chase a pattern that isn't there."
+    "shadow": "Obsessed with symmetry and coincidence; you can chase a pattern that isn't there.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "234m",
+          "key": true
+        },
+        {
+          "tiles": "234p",
+          "key": true
+        },
+        {
+          "tiles": "234s",
+          "key": true
+        },
+        {
+          "tiles": "999m"
+        },
+        {
+          "tiles": "77z"
+        }
+      ],
+      "win": "7z"
+    }
   },
   {
     "id": "ittsu",
@@ -205,7 +502,30 @@
       "steady"
     ],
     "core": "You walk one clear road from 1 to 9. Ambitious, straightforward, and sure of where you're heading.",
-    "shadow": "Tunnel vision: you resent detours."
+    "shadow": "Tunnel vision: you resent detours.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123s",
+          "key": true
+        },
+        {
+          "tiles": "456s",
+          "key": true
+        },
+        {
+          "tiles": "789s",
+          "key": true
+        },
+        {
+          "tiles": "555m"
+        },
+        {
+          "tiles": "22p"
+        }
+      ],
+      "win": "2p"
+    }
   },
   {
     "id": "honitsu",
@@ -221,7 +541,32 @@
       "themed"
     ],
     "core": "One suit plus honors: you pick a lane and commit. Deep expertise and strong taste.",
-    "shadow": "Predictable to others and narrow in your tastes."
+    "shadow": "Predictable to others and narrow in your tastes.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123p",
+          "key": true
+        },
+        {
+          "tiles": "345p",
+          "key": true
+        },
+        {
+          "tiles": "678p",
+          "key": true
+        },
+        {
+          "tiles": "444z",
+          "key": true
+        },
+        {
+          "tiles": "99p",
+          "key": true
+        }
+      ],
+      "win": "9p"
+    }
   },
   {
     "id": "tsuuiisou",
@@ -237,7 +582,35 @@
       "aristocratic"
     ],
     "core": "Only honors: you have rarefied tastes, respect tradition, and carry an old-world dignity.",
-    "shadow": "Aloof, and unimpressed by the ordinary."
+    "shadow": "Aloof, and unimpressed by the ordinary.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "111z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "222z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "555z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "666z",
+          "key": true
+        },
+        {
+          "tiles": "33z",
+          "key": true
+        }
+      ],
+      "win": "3z"
+    }
   },
   {
     "id": "toitoi",
@@ -253,7 +626,34 @@
       "tough"
     ],
     "core": "Triplet after triplet: you are dependable, direct, and hard to move. You build with solid pieces and brute strength.",
-    "shadow": "Inflexible, and sometimes a bulldozer."
+    "shadow": "Inflexible, and sometimes a bulldozer.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "222m",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "666p",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "888s",
+          "key": true
+        },
+        {
+          "tiles": "444z",
+          "key": true
+        },
+        {
+          "tiles": "55p",
+          "key": true
+        }
+      ],
+      "win": "5p"
+    }
   },
   {
     "id": "chanta",
@@ -269,7 +669,32 @@
       "restless"
     ],
     "core": "Every set touches an edge. You live on the borders of things and are comfortable near extremes without going all the way.",
-    "shadow": "You never quite settle in the middle."
+    "shadow": "You never quite settle in the middle.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123m",
+          "key": true
+        },
+        {
+          "tiles": "789p",
+          "key": true
+        },
+        {
+          "tiles": "123s",
+          "key": true
+        },
+        {
+          "tiles": "444z",
+          "key": true
+        },
+        {
+          "tiles": "99m",
+          "key": true
+        }
+      ],
+      "win": "9m"
+    }
   },
   {
     "id": "sanankou",
@@ -285,7 +710,30 @@
       "secretive"
     ],
     "core": "Three hidden triplets: you keep your strength out of view, steady and private until it counts.",
-    "shadow": "Hard to know, and slow to share."
+    "shadow": "Hard to know, and slow to share.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "222m",
+          "key": true
+        },
+        {
+          "tiles": "555p",
+          "key": true
+        },
+        {
+          "tiles": "888s",
+          "key": true
+        },
+        {
+          "tiles": "345s"
+        },
+        {
+          "tiles": "99m"
+        }
+      ],
+      "win": "9m"
+    }
   },
   {
     "id": "shousuushii",
@@ -301,7 +749,34 @@
       "free"
     ],
     "core": "Three winds and a wind pair: you go wherever the wind takes you and feel at home anywhere.",
-    "shadow": "Scattered, and slow to commit to a direction."
+    "shadow": "Scattered, and slow to commit to a direction.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "111z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "222z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "333z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "44z",
+          "key": true
+        },
+        {
+          "tiles": "234m"
+        }
+      ],
+      "win": "4z"
+    }
   },
   {
     "id": "double-riichi",
@@ -317,7 +792,29 @@
       "fast"
     ],
     "core": "You declare on the very first turn. You commit instantly and never second-guess a head start.",
-    "shadow": "You act before you've seen the whole table."
+    "shadow": "You act before you've seen the whole table.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123m"
+        },
+        {
+          "tiles": "456p"
+        },
+        {
+          "tiles": "789s"
+        },
+        {
+          "tiles": "234s"
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p",
+      "show_win": true,
+      "note": "Riichi declared on your very first discard, with any waiting hand."
+    }
   },
   {
     "id": "haitei-raoyue",
@@ -333,7 +830,31 @@
       "a finisher"
     ],
     "core": "You win with the last tile in the wall. You outlast everyone and shine at the very end.",
-    "shadow": "A slow starter who leaves things to the final moment."
+    "shadow": "A slow starter who leaves things to the final moment.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123m",
+          "meld": "chi"
+        },
+        {
+          "tiles": "456p"
+        },
+        {
+          "tiles": "789s"
+        },
+        {
+          "tiles": "234s"
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p",
+      "tsumo": true,
+      "show_win": true,
+      "note": "Drawing the winning tile as the last tile of the wall."
+    }
   },
   {
     "id": "houtei-raoyui",
@@ -349,7 +870,29 @@
       "well-timed"
     ],
     "core": "You win off the very last discard. You're resourceful and profit when others let their guard slip at the end.",
-    "shadow": "You can depend on other people's timing."
+    "shadow": "You can depend on other people's timing.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123m"
+        },
+        {
+          "tiles": "456p"
+        },
+        {
+          "tiles": "789s"
+        },
+        {
+          "tiles": "234s"
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p",
+      "show_win": true,
+      "note": "Winning off the very last discard."
+    }
   },
   {
     "id": "kokushi-musou",
@@ -365,7 +908,32 @@
       "lone wolf"
     ],
     "core": "Thirteen Orphans: you collect the extremes and bet everything on a long shot. Competitive, and ready to risk it all.",
-    "shadow": "You ignore defense and can end up isolated."
+    "shadow": "You ignore defense and can end up isolated.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "19m",
+          "key": true
+        },
+        {
+          "tiles": "19p",
+          "key": true
+        },
+        {
+          "tiles": "19s",
+          "key": true
+        },
+        {
+          "tiles": "1234567z",
+          "key": true
+        },
+        {
+          "tiles": "1m",
+          "key": true
+        }
+      ],
+      "win": "1m"
+    }
   },
   {
     "id": "rinshan-kaihou",
@@ -381,7 +949,32 @@
       "lucky-after-risk"
     ],
     "core": "You pay a price (a kan), then draw a win from the dead wall. You turn investments and setbacks into breakthroughs.",
-    "shadow": "A gambler's streak, and the costs add up."
+    "shadow": "A gambler's streak, and the costs add up.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "5555p",
+          "meld": "minkan",
+          "key": true
+        },
+        {
+          "tiles": "123m"
+        },
+        {
+          "tiles": "789s"
+        },
+        {
+          "tiles": "234s"
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p",
+      "tsumo": true,
+      "show_win": true,
+      "note": "Declaring a kan, then winning on the replacement tile."
+    }
   },
   {
     "id": "junchan",
@@ -397,7 +990,32 @@
       "edgy"
     ],
     "core": "Terminals in every set and not a single honor: pure of purpose and unimpressed by frills. You hold a high standard.",
-    "shadow": "A hard-liner who is difficult to please."
+    "shadow": "A hard-liner who is difficult to please.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123m",
+          "key": true
+        },
+        {
+          "tiles": "789p",
+          "key": true
+        },
+        {
+          "tiles": "123s",
+          "key": true
+        },
+        {
+          "tiles": "999m",
+          "key": true
+        },
+        {
+          "tiles": "11p",
+          "key": true
+        }
+      ],
+      "win": "1p"
+    }
   },
   {
     "id": "chinitsu",
@@ -413,7 +1031,32 @@
       "single-minded"
     ],
     "core": "A whole hand in one suit: you pour yourself into one craft, passion, or person.",
-    "shadow": "A one-note obsession, with no backup if it fails."
+    "shadow": "A one-note obsession, with no backup if it fails.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123s",
+          "key": true
+        },
+        {
+          "tiles": "345s",
+          "key": true
+        },
+        {
+          "tiles": "567s",
+          "key": true
+        },
+        {
+          "tiles": "678s",
+          "key": true
+        },
+        {
+          "tiles": "99s",
+          "key": true
+        }
+      ],
+      "win": "9s"
+    }
   },
   {
     "id": "ryuuiisou",
@@ -428,8 +1071,34 @@
       "natural",
       "growth-minded"
     ],
-    "core": "All green: a nature lover, a grower and a renewer, with a vivid, unmistakable color.",
-    "shadow": "A narrow palette: you only thrive in the right conditions."
+    "core": "All green: a nature lover, a grower, and a renewer, with a vivid, unmistakable color.",
+    "shadow": "A narrow palette: you only thrive in the right conditions.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "234s",
+          "meld": "chi",
+          "key": true
+        },
+        {
+          "tiles": "234s",
+          "key": true
+        },
+        {
+          "tiles": "666s",
+          "key": true
+        },
+        {
+          "tiles": "888s",
+          "key": true
+        },
+        {
+          "tiles": "66z",
+          "key": true
+        }
+      ],
+      "win": "6z"
+    }
   },
   {
     "id": "shousangen",
@@ -445,7 +1114,32 @@
       "bold"
     ],
     "core": "Two dragon triplets and a dragon pair: you aren't the ruler yet, but you're clearly in the royal court.",
-    "shadow": "So near the throne that you get restless about it."
+    "shadow": "So near the throne that you get restless about it.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "555z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "666z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "77z",
+          "key": true
+        },
+        {
+          "tiles": "234m"
+        },
+        {
+          "tiles": "567p"
+        }
+      ],
+      "win": "7z"
+    }
   },
   {
     "id": "sanshoku-doukou",
@@ -461,7 +1155,32 @@
       "fated"
     ],
     "core": "The same triplet in three suits: you attract coincidences and cherish a tight, matching circle.",
-    "shadow": "Superstitious, and you read fate into everything."
+    "shadow": "Superstitious, and you read fate into everything.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "333m",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "333p",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "333s",
+          "key": true
+        },
+        {
+          "tiles": "567m"
+        },
+        {
+          "tiles": "99s"
+        }
+      ],
+      "win": "9s"
+    }
   },
   {
     "id": "honroutou",
@@ -477,7 +1196,40 @@
       "tough"
     ],
     "core": "Only terminals and honors: you live at the extremes and on the fringes, and you're unbothered by being the outsider.",
-    "shadow": "All-or-nothing, and sometimes isolated."
+    "shadow": "All-or-nothing, and sometimes isolated.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "11m",
+          "key": true
+        },
+        {
+          "tiles": "99m",
+          "key": true
+        },
+        {
+          "tiles": "11p",
+          "key": true
+        },
+        {
+          "tiles": "99p",
+          "key": true
+        },
+        {
+          "tiles": "99s",
+          "key": true
+        },
+        {
+          "tiles": "11z",
+          "key": true
+        },
+        {
+          "tiles": "44z",
+          "key": true
+        }
+      ],
+      "win": "4z"
+    }
   },
   {
     "id": "chinroutou",
@@ -493,7 +1245,34 @@
       "elemental"
     ],
     "core": "Only terminals: no frills, no honors, no half-measures. Hard, honest, and enduring.",
-    "shadow": "Unyielding."
+    "shadow": "Unyielding.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "111m",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "999m",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "111p",
+          "key": true
+        },
+        {
+          "tiles": "999s",
+          "key": true
+        },
+        {
+          "tiles": "11s",
+          "key": true
+        }
+      ],
+      "win": "1s"
+    }
   },
   {
     "id": "ryanpeikou",
@@ -509,7 +1288,31 @@
       "polished"
     ],
     "core": "Two matched pairs of sequences: you notice every detail and then notice it again. Your work is immaculate.",
-    "shadow": "A bottomless perfectionist, and very private."
+    "shadow": "A bottomless perfectionist, and very private.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "234m",
+          "key": true
+        },
+        {
+          "tiles": "234m",
+          "key": true
+        },
+        {
+          "tiles": "678p",
+          "key": true
+        },
+        {
+          "tiles": "678p",
+          "key": true
+        },
+        {
+          "tiles": "99s"
+        }
+      ],
+      "win": "9s"
+    }
   },
   {
     "id": "sankantsu",
@@ -525,7 +1328,33 @@
       "expansive"
     ],
     "core": "Three kans: you invest big, build big, and own a lot, and it's all on display.",
-    "shadow": "Overextended, and exposed to everyone else's gains."
+    "shadow": "Overextended, and exposed to everyone else's gains.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "2222m",
+          "meld": "minkan",
+          "key": true
+        },
+        {
+          "tiles": "7777p",
+          "meld": "minkan",
+          "key": true
+        },
+        {
+          "tiles": "4444s",
+          "meld": "minkan",
+          "key": true
+        },
+        {
+          "tiles": "567m"
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p"
+    }
   },
   {
     "id": "chankan",
@@ -541,7 +1370,29 @@
       "quick"
     ],
     "core": "You watch what everyone else does and pounce the instant someone reveals their plan: robbing the kan.",
-    "shadow": "You take advantage of others' moves and can be suspicious of everyone at the table."
+    "shadow": "You take advantage of others' moves and can be suspicious of everyone at the table.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123m"
+        },
+        {
+          "tiles": "456p"
+        },
+        {
+          "tiles": "789s"
+        },
+        {
+          "tiles": "234s"
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p",
+      "show_win": true,
+      "note": "Winning on the tile another player adds to their triplet to make a kan."
+    }
   },
   {
     "id": "daisuushii",
@@ -557,7 +1408,35 @@
       "dominant"
     ],
     "core": "All four winds: you hold every direction and sit at the center of everything.",
-    "shadow": "Overbearing: you dominate the room and others pay for it (pao again)."
+    "shadow": "Overbearing: you dominate the room and others pay for it (pao again).",
+    "example": {
+      "groups": [
+        {
+          "tiles": "111z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "222z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "333z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "444z",
+          "meld": "pon",
+          "key": true
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p"
+    }
   },
   {
     "id": "chiihou",
@@ -573,7 +1452,30 @@
       "grounded"
     ],
     "core": "Earthly Blessing: you win on your first draw without the dealer's advantage. Your luck arrives early and you carry it humbly.",
-    "shadow": "You might not realize how lucky you've been."
+    "shadow": "You might not realize how lucky you've been.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123m"
+        },
+        {
+          "tiles": "456p"
+        },
+        {
+          "tiles": "789s"
+        },
+        {
+          "tiles": "234s"
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p",
+      "tsumo": true,
+      "show_win": true,
+      "note": "A non-dealer wins on their very first draw, before any calls."
+    }
   },
   {
     "id": "suukantsu",
@@ -589,7 +1491,35 @@
       "hoarding"
     ],
     "core": "Four kans: you gather everything and play for a bigger prize than anyone sees, which makes you daring and a little sly.",
-    "shadow": "You risk it all, and the table might call the whole thing off."
+    "shadow": "You risk it all, and the table might call the whole thing off.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "2222m",
+          "meld": "minkan",
+          "key": true
+        },
+        {
+          "tiles": "7777p",
+          "meld": "minkan",
+          "key": true
+        },
+        {
+          "tiles": "4444s",
+          "meld": "ankan",
+          "key": true
+        },
+        {
+          "tiles": "3333z",
+          "meld": "minkan",
+          "key": true
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p"
+    }
   },
   {
     "id": "tenhou",
@@ -605,6 +1535,29 @@
       "golden"
     ],
     "core": "Heavenly Blessing: you win on the first deal as dealer. Things just go your way, and you seem born into good fortune.",
-    "shadow": "You never learned how to lose."
+    "shadow": "You never learned how to lose.",
+    "example": {
+      "groups": [
+        {
+          "tiles": "123m"
+        },
+        {
+          "tiles": "456p"
+        },
+        {
+          "tiles": "789s"
+        },
+        {
+          "tiles": "234s"
+        },
+        {
+          "tiles": "99p"
+        }
+      ],
+      "win": "9p",
+      "tsumo": true,
+      "show_win": true,
+      "note": "The dealer’s starting hand is already complete."
+    }
   }
 ]

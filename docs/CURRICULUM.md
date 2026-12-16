@@ -12,7 +12,7 @@ Every rule or number used in a lesson comes from `docs/RULES.md` (WRC Rules 2025
 
 **One chain.** `lesson.schema.json` allows one `unlocks_after` id, so Learn is a single linear chain in the order of §2. "Depends on" in each lesson names the *concepts* it uses. Every one of them is introduced in an earlier lesson, and every term a lesson uses is either introduced in it or in an earlier lesson. §4 checks this.
 
-**Lesson shape** (matches the lesson schema, which allows `text`, `tiles` and `check` steps):
+**Lesson shape** (matches the lesson schema, which allows `text`, `tiles`, and `check` steps):
 1. `text`: the goal in plain words, one new idea at a time.
 2. `tiles`: the interactive visual (compact tile strings, `interactive: true` where the learner taps).
 3. `check`: one `question_id` pointing at a quiz question. Lesson checks are multiple choice or tap-the-tiles; they are marked **tap** below when the answer is tiles tapped on the visual. Learn checks use only terms already introduced (the quiz-without-definitions rule applies from R9, and the glossary is reference only).
@@ -61,7 +61,7 @@ Eight modules, 33 lessons. Order is the unlock order.
 - *Goal:* terminals (1 and 9 of a suit), simples (2–8), and why the tile kinds are grouped this way (they come up again in yaku).
 - *Introduces:* terminal, simple.
 - *Depends on:* 1.1.
-- *Visual:* `Hand` of `19m19p19s1234567z` with a toggle that colors terminals, honors and simples differently.
+- *Visual:* `Hand` of `19m19p19s1234567z` with a toggle that colors terminals, honors, and simples differently.
 - *Check (tap):* tap every terminal in a 13-tile hand (candidate `129m459p6788s123z`: answer 1m, 9m, 9p; computed from `IsTerminal`).
 
 ### Module 2: Sets and hands
@@ -205,7 +205,7 @@ RULES.md has no section describing the wall, the dead wall or the discard-pile c
 - *Check (tap):* from a 13-tile hand, tap all winning tiles (`Waits`). One hand with several shapes.
 
 **6.2 `learn-6-2-multi-sided-waits`**
-- *Goal:* a shape can be waiting on more than the obvious tile. Count carefully: `3456m` waits on 3m and 6m; `2345678m` waits on 2, 5 and 8m (three-sided, "sanmenchan"); `4445m` waits on 3, 5 and 6m.
+- *Goal:* a shape can be waiting on more than the obvious tile. Count carefully: `3456m` waits on 3m and 6m; `2345678m` waits on 2, 5, and 8m (three-sided, "sanmenchan"); `4445m` waits on 3, 5, and 6m.
 - *Introduces:* sanmenchan, multi-sided wait.
 - *Depends on:* 6.1.
 - *Visual:* one suit's tiles (7–10 tiles in `Hand`) where the learner taps every winning tile; correct tiles flip up with the sets shown (from `Decompose`).
@@ -237,7 +237,7 @@ RULES.md has no section describing the wall, the dead wall or the discard-pile c
 - *Rules:* RULES.md §3.
 
 **6.6 `learn-6-6-from-han-fu-to-payments`**
-- *Goal:* base points = fu × 2^(han+2), capped by limits (mangan 2,000 base at 5 han, 4 han 40 fu and 3 han 70 fu; WRC also rounds 4 han 30 fu and 3 han 60 fu up to mangan, "kiriage"; haneman 6–7; baiman 8–10; sanbaiman 11–12; yonbaiman 13+; yakuman). Payments: ron — the discarder pays (dealer 6× base, non-dealer 4× base); tsumo — dealer pays double, shown as `xxxx all` (dealer wins) or `xxxx/xxxx` (non-dealer wins); round each payment up to 100. The glossary term "oya kaburi" (named in CLAUDE.md) belongs near here; its exact meaning must be verified from a source in R8 before it is defined (see §6).
+- *Goal:* base points = fu × 2^(han+2), capped by limits (mangan 2,000 base at 5 han, 4 han 40 fu, and 3 han 70 fu; WRC also rounds 4 han 30 fu and 3 han 60 fu up to mangan, "kiriage"; haneman 6–7; baiman 8–10; sanbaiman 11–12; yonbaiman 13+; yakuman). Payments: ron — the discarder pays (dealer 6× base, non-dealer 4× base); tsumo — dealer pays double, shown as `xxxx all` (dealer wins) or `xxxx/xxxx` (non-dealer wins); round each payment up to 100. The glossary term "oya kaburi" (named in CLAUDE.md) belongs near here; its exact meaning must be verified from a source in R8 before it is defined (see §6).
 - *Introduces:* base points, mangan and higher limits, kiriage, payment formats, dealer vs non-dealer.
 - *Depends on:* 6.5, 4.3.
 - *Visual:* the WRC scoring table (`docs/RULES.md` §4–5) as a scrollable grid with the learner's han/fu highlighted; a live four-payment panel (dealer ron, dealer tsumo, non-dealer ron, non-dealer tsumo).
@@ -245,7 +245,7 @@ RULES.md has no section describing the wall, the dead wall or the discard-pile c
 - *Rules:* RULES.md §4, §5.
 
 **6.7 `learn-6-7-yakuman-and-liability`**
-- *Goal:* yakuman are worth a fixed 8,000 base (32,000 non-dealer ron, 48,000 dealer); different yakuman stack, but 13+ han is only yonbaiman. Liability (pao): the player who feeds the last set of Big Dragons, Big Winds or Four Quads pays the winner's yakuman. There are no double yakuman for special waits in WRC.
+- *Goal:* yakuman are worth a fixed 8,000 base (32,000 non-dealer ron, 48,000 dealer); different yakuman stack, but 13+ han is only yonbaiman. Liability (pao): the player who feeds the last set of Big Dragons, Big Winds, or Four Quads pays the winner's yakuman. There are no double yakuman for special waits in WRC.
 - *Introduces:* yakuman, yonbaiman, liability (pao).
 - *Depends on:* 6.6.
 - *Visual:* `Hand` of a Big Dragons hand with `Meld`s; a seat diagram showing who feeds the last dragon and the payment split (computed from `Score` with `Liability`, R3b).
@@ -327,9 +327,9 @@ Train modules are drills driven by the engine; they unlock after the Learn modul
 - *Engine:* `Waits` (excludes a tile held ×4), `StructuralWaits`, random chinitsu hands via `randomComplete`-style generation (needs a public generator, to be added with the R12 trainer).
 
 **T2 `train.t2` Hand scoring** *(exam part 2)*
-- *Goal:* from a hand and situation, find yaku, han, fu and the exact payments.
+- *Goal:* from a hand and situation, find yaku, han, fu, and the exact payments.
 - *Needs:* Learn 6.4–6.7, 5.3, 7.1.
-- *Levels:* (1) name the yaku, (2) han with dora/riichi/ura, (3) fu, (4) payments for one case, (5) **exam mode**: East 1, 0 honba, no riichi/dora, answer all four payments (dealer ron `xxxx`, dealer tsumo `xxxx all`, non-dealer ron `xxxx`, non-dealer tsumo `xxxx/xxxx`), (6) honba and riichi sticks, open hands, quads, yakuman and liability.
+- *Levels:* (1) name the yaku, (2) han with dora/riichi/ura, (3) fu, (4) payments for one case, (5) **exam mode**: East 1, 0 honba, no riichi/dora, answer all four payments (dealer ron `xxxx`, dealer tsumo `xxxx all`, non-dealer ron `xxxx`, non-dealer tsumo `xxxx/xxxx`), (6) honba and riichi sticks, open hands, quads, yakuman, and liability.
 - *Visual:* a hand with the winning tile marked and the seat/round/winning-type chips; an answer panel in the exam formats; after answering, the "fu receipt" and yaku list from the engine.
 - *Check:* a generated hand (R4a `GenerateHand`) with the engine's key; the learner's answer is compared to `Pay.Exam()`.
 - *Engine:* `Score`, `Pay`, `GenerateBatch` (answer keys always come from `Score`, never typed in).
@@ -352,7 +352,7 @@ Train modules are drills driven by the engine; they unlock after the Learn modul
 - *Engine:* `Standings`, `GameState`, the §11 renchan logic (to be added in a later step if drills need hand-by-hand simulation).
 
 **T5 `train.t5` Game-state awareness** *(exam part 4)*
-- *Goal:* from the scores, round, honba and sticks, find the minimum hand to reach a placement, or to minimize the uma loss.
+- *Goal:* from the scores, round, honba, and sticks, find the minimum hand to reach a placement, or to minimize the uma loss.
 - *Needs:* Learn 8.3, 6.6, 7.2; T2, T3.
 - *Levels:* (1) tsumo only, (2) direct hit on the leader, (3) direct hit on the others (one shared answer), (4) all three, with ties-don't-count and the 60 fu limit (**exam mode**: South 4, non-dealer hero, answers `xxxx` or `xxxx/xxxx` before honba and sticks), (5) minimize uma loss, (6) hero is the dealer, other rounds and time-limit "final hand" positions.
 - *Visual:* the four scores as bars with the round strip; hero highlighted; the answer panel takes han/fu or payment; after answering, a replay animates the points moving (from the solver's `Scores`).
