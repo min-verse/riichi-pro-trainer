@@ -8,6 +8,7 @@ const LINKS = [
   { href: "/quiz", label: "Quiz" },
   { href: "/reference", label: "Cheat sheets" },
   { href: "/glossary", label: "Glossary" },
+  { href: "/zodiac", label: "Zodiac" },
   { href: "/progress", label: "Progress" },
 ];
 

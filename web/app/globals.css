@@ -237,7 +237,7 @@ code { background: var(--surface); border: 1px solid var(--border); border-radiu
 .score-form legend { font-weight: 700; padding: 0 0.4rem; }
 .fields { align-items: flex-end; }
 .fields label, .need { display: flex; flex-direction: column; gap: 0.25rem; font-weight: 600; }
-input[type="text"], input[type="number"], select { font: inherit; padding: 0.5rem 0.75rem; border: 2px solid var(--control); border-radius: 12px; background: var(--surface); color: var(--text); min-height: 44px; max-width: 100%; }
+input[type="text"], input[type="number"], input[type="date"], input[type="time"], select { font: inherit; padding: 0.5rem 0.75rem; border: 2px solid var(--control); border-radius: 12px; background: var(--surface); color: var(--text); min-height: 44px; max-width: 100%; }
 .facts { list-style: none; padding: 0; margin: 1rem 0; }
 .facts li { padding: 0.1rem 0; }
 .big { font-size: 1.3rem; }
@@ -344,3 +344,8 @@ h1, h2, h3, p, li { overflow-wrap: anywhere; }
 .meld-group { display: inline-flex; flex-direction: column; align-items: center; gap: 0.15rem; }
 .meld-label { font-size: 0.75rem; font-weight: 700; color: var(--text); line-height: 1; }
 .table .meld-label { color: #ffffff; }
+
+/* Yaku Zodiac */
+.zodiac-label { font-weight: 600; font-size: 0.95rem; display: block; }
+.zodiac-meta { margin: 0; font-size: 0.9rem; }
+.zodiac-today { color: var(--accent); }
